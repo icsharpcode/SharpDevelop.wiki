@@ -1,8 +1,28 @@
-Welcome to **{WIKITITLE}**!{BR}
-This is the main page of your new ScrewTurn Wiki, created for you by the system.
+## General
+* Third-Party Addins
+* SharpDevelop Sub-Projects
+* User Wish List
 
-You should [[edit this page|Edit.aspx?Page=MainPage]] and customize the contents. You can also [[create a new page|Edit.aspx]] from scratch.
+## Get Help
+* Documentation
+    * Keyboard Shortcuts
+* Tutorials
+* Screen Recordings
 
-If you need help, try to visit [our website](http://www.screwturn.eu) or [our forum](http://www.screwturn.eu/forum).
+## Developer Zone
+* Joining the Team
+* Features You Could Help us with
+* The Contributors
+* Roadmap
+    *  vX.Y
+    *  ....
+* Developer Documentation
+    * Screen Recordings
+    * Addin Writing Guide
 
-**Warning**: remember to setup the _admin_ account by editing the `Web.config` file placed in the root directory of the Wiki. It is _extremely dangerous_ to keep the default password.
+## FAQ
+* Working with SharpDevelop
+    * Tips & Tricks
+* Developers working on SharpDevelop
+    * Accessing the Repository
+
