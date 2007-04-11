@@ -1,14 +1,7 @@
 ## General
 * Third-Party Addins
 * User Wish List
-* SharpDevelop Sub-Projects
-
-### SharpZipLib Compression Library
-* [[Roadmap]]
-* [[Release History]]
-* [[Useful Links|Links]]
-* [[FAQ]]
-* [Bug tracker](http://bugtracker.sharpdevelop.net/)
+* [[SharpZipLib|Home]] Compression Library
 
 ## Get Help
 * Documentation
