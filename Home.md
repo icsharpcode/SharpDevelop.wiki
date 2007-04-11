@@ -1,6 +1,8 @@
 ## General
-* Third-Party Addins
-* User Wish List
+* [[Third-Party Addins|Third-Party AddIns]]
+* User [[Wish List]]
+* Get to know the [[development team|Contributors]]
+* Get to know the [[translators|Translators]]
 * [[SharpZipLib|Home]] Compression Library
 
 ## Get Help
@@ -12,7 +14,6 @@
 ## Developer Zone
 * Joining the Team
 * Features You Could Help us with
-* The Contributors
 * Roadmap
     *  vX.Y
     *  ....
@@ -24,5 +25,5 @@
 * Working with SharpDevelop
     * Tips & Tricks
 * Developers working on SharpDevelop
-    * Accessing the Repository
+    * [[Accessing the Repository]]
 
