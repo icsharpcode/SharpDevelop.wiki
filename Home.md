@@ -12,12 +12,13 @@
 * Screen Recordings
 
 ## Developer Zone
-* Joining the Team
+* [[Joining the Team]]
 * Features You Could Help us with
 * Roadmap
     *  vX.Y
     *  ....
 * Developer Documentation
+    * [[SharpDevelop sites and servers|[SharpDevelopSites]]]
     * Screen Recordings
     * Addin Writing Guide
 
