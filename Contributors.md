@@ -10,11 +10,20 @@ This list is by no means exhaustive:
 * [[Daniel Grunwald]] (Technical Lead)
 * [[Matt Ward]]
 * [[David Srbecky]]
+* [[Dickon Field]]
 * [[Markus Palme]]
+* [[Itai Bar-Haim]]
+* [[Russell Wilkins|RussellWilkins]]
 * [[Troy Simpson|TroySimpson]]
-* [[Georg Brandl|GeorgBrandl]]
-* [[Roman Taranchenko|RomanTaranchenko]]
-* [[Denis ERCHOFF|DenisERCHOFF]]
-* [[Nathan Allan|NathanAllan]]
+* [[Justin Dearing|JustinDearing]]
+* [[Christian Hornung]]
 * [[David Alpert|DavidAlpert]]
-* [[Ifko Kovacka|IfkoKovacka]]
+
+## Past developers
+* Mike Krüger
+* Andrea Paatz
+* Georg Brandl
+* Roman Taranchenko
+* Denis ERCHOFF
+* Nathan Allan
+* Ifko Kovacka
