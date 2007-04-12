@@ -15,7 +15,7 @@ Areas we need to rewrite SharpDevelop:
 
 Areas for improvement:
 
-* IntegratedDebuggerPlans
+* [[Debugger|DebuggerPlans]]
 * Add formatting options for NRefactory-generated code.
 * Database Tools (see [Dickon's blog](http://community.sharpdevelop.net/blogs/dickonfield/default.aspx) - help welcome)
 * Context-dependant code completion: determine the type an expression in a certain context needs to have. Can be used to improve code-completion in many cases; is required for code-completion on implicitly typed lambda expressions
@@ -27,7 +27,7 @@ New features:
 * Class Designer (please see [Itai's blog](http://community.sharpdevelop.net/blogs/itaibh/default.aspx) - he is also looking for help)
 * [PowerShell](http://blogs.msdn.com/powershell/) (PS) templates / maybe PS integration
 * C# 3.0 ([LINQ](http://msdn2.microsoft.com/en-us/netframework/aa904594.aspx)) code completion support
-* RefactoringSupport (most important: "Extract Method", "Introduce Variable", "Move class to namespace" and "Change method signature"), infrastructure for adding more refactorings as SharpDevelop AddIns
+* [[Refactoring Support|RefactoringPlans]] (most important: "Extract Method", "Introduce Variable", "Move class to namespace" and "Change method signature"), infrastructure for adding more refactorings as SharpDevelop AddIns
 
 Feature changes:
 
