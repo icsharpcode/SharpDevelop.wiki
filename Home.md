@@ -7,24 +7,28 @@
 
 ## Get Help
 * Documentation
+    * [Feature tour](http://www.icsharpcode.net/OpenSource/SD/Tour/)
     * Keyboard Shortcuts
 * Tutorials
-* Screen Recordings
+* [[Screen Recordings|ScreenRecordingsForUsersOfSharpDevelop]]
 
 ## Developer Zone
 * [[Joining the Team]]
-* Features You Could Help us with
+* [[Features you could help us with]]
 * Roadmap
-    *  vX.Y
+    *  [[3.x|RoadmapVersion3x]] (Montferrer)
+    *  [[2.x|RoadmapVersion2x]] (Corsavy & Serralongue)
+    *  [[1.x|RoadmapVersion1x]] (Fidalgo)
     *  ....
 * Developer Documentation
-    * [[SharpDevelop sites and servers|[SharpDevelopSites]]]
-    * Screen Recordings
-    * Addin Writing Guide
+    * [[SharpDevelop sites and servers|Sites]]
+    * [[Guideline for committing|CommitGuidelines]]
+    * [[Screen Recordings|ScreenRecordingsForDevelopers]]
+    * [[Addin Writing Guide|AddinWritingGuidelines]]
 
 ## FAQ
 * Working with SharpDevelop
-    * Tips & Tricks
+    * [[Tips & Tricks|TipsTricks]]
 * Developers working on SharpDevelop
     * [[Accessing the Repository]]
 
