@@ -9,6 +9,7 @@ Christoph Wille is maintaining the website.
 URL: [http://community.sharpdevelop.net/forums/](http://community.sharpdevelop.net/forums/)
 
 Registration is open for all users.
+Team members should use FirstNameLastName as user name.
 
 # Community blogs
 URL: [http://community.sharpdevelop.net/blogs/](http://community.sharpdevelop.net/blogs/)
@@ -24,6 +25,7 @@ Blog used by the core team.
 URL: [http://wiki.sharpdevelop.net/](http://wiki.sharpdevelop.net/)
 
 Registration is open for all users.
+Team members should use FirstNameLastName as user name.
 
 # Build server
 URL: [http://build.sharpdevelop.net/](http://build.sharpdevelop.net/)
@@ -56,3 +58,6 @@ He will also give "Owner" accounts to contributors if they need to add new strin
 URL: [http://codeconverter.sharpdevelop.net/](http://codeconverter.sharpdevelop.net/)
 
 Christoph Wille is maintaining the code converter.
+
+# SharpDevelop Reports
+URL: [http://sharpdevelopreports.net/](http://sharpdevelopreports.net/)
