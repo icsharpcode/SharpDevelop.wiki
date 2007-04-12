@@ -26,7 +26,7 @@
     * [[SharpDevelop sites and servers|Sites]]
     * [[Guideline for committing|CommitGuidelines]]
     * [[Screen Recordings|ScreenRecordingsForDevelopers]]
-    * [[Addin Writing Guide|AddinWritingGuidelines]]
+    * [[AddIn Writing Help]]
 
 
 
