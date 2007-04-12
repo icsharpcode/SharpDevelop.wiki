@@ -33,7 +33,7 @@ Download builds: [http://build.sharpdevelop.net/BuildArtefacts/](http://build.sh
 Christoph Wille is maintaining the build server.
 
 # Contributor's mailing list
-You will get an invitation when [[Joining the team]].
+You will get an invitation when [[Joining the team|Joining the Team]].
 
 # Subversion repository
 Users: Please see [[Accessing the repository|Accessing the Repository]]
