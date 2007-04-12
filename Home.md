@@ -19,12 +19,16 @@
     *  [[3.x|RoadmapVersion3x]] (Montferrer)
     *  [[2.x|RoadmapVersion2x]] (Corsavy & Serralongue)
     *  [[1.x|RoadmapVersion1x]] (Fidalgo)
-    *  ....
+* Feature plans
+    *  [[Refactoring|RefactoringPlans]]
+    *  [[Integrated debugger|DebuggerPlans]]
 * Developer Documentation
     * [[SharpDevelop sites and servers|Sites]]
     * [[Guideline for committing|CommitGuidelines]]
     * [[Screen Recordings|ScreenRecordingsForDevelopers]]
     * [[Addin Writing Guide|AddinWritingGuidelines]]
+
+
 
 ## FAQ
 * Working with SharpDevelop
