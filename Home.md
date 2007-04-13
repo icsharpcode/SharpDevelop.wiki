@@ -3,12 +3,15 @@
 * User [[Wish List]]
 * Get to know the [[development team|Contributors]]
 * Get to know the [[translators|Translators]]
-* [[SharpZipLib|Home]] Compression Library
+* Projects we maintain
+    * [[SharpZipLib|Home]] Compression Library
+    * [SharpDevelop Reports](http://sharpdevelopreports.net/) Reporting Solution for .NET
 
 ## Get Help
+* [Forum](http://community.sharpdevelop.net/forums/)
 * Documentation
     * [Feature tour](http://www.icsharpcode.net/OpenSource/SD/Tour/)
-    * Keyboard Shortcuts
+    * [[Keyboard Shortcuts]]
 * Tutorials
 * [[Screen Recordings|ScreenRecordingsForUsersOfSharpDevelop]]
 
@@ -27,8 +30,6 @@
     * [[Guideline for committing|CommitGuidelines]]
     * [[Screen Recordings|ScreenRecordingsForDevelopers]]
     * [[AddIn Writing Help]]
-
-
 
 ## FAQ
 * Working with SharpDevelop
