@@ -18,6 +18,7 @@ A small "thank you" to all the people that spend time working on the translation
 * Serbian(sr): Milan Kostadinovic , Andrija Cacanovic
 * Slovenian(sl): 
 * Spanish(es): Bernhard Spuida , Alejandro Ospina , Giorgio Gentili, Jorge Humberto Johnson Aristizabal, Juan Lupion, Juan T. Llibre, Mario Alberto Garcia Torrea, Roberto Cano, Sergio Orts, Alejandro Ramirez, Aníbal Svarcas
+* Spanish(mx): Aníbal Svarcas, Geraldo Daniel Medrano Rocha
 * Swedish(se): Per Frost , Gustav Ahlman
 * Norwegian(no): Per Holje
 * Turkish(tr): Okan Safi
