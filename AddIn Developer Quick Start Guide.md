@@ -99,9 +99,31 @@ To create one you first need to add some more metadata to your addin. Open the M
 
 PICTURE
 
-Then insert the following XML anywhere under the root node (between the &lt;AddIn&gt;&lt;/AddIn&gt; tags):
+Then insert the following XML anywhere under the root node (between the `&lt;AddIn&gt;&lt;/AddIn&gt;` tags):
 
 `{{    &lt;Manifest&gt;
-        &lt;Identity name="MyTestAddin.Test"/&gt;
+        &lt;Identity name="MyTestAddin.Test" version="@MyTestAddin.dll"/&gt;
         &lt;Dependency addin="SharpDevelop" version="2.1"/&gt;
     &lt;/Manifest&gt;`}}
+
+This tells SharpDevelop that the identity of your add-in is MyTestAddin.Test and the version is the same as that of the assembly MyTestAddin.dll. Furthermore, you are telling SharpDevelop that this can only be installed on SharpDevelop 2.0.* (any 2.1 version of SharpDevelop).
+
+Now compile your application (either as debug or release depending on what you want to ship). Open Windows Explorer and navigate to your build output directory. Assuming we are still using everything as before (and are happy to ship a debug build) open C:\dev\Target\AddIns\MyTestAddin. 
+
+You should have 3 files:
+
+* MyTestAddin.addin - Our addin XML file
+* MyTestAddin.dll - Our code packaged as an assembly
+* MyTestAddin.pdb - Debugger symbols for our code
+
+Select all of these and then using your favourite ZIP compression utility (I use WinZip) compress these into the root of a ZIP file, MyTestAddin.zip (the name of the ZIP is irrelevant).
+
+Now rename the ZIP extension to MyTestAddin.sdaddin. Windows will moan at you and ask you to confirm the change, click Yes.
+
+PICTURE
+
+You can now ship (copy, email, upload etc.) the .addin file to anyone who wants it. If they have SharpDevelop installed and they double click it the AddIn Manager component will run and ask them if they want to install your addin. 
+
+In the future they can use the addin manager (Click on Tools -> AddIn Manager) to uninstall or disable your (or any other) add-in.
+
+PICTURE
