@@ -7,10 +7,11 @@ PICTURE 1 - GUI with our add-in
 
 ## Pre-requisites
 Before you can get started with developing your add-in you are going to need:
-* A normal installation of SharpDevelop IDE (get one here)
-* .Net Framework and SDK (get them here)
-* A SubVersion client (e.g. Tortoise SVN)
-* A nice clean directory to work in (we will be using `C:\Dev`)
+* A normal installation of SharpDevelop IDE (get an installable MSI [here](http://build.sharpdevelop.net/BuildArtefacts/))
+* .Net Framework and SDK ([get it here](http://www.microsoft.com/downloads/details.aspx?FamilyID=FE6F2099-B7B4-4F47-A244-C96D69C35DEC&displaylang=en))
+* A SubVersion client (e.g. [Tortoise SVN](http://tortoisesvn.tigris.org/))
+* A nice clean directory to work in (we will be using `C:\Dev` if you choose something else you will need to adjust the rest of this article to suit)
+
 
 ## Setup
 To develop our add-in you are going to need two versions of SharpDevlop on your machine. 
