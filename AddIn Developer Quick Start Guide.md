@@ -23,17 +23,72 @@ To get a source copy of SharpDevelop you need to download it from the SubVersion
 
 PICTURE
 
-The Tortoise SVN dialog appears, you need to tell it where the SharpDevelop SubVersion repository is. Enter`svn://svnmirror.sharpdevelop.net/sharpdevelop/branches/2.1/SharpDevelop` into the "URL of the repository" field and click OK.
+The Tortoise SVN dialog appears, you need to tell it where the SharpDevelop SubVersion repository is. Enter`svn://svnmirror.sharpdevelop.net/sharpdevelop/branches/2.1/SharpDevelop` into the "URL of the repository" field. We are going to put our new add-in in this directory, so let's keep SharpDevelop separate and enter `C:\Dev\Target` as the "Checkout directory" and click OK.
 
 PICTURE
 
 Tortoise will now check out the whole of SharpDevelop for you to work against. This is several hundred files and can take several minutes to fully download. When completed you should see the source code in your folder. 
 
-Now you need to compile SharpDevelop so that you can run it (and your add-in) later on. Don't worry - the SharpDevelop team make this really easy for you. Navigate to the `src` directory and double click on `debugbuild.bat` - this will now compile SharpDevelop with debugging information. Once again this can be a lengthy process depending on your machine and it's memory/processor.
+Now you need to compile SharpDevelop so that you can run it (and your add-in) later on. Don't worry - the SharpDevelop team make this really easy for you. In Windows Exloprer, navigate to the `C:\Dev\Target\src` directory and double click on `debugbuild.bat` - this will now compile SharpDevelop with debugging information. Once again this can be a lengthy process depending on your machine and it's memory/processor.
 
 PICTURE
 
-Now you have a debug copy of SharpDevelop that will act as a runtime target for your new addins.
+When this is finished you will have a debug copy of SharpDevelop that will act as a runtime target for your new addins.
+
 
 ## Writing the add-in
-Open your <span style="text-decoration:underline">**development version **</span>of SharpDevelop (not the source one you just downloaded but the one you ran setup.exe to install)
+Open your **development version** of SharpDevelop (not the source one you just downloaded, but the one you installed with setup.exe). You will be greeted by an empty IDE.
+
+Click File -> New -> Solution... (or press CTRL + SHIFT + N) and bring up the new project dialog box.
+
+PICTURE
+
+Navigate to C# -> SharpDevelop in the categories tree on the left of the dialog and select "SharpDevelop addin" from the list of project templates. Now enter `MyTestAddin` as a name for your add-in in the "name" field (you could choose anything you wanted here, but for this tutorial lets keep it simple). We will also create the new project in C:\Dev folder so input this in the "location" field and click "create".
+
+PICTURE
+
+The template project has created all the files needed to get a basic hello world application running. And it is nearly ready to run. The particularly important files are:
+
+* MyTestAddin.addin - This is the XML addin metadata file that tells SharpDevelop all about the project (name, copyright,  author ect) and the assembly the code for the addin is in. This file also declares our pad extension so that SharpDevelop will add our pad to the target IDE when it runs.
+* TestPad.cs - The C# source for our pad, simply creates our user control and returns it to SharpDevelop when asked.
+* MyUserControl.cs - The C# source code for our user interface it just has a button, an event handler for the button and a label.
+
+We need to tell SharpDevelop to output the binary version of our plugin into the AddIn folder of the target SharpDevelop instance. To do this, right click on the MyTestAddin project node in the project scout (the tree control on the left of the IDE). Then choose "properties" from the pop-up menu. This allows us to edit the build settings for our new addin project. 
+
+PICTURE 
+
+Move to the "Compilation" tab and find the "output path" field in the "output" section and click the "..." button. Navigate to the Addins directory under the target copy of SharpDevelop (C:\Dev\Target\Addins) and create a new folder to hold our new Addin called MyTestAddin. Click OK.
+
+We are still not quite done, if you click now you will see that you get a whole pile of build errors. This is because we have not yet told our development copy of SharpDevelop where to find our target copy.
+
+Right click the MyTestAddin project again and select "Add Reference". In the dialog select the ".Net Assembly Browser" page and click "Browse". 
+
+PICTURE 
+
+Then goto the bin directory of your target SharpDevelop instance (C:\Dev\Target\Bin) and select two assemblies: ISharpCode.Core.dll and ISharpCode.SharpDevelop.dll.
+
+Finally we need to tell SharpDevelop not to copy these assemblies into the output path of our addin. This would be a waste of space as we would end up with lots of copies of these assemlies in the runtime. Select each assembly in the references section of the project scout and in the properties window (on the right of the development IDE) select "False" for the "Local copy" property.
+
+Repeat this for both assembly references that were added.
+
+PICTURE
+
+Now you can click build and your add-in will build happily... but we are not quite finished yet!
+
+
+## Debugging the Add-in
+The last step is actually running the new add-in inside the target instance of SharpDevelop.
+
+Go to the MyTestAddin properties again and this time select the "debug" tab.
+
+Change the Start Action section to "Start external program" and click "..." to choose the program.
+
+Navigate to the target installation of SharpDevelop and select the SharpDevleop.exe program (C:\Dev\Target\Bin\SharpDevelop.exe) and click OK. This will appear as a path relative to your add-in (..\Target\Bin\SharpDevelop.exe).
+
+You can now click debug to run the target instance of SharpDevelop - complete with your new add-in.
+
+PICTURE
+
+## Packaging the Add-in
+Once you have developed your add-in, you have tested it and now you want to share it with the world!! 
+To do this package it in a form that other developers can install direclty into there SharpDevelop installation.
