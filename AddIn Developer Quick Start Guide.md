@@ -91,5 +91,17 @@ You can now click debug to run the target instance of SharpDevelop - complete wi
 PICTURE
 
 ## Packaging the Add-in
-Once you have developed your add-in, you have tested it and now you want to share it with the world!! 
-To do this package it in a form that other developers can install direclty into there SharpDevelop installation.
+Once you have developed your add-in, and you have tested it, you will then want to share it with the rest of the world!!
+
+SharpDevelop has a special way to do this that makes it easy for the rest of the world to install, update and uninstall your add-in in their installation of SharpDevelop. They are called .sdaddin installation packages.
+
+To create one you first need to add some more metadata to your addin. Open the MyTestAddin.addin file in the route of your addin project. 
+
+PICTURE
+
+Then insert the following XML anywhere under the root node (between the &lt;AddIn&gt;&lt;/AddIn&gt; tags):
+
+`{{    &lt;Manifest&gt;
+        &lt;Identity name="MyTestAddin.Test"/&gt;
+        &lt;Dependency addin="SharpDevelop" version="2.1"/&gt;
+    &lt;/Manifest&gt;`}}
