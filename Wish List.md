@@ -11,7 +11,7 @@
 * Automatically start code completion when typing (remove the need to press Ctrl+Space, unless you want to use classes from other namespaces)
 * Trigger automatic indentation when pasting code.
 * Spellchecker
-
+* VIM plugin or integration
 
 # UI Toolkit support
 * Support for WPF - coming in SharpDevelop 3.0
