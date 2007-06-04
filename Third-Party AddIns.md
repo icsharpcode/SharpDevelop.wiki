@@ -4,7 +4,7 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <thead><tr>
 <td>AddIn name</td>
 <td>SD 2.0</td>
-<td>SD 2.1</td>
+<td>SD 2.1/2.2</td>
 <td>SD 3.0 alpha</td>
 </tr></thead>
 <tr>
@@ -25,7 +25,7 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 </tr><tr>
 <td><a href="http://www.codeplex.com/alex ">AStyle AddIn</a>                                                             </td>
 <td>No    </td>
-<td>Broken </td>
+<td>Yes    </td>
 <td>No           </td>
 </tr><tr>
 <td><a href="http://community.sharpdevelop.net/forums/thread/4085.aspx">ResourceToolkit AddIn</a>                        </td>
@@ -68,10 +68,15 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>No     </td>
 <td>No           </td>
 </tr><tr>
-<td><a href="http://www.quickzip.org/products/components/new/install-builder-addin/">Install Builder - Create PocketPC-Cabinet</a>                                    </td>
+<td><a href="http://www.quickzip.org/products/components/new/install-builder-addin/">Install Builder - Create PocketPC-Cabinet</a></td>
 <td>Yes   </td>
 <td>Yes     </td>
 <td>No         </td>
+</tr><tr>
+<td><a href="http://www.codeplex.com/sharpdevcommunity">Code Annotations</a>                                             </td>
+<td>No    </td>
+<td>Yes    </td>
+<td>No</td>
 </tr>
 </table>
 
