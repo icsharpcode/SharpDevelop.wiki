@@ -206,6 +206,11 @@ Go to **default property** in the property grid
 <td>**Auto code generation:** open a dialog where you can select special items   
 </td>
 </tr><tr>
+<td>**Ctrl-PageUp**  
+**Ctrl-PageDown**</td>
+<td>**Toggle mode** between editor mode and designer mode   
+</td>
+</tr><tr>
 <td>**Ctrl-Divide  
 Ctrl-OemQuestion**</td>
 <td>**Toggle comments** related to the selected source code   
