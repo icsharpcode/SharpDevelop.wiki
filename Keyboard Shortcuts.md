@@ -632,6 +632,11 @@ Incremental Search</td>
 <td>Toggle **Maximizing** the source window   
 </td>
 </tr><tr>
+<td>**Ctrl-PageUp**  
+**Ctrl-PageDown**</td>
+<td>**Toggle mode** between editor mode and designer mode   
+</td>
+</tr><tr>
 </tr><tr>
 <thead><tr>
 <td>ShortCut</td>
@@ -674,6 +679,3 @@ Incremental Search</td>
 <td>Enable to look for a specific term   
 </td>
 </tr><tr>
-</tr>
-</table>
-
