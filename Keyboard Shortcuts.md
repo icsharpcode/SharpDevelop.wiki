@@ -1,5 +1,5 @@
 - - -
-The shortcuts are grouped by working areas, primary according to main menu items.  
+The list of shortcuts is grouped by working areas, primary according to main menu items.  
 
 * [[Editor 1|#01]]: move caret, select text   
 
@@ -593,7 +593,7 @@ Incremental Search</td>
 </tr><tr>
 <td>**Ctrl-B**</td>
 <td>> Goto Matching Brace</td>
-<td>If the caret's position is behind a bracket, you'll set the caret behind the matching bracket. This works for '(', ')', '&#0091;', '&#0093;', '{', '}', but not '<', '>'.   
+<td>If the caret's position is behind a bracket, you'll move the caret to the matching bracket. This works for '(', ')', '&#0091;', '&#0093;', '{', '}', but not '<', '>'.   
 </td>
 </tr><tr>
 <td>**F2**</td>
