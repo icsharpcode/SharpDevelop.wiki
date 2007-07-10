@@ -43,7 +43,7 @@ The following main menu items have no shortcuts:
 
 
 ## Editor 1: Move Caret, Select Text
-These shortcuts work as windows standard.
+These shortcuts work as Windows standard.
 
 <table border="1">
 <tr>
