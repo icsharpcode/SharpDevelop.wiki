@@ -12,6 +12,7 @@
 * Trigger automatic indentation when pasting code.
 * Spellchecker
 * VIM plugin or integration
+* emacs plugin or integration
 
 # UI Toolkit support
 * Support for WPF - coming in SharpDevelop 3.0
