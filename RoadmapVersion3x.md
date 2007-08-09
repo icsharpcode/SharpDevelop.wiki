@@ -31,7 +31,7 @@ New features:
 
 Feature changes:
 
-* NAnt support will be removed
+* NAnt support will be removed (happend in rev 2192:2193)
 * NDoc support will be removed, to be replaced with support for [Sandcastle](http://blogs.msdn.com/sandcastle/)
 
 Nice to have ("wish list" - not assigned, but would be great if contributed):
@@ -39,6 +39,7 @@ Nice to have ("wish list" - not assigned, but would be great if contributed):
 * Profiling support
 * Unit Tests: "Create unit tests" feature
 * "GAT-like" templating system [see GAT](http://msdn2.microsoft.com/en-us/teamsystem/aa718948.aspx)
+
 
 # Non-Goals
 * UI rewrite for SharpDevelop to move from Windows Forms to WPF. This is planned for later releases. However, prototyping such a WPF "frame" is very welcome in the Montferrer time frame.
