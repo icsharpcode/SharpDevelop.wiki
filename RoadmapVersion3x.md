@@ -32,7 +32,7 @@ New features:
 Feature changes:
 
 * NAnt support will be removed (happend in rev 2192:2193)
-* NDoc support will be removed, to be replaced with support for [Sandcastle](http://blogs.msdn.com/sandcastle/)
+* NDoc support will be removed, to be replaced with support for [Sandcastle](http://blogs.msdn.com/sandcastle/) (happened in rev 2658, [SHFB](http://codeplex.com/SHFB/))
 
 Nice to have ("wish list" - not assigned, but would be great if contributed):
 
