@@ -12,7 +12,7 @@
 * Documentation
     * [Feature tour](http://www.icsharpcode.net/OpenSource/SD/Tour/)
     * [[Keyboard Shortcuts]]
-* Tutorials
+* [[Tutorials]]
 * [[Screen Recordings|ScreenRecordingsForUsersOfSharpDevelop]]
 
 ## Developer Zone
