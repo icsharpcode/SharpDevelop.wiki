@@ -34,6 +34,7 @@
 ## FAQ
 * Working with SharpDevelop
     * [[Tips & Tricks|TipsTricks]]
+*** [[How to add a custom key definition|How to add a key definition to the editor]]
 * Developers working on SharpDevelop
     * [[Accessing the Repository]]
 
