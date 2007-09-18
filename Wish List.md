@@ -5,6 +5,8 @@
 * Full Support for the "My"-Namespace (e. g. MySettings)
 * C# 3.0 (LINQ) - coming in SharpDevelop 3.0
 * VB 9.0 (LINQ)
+* Integration of ANSI C
+* Portable.NET Backend
 
 # Editor enhancements
 * AutoComplete feature (CTRL+Space) shows the entire list of APIs and Classes that your project references, and if you choose one that there's no import in this document (i.e. using Blablabla) it automatic includes the import (Eclipse like).
