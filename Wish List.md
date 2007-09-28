@@ -37,11 +37,13 @@
     * Easy, fast, ready-to-go bug/feature tracking for a single developer
     * Option to integrate with team-based bug tracker backends
     * Integration with SCM system (subversion etc.) to link bugs to SCM revisions 
+* Support for deploying and debugging CF applications on mobile devices.
+
 
 # Debugging
 * [[DebuggerPlans]]
 
-
+* Support for deploying and debugging CF applications on mobile devices.
 # UI enhancements
 * Customization of all keyboard shortcuts. - Probably involves abstracting all actions to some kind of global list.
 
