@@ -2,6 +2,7 @@
 
 These are the most important features. Hopefully they will be finished as soon as possible.
 
+* **Full support for generics**
 * **Boo console**
 * **Watch pad**
 * **Debugger Visualizers**
