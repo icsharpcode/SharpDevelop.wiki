@@ -2,13 +2,16 @@
 <td>Contributor since:</td>
 <td>September 2004</td>
 <tr>
-<td>Contact:</td>
+<td>Contacts:</td>
 <td>Email: dsrbecky(at)gmail.com</td>
 </tr><tr>
+<td> </td>
 <td>MSN: dsrbecky(at)gmail.com</td>
 </tr><tr>
+<td> </td>
 <td>Skype: dsrbecky</td>
 </tr><tr>
+<td> </td>
 <td>ICQ: 153888796</td>
 </tr><tr>
 <td>Location:</td>
