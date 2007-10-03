@@ -9,7 +9,7 @@ This list is by no means exhaustive:
 
 * [[Daniel Grunwald]] (Technical Lead)
 * [[Matt Ward]]
-* [[David Srbecky]]
+* [[David Srbecky]] (Debugger)
 * [[Dickon Field]]
 * [[Markus Palme]]
 * [[Itai Bar-Haim]]
