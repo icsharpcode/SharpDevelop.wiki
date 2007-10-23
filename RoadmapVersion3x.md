@@ -11,7 +11,7 @@ Areas we expect problems
 
 Areas we need to rewrite SharpDevelop:
 
-* View Content interfaces - see SD2-1234 for details
+* View Content interfaces - see [IViewContent refactoring explained](http://laputa.sharpdevelop.net/IViewContentRefactoringExplainedSD21234.aspx)
 
 Areas for improvement:
 
@@ -33,6 +33,7 @@ Feature changes:
 
 * NAnt support will be removed (happend in rev 2192:2193)
 * NDoc support will be removed, to be replaced with support for [Sandcastle](http://blogs.msdn.com/sandcastle/) (happened in rev 2658, [SHFB](http://codeplex.com/SHFB/))
+* NCover (code coverage) will be replaced
 
 Nice to have ("wish list" - not assigned, but would be great if contributed):
 
