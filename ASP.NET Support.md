@@ -1,6 +1,14 @@
 ### What features developers need:
 _(based on mail from David Alpert, sharp develop community forums & my personal thoughts)_{BR}
 
+* Designer for HTML (XHTML and other standards); no reformatting of source code
+* Designer for ASP.NET (server-side controls)
+* Projects based on directory (both VS project formats should be supported)
+* Code completion for asp.net, javascript and css
+* Integration code behind with aspx - controls variables & stuff
+* good error reporting
+* files that haven't been updated to not to be deployed/published all the time
+* DLL's not to be uploaded unless they have been recompiled
 * based on .net 2.0 ftp support
 * GUI for managing site definitions or FTP connection information (server, username, password, & remote directory). (project-independent & those saved in project solution)
 * accessing files from 'project explorer' like window (double click downloads a file and opens it)
@@ -9,13 +17,6 @@ _(based on mail from David Alpert, sharp develop community forums & my personal 
 * more than one connection open at the same time
 * local start iis & open page (via right click - 'view page')
 * publish release build to ftp
-* designer for ASP.NET
-* good error reporting
-* files that haven't been updated to not to be deployed/published all the time
-* DLL's not to be uploaded unless they have been recompiled
-* projects based on directory
-* code completion for asp.net & css
-* integration code behind with aspx - controls variables & stuff
 
 
 
