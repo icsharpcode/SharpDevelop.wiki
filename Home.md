@@ -30,6 +30,8 @@
     * [[Guideline for committing|CommitGuidelines]]
     * [[Screen Recordings|ScreenRecordingsForDevelopers]]
     * [[AddIn Writing Help]]
+    * [[Using the texteditor]]
+
 
 ## FAQ
 * Working with SharpDevelop
