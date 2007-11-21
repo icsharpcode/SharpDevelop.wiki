@@ -3,23 +3,25 @@
 These are the most important features. Hopefully they will be finished as soon as possible.
 
 * **Full support for generics**
-* **Boo console**
 * **Watch pad**
-* **Debugger Visualizers**
 * **Conditional breakpints**
-* **Run to cursor**
-* **Skip code marked as step through** (Forum-7834)
+* **Console**
+* **Rewrite local variables pad** (again)
+* **Allow attaching to running applications**
 
 # Medium priority
 
 If I am not in the mood to work on any high priority features, I will pick one of these :-)
 
-* **Allow attaching to running applications**
+* **Run to cursor**
+* **Skip code marked as step through** (Forum-7834)
+* **VBNet Modules variables** (Forum-6468)
+* **Consistent icons** (Forum-7460)
+
+* **Debugger Visualizers**
 * **Remote Debugging**
 * **Self-debugging, script debugging**
 * **Make exception box look bit better**
-* **VBNet Modules variables** (Forum-6468)
-* **Consistent icons** (Forum-7460)
 
 # Low priority
 
