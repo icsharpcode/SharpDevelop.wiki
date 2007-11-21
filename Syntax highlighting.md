@@ -3,7 +3,7 @@ The Texteditor uses socalled "XML Syntaxhightlighting Definition" (*.xshd) files
 ## Attach a syntaxhighlighting to the Text editor
 To attach a syntaxhighlighting to the editor use following code:
 `{{
-string dir = "ressources\highlighting\"; // Insert the path to your xshd-files.
+string dir = "resources\highlighting\"; // Insert the path to your xshd-files.
 FileSyntaxModeProvider fsmProvider; // Provider
 if (Directory.Exists(dir))
 {
@@ -12,6 +12,7 @@ if (Directory.Exists(dir))
     txtSQL.SetHighlighting("YourHighlighting"); // Activate the highlighting, use the name from the SyntaxDefinition node.
 }
 `}}
+
 
 ## Creating custom XSHD-Files
 To create custom XSHD-files you might want to know how the structure of such a file is:
