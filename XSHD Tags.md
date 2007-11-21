@@ -25,7 +25,7 @@ Contains a list of "Property"-Tags.
 Defines the rendering of all digits in the definition.
 
 #### Attributes
-* **name:** _Optional._ Just sets a name for the element, in case of the &lt;Digits&gt;-Element, set it to "Digits".
+* **name:** _Optional._ Just sets a name for the element, in case of the &lt;Digits&gt;-element, set it to "Digits".
 * **bold:** _Optional._ Accepts "true" or "false". Defines if the digits are rendered bold or not.
 * **italic:** _Optional._ Accepts "true" or "false". Defines if the digits are rendered italic or not.
 * **color:** _Optional._ Accepts all color names from System.Drawing.Color. Defines the color of the text.
@@ -33,4 +33,51 @@ Defines the rendering of all digits in the definition.
 
 #### Example
 `{{<esc><Digits name="Digits" bold="false" italic="false" color="DarkBlue" /></esc>`}}
-## Rulesets
+
+## Rule sets
+The RuleSets tag defines the rule sets that are used in the mode, it's just a grouping of the set of rule sets for a mode. You can connect rule sets with each other. Note that all modes are defined in a flat structure even if they are used recursively.
+
+For an example of a mode that uses multiple rule sets see the XML-mode. There is a top level rule-set and and another rule-set that handles highligting within a tag, i.e., between &lt; and &gt;.
+
+### Rule set
+Each rule set is a set of keyword lists, spans and additional rules like MarkPrevious and MarkFollowing.
+
+#### Attributes
+* **name:** Each rule set should have a name, except the default rule set. The highlighting parser will look for the default rule set.
+* **reference:** _Optional._ With this you can reference a rule set from another highlighting definition. (Like the extends attribute in &lt;SyntaxDefinition&gt;.)
+* **ignorecase:** _Optional._ Accepts "true" and "false". Defines if the character caseing is important for the highlighting of the keywords.
+* **noescapesequences:** _Optional._ _Obsolete._ Accepts "true" and "false". Defines if the rule set has escape sequences or not.
+* **escapecharacter:** _Optional._ Accepts a char. Defines the escape character for the rule set.
+
+#### Example
+`{{<esc>
+<SyntaxDefinition name="Example">
+    <!&ndash;&ndash; ... &ndash;&ndash;>
+
+    <RuleSets>
+        <RuleSet ignorecase="true">
+            <!&ndash;&ndash; ... &ndash;&ndash;>
+        </RuleSet>
+    </RuleSets>
+</SyntaxDefinition>
+</esc>`}}
+
+### Delimiters
+Defines the delimiting characters of the syntax, e.g., the characters that, "break up" a line into separate symbols, typically key words. It is not necessary, or desirable to include the characters that denot the start or end of a span. Space and Tab are implicitly defined as delimeters and they don't need to be includeded explicitly (this will probably be changed at some future time).
+
+#### Example
+`{{<esc>
+<SyntaxDefinition name="Example">
+    <!&ndash;&ndash; ... &ndash;&ndash;>
+
+    <RuleSets>
+        <RuleSet ignorecase="true">
+            <Delimiters>&amp;amp;&amp;lt;&amp;gt;~!@$%^*()-+=|\#/{}[]:;"' ,	.?</Delimiters>
+            
+            <!&ndash;&ndash; ... &ndash;&ndash;>
+        </RuleSet>
+    </RuleSets>
+</SyntaxDefinition>
+</esc>`}}
+
+### Spans
