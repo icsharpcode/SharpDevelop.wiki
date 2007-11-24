@@ -5,3 +5,5 @@ The SharpDevelop texteditor was designed as a text editor for Integrated Develop
 * Code completion support
 
 On the following pages you might find valueable information about how to setup a syntax highlighting, code folding, etc. If there is anything you can not find here. Please ask in the forums, but be sure to check the [[Texteditor FAQs]] first!
+
+If you need special information about a class or a class member, see the [[Documentation]].
