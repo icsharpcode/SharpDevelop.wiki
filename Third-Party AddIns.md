@@ -77,6 +77,11 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>No    </td>
 <td>Yes    </td>
 <td>No</td>
+</tr><tr>
+<td><a href="http://hem.bredband.net/dotnet/selectword/">SharpSelectWord</a>                                             </td>
+<td>No    </td>
+<td>Yes    </td>
+<td>No</td>
 </tr>
 </table>
 
