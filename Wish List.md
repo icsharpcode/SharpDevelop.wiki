@@ -16,10 +16,10 @@
 * VIM plugin or integration
 * emacs plugin or integration
 
-# UI Toolkit support
-* Support for WPF - coming in SharpDevelop 3.0
-* Integration with gtksharp/glade
-* Support for wx.Net, the CLI wrapper for wxWidgets
+It's very good to have the posibility to add a new keyword to the task list, but no highlight can be set to thi word, it would be nice to have that posibility.
+I found that HACK, UNDONE, TODO and FIXME have the highlight attribute in the archive call CSharp-Mode.xshd, If you have no time, Perhaps if you tell me how to add this feature inside SD, I can try to modify the sources myself, and contribute with you
+Best Regard
+Juan Manuel Ollé
 
 # Tool support
 * An UML Modelling Tool with Round Trip Engineering
