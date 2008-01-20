@@ -2,11 +2,9 @@
 
 These are the most important features. Hopefully they will be finished as soon as possible.
 
-* **Full support for generics**
 * **Watch pad**
 * **Conditional breakpints**
 * **Console**
-* **Rewrite local variables pad** (again)
 * **Allow attaching to running applications**
 
 # Medium priority
@@ -21,7 +19,6 @@ If I am not in the mood to work on any high priority features, I will pick one o
 * **Debugger Visualizers**
 * **Remote Debugging**
 * **Self-debugging, script debugging**
-* **Make exception box look bit better**
 
 # Low priority
 
