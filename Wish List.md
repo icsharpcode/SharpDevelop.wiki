@@ -38,7 +38,10 @@ Juan Manuel Ollé
     * Option to integrate with team-based bug tracker backends
     * Integration with SCM system (subversion etc.) to link bugs to SCM revisions 
 * Support for deploying and debugging CF applications on mobile devices.
-* MsBee support: Compiling vs2005 projects against dotnet1.1 (see http://www.codeplex.com/Wiki/View.aspx?ProjectName=MSBee for details)
+* MsBee support: Compiling vs2005 projects against dotnet1.1 (see [http://www.codeplex.com/Wiki/View.aspx?ProjectName=MSBee](http://www.codeplex.com/Wiki/View.aspx?ProjectName=MSBee) for details)
+    * adding msbee includes to msbuild-script
+    * calling build from sd
+    * preventing formsdesigner from inserting dotnet1.1 incompatible api-calls
 
 
 # Debugging
