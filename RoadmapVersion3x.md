@@ -18,6 +18,11 @@ Areas for improvement:
 * [[Debugger|DebuggerPlans]]
 * Add formatting options for NRefactory-generated code.
 * Database Tools (see [Dickon's blog](http://community.sharpdevelop.net/blogs/dickonfield/default.aspx) - help welcome)
+    * What about using the Databaseengine "MyMeta.dll" of [MyGeneration](http://sourceforge.net/projects/mygeneration)? It 
+*** is open Source, 
+*** has a database-ddl-dom, 
+*** has drivers vor many different database-systems/uml/xml (oledb, oracle, sqllite, uml, ...
+*** can persist its ddl-dom to/from xml
 * Context-dependant code completion: determine the type an expression in a certain context needs to have. Can be used to improve code-completion in many cases; is required for code-completion on implicitly typed lambda expressions
 
 New features:
