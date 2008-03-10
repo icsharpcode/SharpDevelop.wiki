@@ -29,6 +29,11 @@ Juan Manuel Ollé
     * DatabaseBrowser
     * Generic stored procedures support
     * TransformationsEditor (for OR-mapping between code and database)
+    * What about using the Databaseengine "MyMeta.dll" of [MyGeneration](http://sourceforge.net/projects/mygeneration)? It 
+*** is open Source,
+*** has a database-ddl-dom,
+*** has drivers vor many different database-systems/uml/xml (oledb, oracle, sqllite, uml, ...
+*** can persist its ddl-dom to/from xml
 * .ico editor (integrate some available open source editor)
 * CodeMetrics - Help with the "BIG PICTURE" of an application:
     * Code Diagram: UML diagrams maintained synchronously with code text.
