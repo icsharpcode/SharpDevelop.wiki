@@ -1,10 +1,10 @@
 # Introduction
 In this section I will describe how to create a simple code folding.
 
-For this purpose I have created a small sample application. It creates code folding for a small programming language I made up myself called VariX. For this code we will make a code folding.
+For this purpose I have created a small sample application. It creates code folding for a small programming language I made up myself, called VariX. But it is just sample code and will not work and you even don't need to know anything about that language. For this "code" we will make a code folding:
 
 `{{<esc>def function FuncName(val Name : Type) : Type
-	return Value;
+	return value;
 enddef;
 
 def procedure ProcName(val Name : Type)
@@ -12,9 +12,40 @@ def procedure ProcName(val Name : Type)
 enddef;</esc>`}}
 
 That is enough for introduction. Now I will describe how this works.
-# Overview over the folding system
 
-#### Code
+# Overview over the folding system
+To create your own folding, you have to implement the IFoldingStrategy interface. It is located at the ICSharpCode.TextEditor.Document-namespace. This interface has one method called _GenerateFoldMarkers_ it creates a list of _FoldMarkers_.
+
+The IDocument interface has a property called _FoldingStrategy_. There you can attach your created folding strategy.
+
+`{{
+// Folding strategy
+public class MyFolding : IFoldingStrategy
+{
+	public List<FoldMarker> GenerateFoldMarkers(IDocument document, string fileName, object parseInformation)
+	{
+		// TODO : Create your FoldMarkers here
+	}
+}
+`}}
+
+To initialize folding use this code:
+
+`{{
+// Initialize folding, attach your strategy.
+this.textEditorControl1.Document.FoldingManager.FoldingStrategy = new MyFolding();
+// Update folding markers, call whenever you need to update the folding markers.
+// Especially when the text in the texteditor has been changed.
+this.textEditorControl1.Document.FoldingManager.UpdateFoldings(null, null);
+`}}
+
+The _UpdateFoldings_ method used above calls our _GenerateFoldMarkers_ method.
+
+That is all you need to know to create your own foldings. **If you have any further questions, please ask in the forum and I will try to improve this little tutorial. I would really like to know what you think about this tutorial, because I'm not good at writing tutorials, I want to improve my writing.**
+
+# Code
+Here is my full sample code.
+
 `{{<esc>
 using System;
 using System.Collections.Generic;
@@ -97,7 +128,7 @@ namespace TextEditorTest
 			this.textEditorControl1.Name = "textEditorControl1";
 			this.textEditorControl1.Size = new System.Drawing.Size(268, 249);
 			this.textEditorControl1.TabIndex = 0;
-			this.textEditorControl1.Text = "def function FuncName(val Name : Type) : Type\r\n\treturn Value;\r\nenddef;\r\n" +
+			this.textEditorControl1.Text = "def function FuncName(val Name : Type) : Type\r\n\treturn value;\r\nenddef;\r\n" +
 			"\r\ndef procedure ProcName(val Name : Type)\r\n\t; More lines ...\r\nenddef;";
 			// 
 			// MainForm
