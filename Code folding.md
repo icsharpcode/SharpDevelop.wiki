@@ -41,7 +41,12 @@ this.textEditorControl1.Document.FoldingManager.UpdateFoldings(null, null);
 
 The _UpdateFoldings_ method used above calls our _GenerateFoldMarkers_ method.
 
-That is all you need to know to create your own foldings. **If you have any further questions, please ask in the forum and I will try to improve this little tutorial. I would really like to know what you think about this tutorial, because I'm not good at writing tutorials, I want to improve my writing.**
+That is all you need to know to create your own foldings.
+
+# Conclusion
+I hope this little information helped you to create your own folding. See the full sample code below.
+
+**If you have any further questions, please ask in the forum and I will try to improve this little tutorial. I would really like to know what you think about this tutorial, because I'm not good at writing tutorials, I want to improve my writing.**
 
 # Code
 Here is my full sample code.
@@ -65,7 +70,7 @@ namespace TextEditorTest
 		/// <summary>
 		/// Program entry point.
 		/// </summary>
-		[STAThread]
+		&#0091;STAThread]
 		private static void Main(string[] args)
 		{
 			Application.EnableVisualStyles();
