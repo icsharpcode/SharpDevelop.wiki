@@ -7,7 +7,7 @@ ICSharpCode.TextEditor.TextArea.SelectionManager provides following members:
 <td>Removes the current selection</td>
 <tr>
 <td>IsSelected(int offset)</td>
-<td>Returns true, if the offset offset is in the selected range.</td>
+<td>Returns true, if the offset is in the selected range.</td>
 </tr>
 </table>
 
