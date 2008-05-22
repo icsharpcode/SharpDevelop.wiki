@@ -22,7 +22,7 @@ The IDocument interface has a property called _FoldingStrategy_. There you can a
 // Folding strategy
 public class MyFolding : IFoldingStrategy
 {
-	public List<FoldMarker> GenerateFoldMarkers(IDocument document, string fileName, object parseInformation)
+	public List&lt;FoldMarker&gt; GenerateFoldMarkers(IDocument document, string fileName, object parseInformation)
 	{
 		// TODO : Create your FoldMarkers here
 	}
@@ -152,7 +152,7 @@ namespace TextEditorTest
 	}
 	
 	/// <summary>
-	/// The class to generate the foldings, it implements ICSharpCode.TextEditor.Document.IFolding
+	/// The class to generate the foldings, it implements ICSharpCode.TextEditor.Document.IFoldingStrategy
 	/// </summary>
 	public class VariXFolding : IFoldingStrategy
 	{
