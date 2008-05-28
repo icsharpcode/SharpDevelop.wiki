@@ -1,37 +1,32 @@
 # High priority
-
 These are the most important features. Hopefully they will be finished as soon as possible.
 
+* **Console**
 * **Watch pad**
 * **Conditional breakpints**
-* **Console**
-* **Allow attaching to running applications**
+* **Conditional exceptions**
+* **Conditional MDAs**
+* **Editable variable values**
 
 # Medium priority
-
 If I am not in the mood to work on any high priority features, I will pick one of these :-)
 
+* **Allow attaching to running applications**
 * **Run to cursor**
+* **$exception variable**
 * **Skip code marked as step through** (Forum-7834)
 * **VBNet Modules variables** (Forum-6468)
 * **Consistent icons** (Forum-7460)
 
-* **Debugger Visualizers**
-* **Remote Debugging**
-* **Self-debugging, script debugging**
-
 # Low priority
-
 I agree that the following ideas might be good, but until other important features are implemented these must wait.
 
-* **Some vidoes**
-* **MDA**s
-* **IL level debugging** - Does anyone want this feature?
+* **Debugger Visualizers**
+* **Remote Debugging**
 * **Edit and Continue support** - That's **a lot of work**, but I hope it will be done once. Reusing Mono compiler seems unfeasable so I guess IL diff would be way to go. This would not perform really well (needs complete recompilation), but better something then nothing.
-
+* **Some vidoes**
 
 # Refused features
-
 Sorry, I either think these ideas are not good at all or they are not worth the effort. If you produce a really good argument, you may change my mind :-)
 
 * **Debug unmanaged/mixed code (like C++)** - It is too much work and I doubt anyone would use it. However, if you know good managed wrapper of unmanaged debugging API or if you know any open-source **managed** Debugger of unmanaged code, let me know.
