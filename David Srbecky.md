@@ -9,6 +9,9 @@
 <td>MSN: dsrbecky(at)gmail.com</td>
 </tr><tr>
 <td> </td>
+<td>XMPP: dsrbecky(at)gmail.com</td>
+</tr><tr>
+<td> </td>
 <td>Skype: dsrbecky</td>
 </tr><tr>
 <td> </td>
