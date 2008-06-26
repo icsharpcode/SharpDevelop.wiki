@@ -11,9 +11,7 @@ These are the most important features. Hopefully they will be finished as soon a
 # Medium priority
 If I am not in the mood to work on any high priority features, I will pick one of these :-)
 
-* **Allow attaching to running applications**
 * **Run to cursor**
-* **$exception variable**
 * **Skip code marked as step through** (Forum-7834)
 * **VBNet Modules variables** (Forum-6468)
 * **Consistent icons** (Forum-7460)
