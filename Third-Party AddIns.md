@@ -82,6 +82,11 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>No    </td>
 <td>Yes    </td>
 <td>Yes</td>
+</tr><tr>
+<td><a href="http://www.codeplex.com/sharpdevstylecop">StyleCop Integration - Source Code Analysis</a>                   </td>
+<td>No    </td>
+<td>No    </td>
+<td>Yes</td>
 </tr>
 </table>
 
