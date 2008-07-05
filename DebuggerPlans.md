@@ -11,7 +11,6 @@ These are the most important features. Hopefully they will be finished as soon a
 # Medium priority
 If I am not in the mood to work on any high priority features, I will pick one of these :-)
 
-* **Run to cursor**
 * **VBNet Modules variables** (Forum-6468)
 * **Consistent icons** (Forum-7460)
 
