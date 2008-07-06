@@ -12,7 +12,6 @@ These are the most important features. Hopefully they will be finished as soon a
 If I am not in the mood to work on any high priority features, I will pick one of these :-)
 
 * **VBNet Modules variables** (Forum-6468)
-* **Consistent icons** (Forum-7460)
 
 # Low priority
 I agree that the following ideas might be good, but until other important features are implemented these must wait.
