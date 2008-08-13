@@ -1,8 +1,7 @@
-The SharpDevelop "Montferrer" (3.0) version is based on Microsoft .NET Framework 3.0 (WPF, WCF, WF and CardSpace technologies). Development started on 22nd December 2006.
+The SharpDevelop "Montferrer" (3.0) version is based on Microsoft .NET Framework 3.5. Development started on 22nd December 2006.
 
 # What's already in there
-The Alpha versions on the [build server](http://build.sharpdevelop.net/BuildArtefacts/) already contain (incomplete) C# 3.0 code completion support, a class diagram AddIn and the beginning of what will become the WPF Designer.
-Do not expect these preview builds to be stable - we might temporarily remove features when we work on central parts, e.g. the work for SD2-1234 will require removing the forms designer for a short amount of time.
+Integration builds are available on our [build server](http://build.sharpdevelop.net/BuildArtefacts/). These represent work in progress and might break.
 
 # Goals
 Areas we expect problems
@@ -52,4 +51,6 @@ Nice to have ("wish list" - not assigned, but would be great if contributed):
 * UI rewrite for SharpDevelop to move from Windows Forms to WPF. This is planned for later releases. However, prototyping such a WPF "frame" is very welcome in the Montferrer time frame.
 
 # Release Plans
-* no dates
+* Beta 1: 2/19/2008
+* Beta 2: planned August 2008
+* Beta 3: planned (reason: WPF designer)
