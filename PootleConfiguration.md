@@ -25,3 +25,7 @@ http://translate.sourceforge.net/wiki/pootle/startup_options
 ## Pootle Preferences
 
 C:\Pootle\Python25\Lib\site-packages\Pootle - location of .prefs files
+
+## Administration
+
+http://translate.sourceforge.net/wiki/pootle/permissions
