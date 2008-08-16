@@ -9,25 +9,30 @@ Integration builds are available on our [build server](http://build.sharpdevelop
 General:
 
 * The frame (workbench) is using WPF instead of Windows Forms
+* New localization model for WPF
 * New functionality will be added with WPF, not Windows Forms
+* No new XmlForms, no modifications to existing XmlForms (instead rewrite in WPF)
 
 Plans, Ideas:
 
 * Rewrite the text editor to be based on WPF, add more extensibility points
+* User-configurable shortcuts, shortcuts compatible with VS
 * Switch the tree-view based pads to WPF for ease of design (Project, Classes, Unit Tests)
-* Change the start page from Web browser control to WPF document
-* Support multiple selection in Project pad
 * Add Profiler (Siegfried Pammer)
 * Add Database Explorer (Matt Ward)
+* Change the start page from Web browser control to WPF document
+* Support multiple selection in Project pad
 * Think Maintainability (in terms of our source code and quality tools to integrate)
-* New localization model for WPF
-* No new XmlForms, no modifications to existing XmlForms (instead rewrite in WPF)
-* User-configurable shortcuts, shortcuts compatible with VS
+* Optional: new splash screen implementation [more infos](http://blogs.msdn.com/jgoldb/archive/2008/08/12/what-s-new-in-wpf-3-5-sp1-splash-screen-to-improve-perceived-startup-perf.aspx)
 
 Feature changes:
 
 * Make IL backend binding a sample
 * Make Component Inspector a sample
+
+Wish list:
+
+* Complete WF designer rewrite
 
 # Non-Goals
 * Ribbon UI. The license for ribbons is not suitable for open source projects.
