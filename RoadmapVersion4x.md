@@ -39,7 +39,7 @@ Wish list:
 * Everything WPF. Rewriting addins just because they use Windows Forms is not planned.
 
 # Process Changes
-* New Translation Web application (ASP.NET-based, Entity Framework, WCF, SQL Server 2008)
+* New Translation Web application (ASP.NET-based, Entity Framework, WCF, SQL Server 2008) [[TWAImplementationNotes|Translation Web Application]]
 * New pre-commit hook to check for adding / changing of .xfrm's and prohibit checkin (using CaptainHook framework)
 * Integration of Subversion repository with Gemini bug tracker (using CaptainHook framework)
 
