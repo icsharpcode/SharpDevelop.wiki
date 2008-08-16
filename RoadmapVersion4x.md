@@ -15,6 +15,7 @@ Plans, Ideas:
 
 * Rewrite the text editor to be based on WPF, add more extensibility points
 * Switch the tree-view based pads to WPF for ease of design (Project, Classes, Unit Tests)
+* Change the start page from Web browser control to WPF document
 * Support multiple selection in Project pad
 * Add Profiler (Siegfried Pammer)
 * Add Database Explorer (Matt Ward)
@@ -31,6 +32,11 @@ Feature changes:
 # Non-Goals
 * Ribbon UI. The license for ribbons is not suitable for open source projects.
 * Everything WPF. Rewriting addins just because they use Windows Forms is not planned.
+
+# Process Changes
+* New Translation Web application
+* New pre-commit hook to check for adding / changing of .xfrm's and prohibit checkin
+* Integration of Subversion repository with Gemini bug tracker
 
 # Release Plans
 * no dates
