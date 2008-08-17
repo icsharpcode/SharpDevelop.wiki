@@ -1,3 +1,5 @@
+Working name: SharpDevelop Phaistos ([Phaistos Disc](http://en.wikipedia.org/wiki/Phaistos_Disc), thanks Markus)
+
 ## Non-Goals
 
 * ...
