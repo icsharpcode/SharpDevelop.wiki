@@ -6,7 +6,7 @@ Integration builds are available on our [build server](http://build.sharpdevelop
 # Goals
 Areas we expect problems
 
-* WPF Designer
+* [[WPF Designer|WPFDesignerImplementationNotes]]
 
 Areas we need to rewrite SharpDevelop:
 
@@ -16,7 +16,7 @@ Areas for improvement:
 
 * [[Debugger|DebuggerPlans]]
 * Add formatting options for NRefactory-generated code.
-* Database Tools (see [Dickon's blog](http://community.sharpdevelop.net/blogs/dickonfield/default.aspx) - help welcome)
+* REMOVED Database Tools (see [Dickon's blog](http://community.sharpdevelop.net/blogs/dickonfield/default.aspx) - help welcome)
     * What about using the Databaseengine "MyMeta.dll" of [MyGeneration](http://sourceforge.net/projects/mygeneration)? It 
 *** is open Source, 
 *** has a database-ddl-dom, 
@@ -26,7 +26,7 @@ Areas for improvement:
 
 New features:
 
-* Windows Workflow Foundation  (WF) designer integration
+* REMOVED Windows Workflow Foundation  (WF) designer integration
 * Windows Presentation Foundation / XAML support
 * Class Designer (please see [Itai's blog](http://community.sharpdevelop.net/blogs/itaibh/default.aspx) - he is also looking for help)
 * [PowerShell](http://blogs.msdn.com/powershell/) (PS) templates / maybe PS integration
