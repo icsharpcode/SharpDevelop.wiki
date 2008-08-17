@@ -9,7 +9,7 @@ Integration builds are available on our [build server](http://build.sharpdevelop
 General:
 
 * The frame (workbench) is using WPF instead of Windows Forms
-* New localization model for WPF
+* New localization model for WPF (please see Go To dialog)
 * New functionality will be added with WPF, not Windows Forms
 * No new XmlForms, no modifications to existing XmlForms (instead rewrite in WPF)
 
