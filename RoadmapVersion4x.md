@@ -23,6 +23,8 @@ Plans, Ideas:
 * Change the start page from Web browser control to WPF document
 * Support multiple selection in Project pad
 * Think Maintainability (in terms of our source code and quality tools to integrate)
+    * [ConQAT](http://conqat.cs.tum.edu/index.php/What_is_ConQAT%3F) (see also [Clone Detective](http://www.codeplex.com/CloneDetectiveVS))
+    * [Source Monitor](http://www.campwoodsw.com/sourcemonitor.html)
 * Optional: new splash screen implementation [more infos](http://blogs.msdn.com/jgoldb/archive/2008/08/12/what-s-new-in-wpf-3-5-sp1-splash-screen-to-improve-perceived-startup-perf.aspx)
 
 Feature changes:
