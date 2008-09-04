@@ -2,11 +2,15 @@ We have set up a [build server for SharpDevelop](http://build.sharpdevelop.net/)
 
 We are using [Subversion](http://subversion.tigris.org/). To be able to use Subversion, you must make sure that the TCP/UDP port 3690 is open on your firewall. You can use anonymous / no password to retrieve the sources. The most convenient way to access our repository is to use [TortoiseSVN](http://tortoisesvn.tigris.org/).
 
+SharpDevelop 4.0:
+
+`svn co svn://svnmirror.sharpdevelop.net/sharpdevelop/trunk/SharpDevelop SharpDevelop40`
+
 SharpDevelop 3.0:
 
-`svn co svn://svnmirror.sharpdevelop.net/sharpdevelop/trunk/SharpDevelop SharpDevelop30`
+`svn co svn://svnmirror.sharpdevelop.net/sharpdevelop/branches/3.0/SharpDevelop SharpDevelop30`
 
-SharpDevelop 2.1:
+SharpDevelop 2.1+2.2:
 
 `svn co svn://svnmirror.sharpdevelop.net/sharpdevelop/branches/2.1/SharpDevelop SharpDevelop21`
 
