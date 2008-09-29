@@ -15,7 +15,7 @@ General:
 
 Plans, Ideas:
 
-* Rewrite the text editor to be based on WPF, add more extensibility points
+* Rewrite the text editor to be based on WPF, add more extensibility points (see [[AvalonEdit]])
 * User-configurable shortcuts, shortcuts compatible with VS
 * Switch the tree-view based pads to WPF for ease of design (Project, Classes, Unit Tests)
 * Add Profiler (Siegfried Pammer)
