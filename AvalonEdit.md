@@ -8,5 +8,9 @@ AvalonEdit is the name of the new WPF-based text editor in SharpDevelop 4.x "Mir
 
 * [WPF Text Blog](http://blogs.msdn.com/text/) (quite a few interesting blog posts)
 * [A fast font drop down list](http://www.bennedik.de/2007/10/wpf-fast-font-drop-down-list.html)
+* [Advanced Text Formatting](http://msdn.microsoft.com/en-us/library/ms754036.aspx)
 
 # Links to Algorithms
+
+* [Interval Tree](http://en.wikipedia.org/wiki/Interval_tree#Augmented_tree)
+
