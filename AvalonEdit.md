@@ -1,5 +1,15 @@
 AvalonEdit is the name of the new WPF-based text editor in SharpDevelop 4.x "Mirador"
 
+# Blogs Posts / Articles on AvalonEdit
+
+## From the Team
+
+* 
+
+## On the Web
+
+* 
+
 # VS10
 
 * [Future Focus](http://blogs.msdn.com/charlie/archive/tags/Future+Focus/default.aspx) blog posts
