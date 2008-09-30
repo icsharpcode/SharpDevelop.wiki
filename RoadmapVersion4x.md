@@ -8,8 +8,9 @@ Integration builds are available on our [build server](http://build.sharpdevelop
 
 General:
 
-* The frame (workbench) is using WPF instead of Windows Forms
-* New localization model for WPF (please see Go To dialog)
+* The frame (workbench) is using WPF instead of Windows Forms (started with rev:3295 in 3.0wpf branch)
+* Change Options dialog to allow WPF option panels (rev:3568)
+* New localization model for WPF (please see Go To dialog) (rev:3295 in 3.0wpf branch)
 * New functionality will be added with WPF, not Windows Forms
 * No new XmlForms, no modifications to existing XmlForms (instead rewrite in WPF)
 
@@ -20,7 +21,7 @@ Plans, Ideas:
 * Switch the tree-view based pads to WPF for ease of design (Project, Classes, Unit Tests)
 * Add Profiler (Siegfried Pammer)
 * Add Database Explorer (Matt Ward)
-* Change the start page from Web browser control to WPF document
+* Change the start page from Web browser control to WPF document (rev:3490)
 * Support multiple selection in Project pad
 * Think Maintainability (in terms of our source code and quality tools to integrate)
     * [ConQAT](http://conqat.cs.tum.edu/index.php/What_is_ConQAT%3F) (see also [Clone Detective](http://www.codeplex.com/CloneDetectiveVS))
@@ -31,6 +32,7 @@ Feature changes:
 
 * Make IL backend binding a sample
 * Make Component Inspector a sample
+* Remove Options panel for editing syntax highlighting definitions (rev:3568)
 
 Wish list:
 
