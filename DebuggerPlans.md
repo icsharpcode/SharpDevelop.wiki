@@ -1,21 +1,17 @@
 # High priority
 These are the most important features. Hopefully they will be finished as soon as possible.
 
-* **Console**
-* **Watch pad**
-* **Conditional breakpints**
 * **Conditional exceptions**
 * **Conditional MDAs**
 * **Editable variable values**
+* **Debugger Visualizers**
 
 # Medium priority
 If I am not in the mood to work on any high priority features, I will pick one of these :-)
 
-
 # Low priority
 I agree that the following ideas might be good, but until other important features are implemented these must wait.
 
-* **Debugger Visualizers**
 * **Remote Debugging**
 * **Edit and Continue support** - That's **a lot of work**, but I hope it will be done once. Reusing Mono compiler seems unfeasable so I guess IL diff would be way to go. This would not perform really well (needs complete recompilation), but better something then nothing.
 * **Some vidoes**
