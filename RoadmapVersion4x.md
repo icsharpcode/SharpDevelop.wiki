@@ -16,6 +16,7 @@ General:
 
 Plans, Ideas:
 
+* Bug tracking support, similar to OnTime - Gurdeep Sira
 * Rewrite the text editor to be based on WPF, add more extensibility points (see [[AvalonEdit]])
 * User-configurable shortcuts, shortcuts compatible with VS
 * Switch the tree-view based pads to WPF for ease of design (Project, Classes, Unit Tests)
