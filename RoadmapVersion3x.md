@@ -6,7 +6,7 @@ Integration builds are available on our [build server](http://build.sharpdevelop
 # Goals
 Areas we expect problems
 
-* [[WPF Designer|WPFDesignerImplementationNotes]]
+* [[WPF Designer|WPFDesignerImplementationNotes]] (removed from 3.0, now planned for 4.0)
 
 Areas we need to rewrite SharpDevelop:
 
@@ -41,7 +41,7 @@ Feature changes:
 
 Nice to have ("wish list" - not assigned, but would be great if contributed):
 
-* Profiling support
+* Profiling support (Siegfried is working on this for SharpDevelop 3.1)
 * Unit Tests: "Create unit tests" feature
 * "GAT-like" templating system [see GAT](http://msdn2.microsoft.com/en-us/teamsystem/aa718948.aspx)
 
@@ -52,5 +52,7 @@ Nice to have ("wish list" - not assigned, but would be great if contributed):
 
 # Release Plans
 * Beta 1: 2/19/2008
-* Beta 2: planned August 2008
-* Beta 3: planned (reason: WPF designer)
+* Beta 2: 8/22/2008
+* Beta 3: 12/15/2008
+* Release candidate: 01/22/2009
+* 3.0.0: planned (February 2009)
