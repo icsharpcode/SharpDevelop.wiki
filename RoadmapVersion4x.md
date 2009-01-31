@@ -1,4 +1,6 @@
-SharpDevelop "Mirador" (4.0) is based on Microsoft .NET Framework 3.5 SP1 (RTM: .NET 4.0). Development started with a WPF frame prototype on 5th August 2008.
+SharpDevelop "Mirador" (4.0) is based on Microsoft .NET Framework 3.5 SP1 (RTM: .NET 4.0). Development started with a WPF frame prototype on 5th August 2008. 
+
+This page is team-maintained.
 
 
 # Where to Download
@@ -16,7 +18,6 @@ General:
 
 Plans, Ideas:
 
-* Bug tracking support, similar to OnTime - Gurdeep Sira
 * Rewrite the text editor to be based on WPF, add more extensibility points (see [[AvalonEdit]])
 * User-configurable shortcuts, shortcuts compatible with VS
 * Switch the tree-view based pads to WPF for ease of design (Project, Classes, Unit Tests)
