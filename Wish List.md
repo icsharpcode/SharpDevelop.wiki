@@ -62,6 +62,10 @@ Juan Manuel Ollé
 * Automatically close brackets and parenthesis in javascript like it is done in c#.
 * Most important is Web Services.  Navigate to URL and auto-generate wrappers for web method calls in that web service.  Save namespace and class name as web reference properties, so in case you like to change them from the generated default, you can update the web service wrapper class without having to edit that code file each time.
 
+# XAML support
+* Folding on all elements
+* Autocomplete for attached properties, dependency properties
+* Support for creating event handler in code from the xaml editor
 
 # Other features
 * Automatic Updater to scan addins and check for updates at their reference sites
