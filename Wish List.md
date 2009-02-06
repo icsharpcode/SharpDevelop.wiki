@@ -47,6 +47,7 @@ Juan Manuel Ollé
     * adding msbee includes to msbuild-script
     * calling build from sd
     * preventing formsdesigner from inserting dotnet1.1 incompatible api-calls
+* SourceMonitor support
 
 
 # Debugging
