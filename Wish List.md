@@ -67,6 +67,7 @@ Juan Manuel Ollé
 * Folding on all elements
 * Autocomplete for attached properties, dependency properties
 * Support for creating event handler in code from the xaml editor
+* Form preview
 
 # Other features
 * Automatic Updater to scan addins and check for updates at their reference sites
