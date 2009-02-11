@@ -55,4 +55,4 @@ Nice to have ("wish list" - not assigned, but would be great if contributed):
 * Beta 2: 8/22/2008
 * Beta 3: 12/15/2008
 * Release candidate: 01/22/2009
-* 3.0.0: planned (February 2009)
+* 3.0.0: 02/10/2009
