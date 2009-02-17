@@ -6,7 +6,7 @@ SharpDevelop 4.0:
 
 `svn co svn://svnmirror.sharpdevelop.net/sharpdevelop/trunk/SharpDevelop SharpDevelop40`
 
-SharpDevelop 3.0:
+SharpDevelop 3.0+3.1:
 
 `svn co svn://svnmirror.sharpdevelop.net/sharpdevelop/branches/3.0/SharpDevelop SharpDevelop30`
 
@@ -26,7 +26,7 @@ After this initial checkout, you can keep up to date by issuing the following co
 
 `svn update`
 
-If you want to switch between SharpDevelop 2.0 and SharpDevelop 2.1, use the command `svn switch`, specifying the new URL as parameter.
+If you want to switch between SharpDevelop 3.0 and SharpDevelop 4.0, use the command `svn switch`, specifying the new URL as parameter.
 
 `svn switch svn://svnmirror.sharpdevelop.net/sharpdevelop/trunk/SharpDevelop`
 
