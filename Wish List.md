@@ -1,25 +1,19 @@
 # Language support
 * Integration of C++/CLI
-* IronPython support.
 * A# (Ada for .NET) Support http://asharp.martincarlisle.com/
 * Full Support for the "My"-Namespace (e. g. MySettings)
-* C# 3.0 (LINQ) - coming in SharpDevelop 3.0
-* VB 9.0 (LINQ)
+ VB 9.0 (LINQ)
 * Integration of ANSI C
 * Portable.NET Backend
 
 # Editor enhancements
 * AutoComplete feature (CTRL+Space) shows the entire list of APIs and Classes that your project references, and if you choose one that there's no import in this document (i.e. using Blablabla) it automatic includes the import (Eclipse like).
-* Automatically start code completion when typing (remove the need to press Ctrl+Space, unless you want to use classes from other namespaces)
+* Automatically start code completion when typing - already implemented for C# in SharpDevelop 3, still missing for VB
 * Trigger automatic indentation when pasting code.
 * Spellchecker
 * VIM plugin or integration
 * emacs plugin or integration
 
-It's very good to have the posibility to add a new keyword to the task list, but no highlight can be set to thi word, it would be nice to have that posibility.
-I found that HACK, UNDONE, TODO and FIXME have the highlight attribute in the archive call CSharp-Mode.xshd, If you have no time, Perhaps if you tell me how to add this feature inside SD, I can try to modify the sources myself, and contribute with you
-Best Regard
-Juan Manuel Ollé
 
 # Tool support
 * An UML Modelling Tool with Round Trip Engineering
