@@ -7,7 +7,6 @@ The SharpDevelop team does not have time for these features; please be so kind a
 * Pretty Printer - Finish the output for C# and VB in NRefactory (see NRefactory in src\Libraries\NRefactory)
 * [[Refactoring|RefactoringPlans]] (requires the pretty printer)
 * Unit Test for all cases you can imagine.
-* Profiling support
 * VB 9.0 (LINQ) parser and code-completion support
     * Parser: nearly complete, only missing XML literals (but those don't seem trivial to me - do they have their own lexical grammar?)
     * Parser unit tests: there are nearly no tests for the new language features
