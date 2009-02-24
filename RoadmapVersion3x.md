@@ -35,7 +35,7 @@ New features:
 
 Feature changes:
 
-* NAnt support will be removed (happend in rev 2192:2193)
+* NAnt support will be removed (happened in rev 2192:2193)
 * NDoc support will be removed, to be replaced with support for [Sandcastle](http://blogs.msdn.com/sandcastle/) (happened in rev 2658, [SHFB](http://codeplex.com/SHFB/))
 * NCover (code coverage) will be replaced (happened in rev 2744, replaced with [PartCover](http://sourceforge.net/projects/partcover))
 
@@ -44,6 +44,7 @@ Nice to have ("wish list" - not assigned, but would be great if contributed):
 * Profiling support (Siegfried is working on this for SharpDevelop 3.1)
 * Unit Tests: "Create unit tests" feature
 * "GAT-like" templating system [see GAT](http://msdn2.microsoft.com/en-us/teamsystem/aa718948.aspx)
+
 
 
 
