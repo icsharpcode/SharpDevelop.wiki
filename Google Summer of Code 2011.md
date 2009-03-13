@@ -96,6 +96,15 @@ This is other approach to Edit and Continue.  It is more general, but also slowe
 Mono.Cecil is probably best for reading the assemblies.
 
 {BR}
+#### ** VB 9.0 (LINQ) code-completion support **
+This involves adding support for the new VB 9.0 features to SharpDevelop's code-completion engine. This is shared between C# and VB, so some features for LINQ support are already present and just need some adjustment because VB has different LINQ features.
+
+{BR}
+#### ** VB 9.0 parser (XML literals) **
+The VB parser in NRefactory needs to be improved for VB 9.0. The main task would be to add support for XML literals. This requires adding the node types to the abstract source tree; and implementing a lexer and parser for VB's XML literals. The existing VB lexer needs to enter some kind of special mode when it detects an XML literal, as VB uses different lexical rules in XML literals. See the VB specification for details.
+Knowledge of LL-parsers is required.
+
+{BR}
 #### ** Pretty Printer **
 Difficulty: Easy
 
@@ -156,7 +165,7 @@ so some tweaks to the VIM source code might be necessary.
 #### ** Emacs plugin or integration **
 Difficulty: ?
 
-VIM has been mentioned so to avoid religious wars, Emacs needs to be mentioned as well.
+VIM has been mentioned, so to avoid religious wars, Emacs needs to be mentioned as well.
 Feel free to investigate how difficult the same task would be in case of Emacs.
 
 {BR}
@@ -168,9 +177,6 @@ Integration with SCM system (subversion etc.) to link bugs to SCM revisions
 {BR}
 #### ** Customization of all keyboard shortcuts **
 Probably involves abstracting all actions to some kind of global list.
-
-{BR}
-#### ** VB 9.0 (LINQ) parser and code-completion support **
 
 {BR}
 #### ** Typed data set designer **
