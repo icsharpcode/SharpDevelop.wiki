@@ -35,7 +35,8 @@ For the whole timeline see [http://socghop.appspot.com/document/show/program/goo
 <td><a href="MattWard">Matt Ward</a></td>
 <td>Email: mrward(at)users.sourceforge.net</td>
 </tr><tr>
-<td><a href="http://www.icsharpcode.net/pub/relations/spuida.aspx">Bernhard Spuida</a></td>
+<td><a href="http://www.icsharpcode.net/pub/relations/spuida.aspx">Bernhard Spuida</a> </td>
+<td>Email: bernhard.spuida(at)gmail.com</td>
 </tr>
 </table>
 
@@ -96,7 +97,7 @@ You do not have to worry about the debugger/runtime side of this.  What we need 
 
 {BR}
 #### ** Edit and Continue for any language **
-Difficulty: Medium {BR}
+Difficulty: Medium  to hard{BR}
 Required skills: IL bytecode {BR}
 Mentor: David Srbecky
 
@@ -106,6 +107,7 @@ Mono.Cecil is probably best for reading the assemblies.
 
 {BR}
 #### ** VB 9.0 (LINQ) code-completion support **
+Difficulty: Varies {BR}
 This involves adding support for the new VB 9.0 features to SharpDevelop's code-completion engine. This is shared between C# and VB, so some features for LINQ support are already present and just need some adjustment because VB has different LINQ features.
 
 {BR}
@@ -170,23 +172,31 @@ Make it possible to edit the source code using all the VIM commands.  It is not 
 reimplement VIM in C# so the best way to go is probably to use take real VIM and make it play nice
 with SharpDevelop.  VIM has a usable COM interface, but it might not have all the necessary features
 so some tweaks to the VIM source code might be necessary.
+A "cheap" thing to do would be to just implement VIM shortcuts to replace the #Develop keyboard shortcuts.
 
 {BR}
 #### ** Emacs plugin or integration **
-Difficulty: ?
+Difficulty: Hard {BR}
 
 VIM has been mentioned, so to avoid religious wars, Emacs needs to be mentioned as well.
-Feel free to investigate how difficult the same task would be in case of Emacs.
+For implementing Emacs, the same considerations as for VIM hold true.
 
 {BR}
 #### ** Integrated Bug Tracking **
+Difficulty: varies {BR}
+
 Easy, fast, ready-to-go bug/feature tracking for a single developer {BR}
 Option to integrate with team-based bug tracker backends {BR}
 Integration with SCM system (subversion etc.) to link bugs to SCM revisions
 
 {BR}
 #### ** Customization of all keyboard shortcuts **
-Probably involves abstracting all actions to some kind of global list.
+Difficulty: Medium to hard {BR}
+
+Probably involves abstracting all actions to some kind of global list and providing a central accesspoint in the addin model where addins can retrieve and store shortcuts. Currently, each addin handles its own shortcuts, so this would probably entail some re-engineering of the addin model and implementation. A particular challenge will be avoiding conflicts between addins that use this mechanism and those that rely on the current model, as there are third party addins which may not be adapted to a new model.
 
 {BR}
 #### ** Typed data set designer **
+Difficulty: ? {BR}
+
+This is more or less self-explanatory.
