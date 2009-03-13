@@ -77,6 +77,15 @@ area which you like.
 
 See the dedicated page for [[Support for asp.net|ASP.NET Support]]
 
+#### ** XAML code-completion **
+Difficulty: Medium
+
+Extend the XAML code completion to include support for attached properties, events, and markup extensions.
+Some specific markup extensions like 'Binding' can also have code-completion for some of their properties (e.g. 'ElementName').
+
+Also, it might be a good idea to look at the new features in XAML 2009, the new version of XAML shipping with Visual Studio 2010.
+
+
 {BR}
 #### ** Edit and Continue for C# **
 Difficulty: Hard {BR}
