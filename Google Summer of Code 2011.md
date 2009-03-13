@@ -8,17 +8,26 @@ SharpDevelop is an open source IDE for C#, VB.NET and other languages on the .NE
 For more information see [http://www.icsharpcode.net/OpenSource/SD/](http://www.icsharpcode.net/OpenSource/SD/)
 
 # Timeline
-March 18 ~12 noon PDT / 19:00 UTC: List of accepted mentoring organizations published on the Google Summer of Code 2009 site. {BR}
-March 23 ~12 noon PDT / 19:00 UTC: Student application period opens. {BR}
-April 3 5:00 PM PDT / ~12 noon PDT / 19:00 UTC: Student application deadline. {BR}
+<table>
+<td>_March 18 ~12 noon PDT / 19:00 UTC_</td>
+<td>List of accepted mentoring organizations published on the Google Summer of Code 2009 site.</td>
+<tr>
+<td>_March 23 ~12 noon PDT / 19:00 UTC_</td>
+<td>Student application period opens.</td>
+</tr><tr>
+<td>_April 3 5:00 PM PDT / ~12 noon PDT / 19:00 UTC_</td>
+<td>Student application deadline</td>
+</tr>
+</table>
 
 For the whole timeline see [http://socghop.appspot.com/document/show/program/google/gsoc2009/faqs#timeline](http://socghop.appspot.com/document/show/program/google/gsoc2009/faqs#timeline)
+
 
 # Mentors
 <table>
 <td><a href="DavidSrbecky">David Srbecky</a></td>
 <td>Email: dsrbecky(at)gmail.com</td>
-<tr>
+</tr><tr>
 <td> </td>
 <td>MSN: dsrbecky(at)gmail.com</td>
 </tr><tr>
