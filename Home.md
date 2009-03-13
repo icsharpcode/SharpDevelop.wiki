@@ -17,6 +17,7 @@
 
 ## Developer Zone
 * [[Joining the Team]]
+* [[Google Summer Of Code 2009|Google Summer of Code 2011]]
 * [[Features you could help us with]]
 * Roadmap
     *  [[4.x|RoadmapVersion4x]] (Mirador)
