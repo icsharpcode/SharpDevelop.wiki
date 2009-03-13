@@ -4,7 +4,6 @@ The SharpDevelop team does not have time for these features; please be so kind a
 * [[ASP.NET (.aspx) support|ASP.NET Support]]
 * Settings editor - there's an unfinished AddIn in 4.0 for editing Visual Studio .settings files - finish the editing part and create the integration with app.config
 * Edit and Continue - The debugger side of this would be done by David Srbecky.  What we need is C# compiler that is able to generate updated IL code, metadata and symbols.  Modifying the mono compiler is probably the best way to go.
-* Pretty Printer - Finish the output for C# and VB in NRefactory (see NRefactory in src\Libraries\NRefactory)
 * [[Refactoring|RefactoringPlans]] (requires the pretty printer)
 * Unit Test for all cases you can imagine.
 * VB 9.0 (LINQ) parser and code-completion support
