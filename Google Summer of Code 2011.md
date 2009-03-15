@@ -84,7 +84,7 @@ You can also look for additional ideas on the following two pages: {BR}
 <td>-</td>
 </tr><tr>
 <td>**Mentor:**</td>
-<td>DanielGrunwald</td>
+<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
 </tr>
 </table>
 
@@ -103,7 +103,7 @@ This involves adding support for the new VB 9.0 features to SharpDevelop's code-
 <td>Knowledge of LL-parsers</td>
 </tr><tr>
 <td>**Mentor:**</td>
-<td>DanielGrunwald</td>
+<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
 </tr>
 </table>
 
@@ -140,7 +140,7 @@ See the dedicated page for [[Support for asp.net|ASP.NET Support]]
 <td>-</td>
 </tr><tr>
 <td>**Mentor:**</td>
-<td>DanielGrunwald</td>
+<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
 </tr>
 </table>
 
