@@ -228,7 +228,7 @@ NRefactory is also used by MonoDevelop, so you might want to coordinate with Mik
 </tr>
 </table>
 
-Implement or improve refactorings like "Extract Method" etc. (requires the pretty printer)
+Implement or improve refactorings like "Extract Method" etc.
 
 Several students can potentially work on several different refactorings.
 
