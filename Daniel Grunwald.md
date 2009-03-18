@@ -5,8 +5,11 @@
 <td>Homepage:</td>
 <td>http://www.danielgrunwald.de</td>
 </tr><tr>
-<td>Contact:</td>
+<td>E-Mail:</td>
 <td>daniel at danielgrunwald.de</td>
+</tr><tr>
+<td>Skype:</td>
+<td>grunwald931 (please mention SharpDevelop when making a contact request)</td>
 </tr><tr>
 <td>Location:</td>
 <td><a href="http://www.viamichelin.com/viamichelin/gbr/dyn/controller/mapPerformPage?expressMap=false&act=&strAddress=Bierberger+Str.+9&strLocation=Oedelum&strCP=31174&strCountry=240&productId=&x=33&y=12 ">Oedelum</a> (near Hildesheim, Germany)</td>
@@ -42,4 +45,7 @@ Worked on
 * SharpDevelop 3.0
     * Improved C# <-> VB converter (now using information from referenced libraries)
     * C# 3.0 code completion support	
-    * WPF designer
+    * WPF designer (first implementation, was never finished)
+* SharpDevelop 4.0
+    * WPF workbench
+    * AvalonEdit
