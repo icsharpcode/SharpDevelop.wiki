@@ -6,6 +6,7 @@ Worked on
 
 * [Code Coverage](http://community.sharpdevelop.net/blogs/mattward/archive/2006/01/31/CodeCoverageWithNCover.aspx)
 * [Incremental search](http://community.sharpdevelop.net/blogs/mattward/archive/2006/09/09/IncrementalSearchInSharpDevelop21.aspx)
+* [IronPython integration](http://community.sharpdevelop.net/blogs/mattward/archive/2007/10/21/IronPythonIntegrationInSharpDevelop22.aspx)
 * [Mono integration](http://community.sharpdevelop.net/blogs/mattward/archive/2005/10/12/SharpDevelopAndMono.aspx)
 * [NAnt integration](http://community.sharpdevelop.net/blogs/mattward/archive/2005/10/15/NAntIntegration.aspx)
 * [NUnit integration](http://community.sharpdevelop.net/blogs/mattward/archive/2006/11/22/UnitTestingChangesInSharpDevelop21.aspx)
