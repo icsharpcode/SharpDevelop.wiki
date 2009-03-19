@@ -377,3 +377,23 @@ Integration with SCM system (subversion etc.) to link bugs to SCM revisions
 Probably involves abstracting all actions to some kind of global list and providing a central accesspoint in the addin model where addins can retrieve and store shortcuts. Currently, each addin handles its own shortcuts, so this would probably entail some re-engineering of the addin model and implementation. A particular challenge will be avoiding conflicts between addins that use this mechanism and those that rely on the current model, as there are third party addins which may not be adapted to a new model.
 
 {BR}{BR}
+#### ** Database Tools **
+<table>
+<td>**Difficulty:**</td>
+<td>Medium</td>
+</tr><tr>
+<td>**Required skills:**  </td>
+<td>C#</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td><a href="MattWard">Matt Ward</a></td>
+</tr>
+</table>
+
+Create a new Server Explorer/Database Explorer that has similar features to Visual Studio. The database explorer should be based around MyMeta, an open source API that can be used to get metadata from a database, which is part of the MyGeneration code generator toolset. Add support for the Entity Framework, an object-relational mapping (ORM) framework for .NET, by integrating the open source Entity Framework Designer on CodePlex. All UI to be written in WPF. Good unit tests and code coverage required for new code.
+
+
+**Links and References:** {BR}
+* MyGeneration Project Page - [http://mygeneration.sourceforge.net/](http://mygeneration.sourceforge.net/)
+* Entity Framework Designer - [http://www.codeplex.com/edmdesigner](http://www.codeplex.com/edmdesigner)
+{BR}{BR}
