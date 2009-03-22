@@ -1,27 +1,29 @@
 ![Google Summer of Code 2009](http://code.google.com/images/2009socwithlogo.gif)
 
-Google Summer of Code is a program that offers student developers stipends to write code for various open source projects.  It has taken place for the last three years and the last year 130 organizations and 900 students took part in the program.  In order to participate in the program, you must be a student.  The stipend is worth 5000 USD per accepted student developer - 4500 USD goes to the student and 500 USD goes to the mentoring organization.
+Google Summer of Code is a program that offers student developers stipends to write code for various open source projects.  It has taken place for the last four years and the last year 175 organizations and 1125 students took part in the program.  In order to participate in the program, you must be a student.  The stipend is worth 5000 USD per accepted student developer - **4500 USD** goes to the student and 500 USD goes to the mentoring organization.
 
 For more information about the program see [http://code.google.com/soc/](http://code.google.com/soc/)
 
 # SharpDevelop
-[SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/) is an open source IDE for C#, VB.NET and other languages on the .NET platform - Boo and F# are supported ‘out of the box', AddIns for other languages like IronPython are available separately.  It is an alternative to Microsoft's Visual Studio .NET.  It includes features like forms designer, code completion, code generation, integrated debugger, refactoring support, SVN integration, code conversion between C# and VB.NET, integrated support for testing and many others.  SharpDevelop has been translated by the community to over 18 languages and it is downloaded over 2000 times each day.
+[SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/) is an open source IDE for C#, VB.NET and other languages on the .NET platform. It is typically used as an alternative to Microsoft's Visual Studio .NET. It includes features like a forms designer, code completion, code generation, integrated debugger, refactoring support, SVN integration, code conversion between C# and VB.NET, integrated support for testing and many other features. The project is as old as the .NET platform itself - it started in the year 2000 and it has been actively developed ever since. SharpDevelop is translated by the community to over 18 languages and it is downloaded over 2000 times each day.
 
-For more information see [http://www.icsharpcode.net/OpenSource/SD/](http://www.icsharpcode.net/OpenSource/SD/)
+For more information see the homepage: [http://www.icsharpcode.net/OpenSource/SD/](http://www.icsharpcode.net/OpenSource/SD/)
 
 ![Screenshot of SharpDevelop](http://upload.wikimedia.org/wikipedia/en/thumb/b/b6/SharpDevelop.png/250px-SharpDevelop.png)
+
 
 # Timeline
 <table>
 <td>_March 23 ~12 noon PDT / 19:00 UTC_</td>
 <td>Student application period opens.</td>
 <tr>
-<td>_April 3 5:00 PM PDT / ~12 noon PDT / 19:00 UTC_</td>
-<td>Student application deadline</td>
+<td>**_April 3** 5:00 PM PDT / ~12 noon PDT / 19:00 UTC_</td>
+<td>Student application **deadline**</td>
 </tr>
 </table>
 
 For the whole timeline see [http://socghop.appspot.com/document/show/program/google/gsoc2009/faqs#timeline](http://socghop.appspot.com/document/show/program/google/gsoc2009/faqs#timeline)
+
 
 # Contact
 If you are interested in any project or if you have an idea of your own, please send us a short mail to: <gsoc@icsharpcode.net>
@@ -56,11 +58,12 @@ You can also reach us thought the public forum: [http://community.sharpdevelop.n
 If you have any specific questions, please feel free to contact us directly. {BR}
 
 # How to apply
-You need to submit your application before the 3rd April. {BR}
+You need to submit your application before the **3rd April**. {BR}
 The application is submitted via Google.  Do not send the applications directly to us. {BR}
 If you want to discuss your idea with us, please feel free to contact us. (preferably sooner rather than later)
 
 See this page for some advice: [http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents](http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents)
+
 
 # Project Ideas
 Note that you will be expected to complete most of the projects in C#. This list is by no means exhaustive or fixed.  Feel free to modify the ideas to your liking or come up with your own idea.  **We really value student generated ideas.**
@@ -70,7 +73,7 @@ You can also look for additional ideas on the following two pages: {BR}
 * [[User Wish List|Wish List]]
 * [[Features you could help us with]]
 
-In any case, note that you will be expected to work on the project for over two months and you will be paid 4500 USD for it.  The project has to be sufficiently large so that you deserve the money - we are unlikely to accept a proposal that we can accomplish ourself over the weekend.  On the other hand, do not be too ambitious - it much better do smaller project very well then to promise too much and then fail.
+In any case, note that you will be expected to work on the project for over two months and you will be paid 4500 USD for it.  The project has to be sufficiently large so that you deserve the money - we are unlikely to accept a proposal that we can accomplish ourselfs over the weekend.  On the other hand, do not be too ambitious - it much better to do smaller project very well than to promise too much and fail.
 
 ## Language Support
 #### ** VB 9.0 (LINQ) code-completion support **
