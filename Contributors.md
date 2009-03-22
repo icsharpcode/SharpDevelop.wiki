@@ -18,6 +18,7 @@ This list is by no means exhaustive:
 * [[Justin Dearing|JustinDearing]]
 * [[Christian Hornung]]
 * [[David Alpert|DavidAlpert]]
+* [[Siegfried Pammer]]
 
 ## Past developers
 * Mike Krüger
