@@ -60,9 +60,12 @@ If you have any specific questions, please feel free to contact us directly. {BR
 # How to apply
 You need to submit your application before the **3rd April**. {BR}
 The application is submitted via Google.  Do not send the applications directly to us. {BR}
+Use this page to submit the application: [http://socghop.appspot.com/student/apply/google/gsoc2009](http://socghop.appspot.com/student/apply/google/gsoc2009)
+
 If you want to discuss your idea with us, please feel free to contact us. (preferably sooner rather than later)
 
 See this page for some advice: [http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents](http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents)
+
 
 
 # Project Ideas
