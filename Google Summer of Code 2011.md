@@ -26,7 +26,7 @@ For the whole timeline see [http://socghop.appspot.com/document/show/program/goo
 
 
 # Contact
-If you are interested in any project or if you have an idea of your own, please send us a short mail to: <gsoc@icsharpcode.net>
+If you are interested in any project or if you have an idea of your own, please send us a short mail to: [[gsoc@icsharpcode.net]]
 
 You can also reach us thought the public forum: [http://community.sharpdevelop.net/forums/](http://community.sharpdevelop.net/forums/)
 
