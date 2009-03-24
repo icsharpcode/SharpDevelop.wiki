@@ -205,17 +205,22 @@ Bonus points if the language is widely used.
 </tr><tr>
 <td>**Mentor:**</td>
 <td>-</td>
+</tr><tr>
+<td>**Forum thread:** [http://community.sharpdevelop.net/forums/p/9194/25756.aspx](http://community.sharpdevelop.net/forums/p/9194/25756.aspx)</td>
 </tr>
 </table>
 
 Create a 'reformat code' command for C# and VB that uses the PrettyPrinter in NRefactory (see NRefactory in src\Libraries\NRefactory) to reformat the code.
 The code for the command itself is trivial - it's like the single-file C# <-> VB converter, just without the conversion part :)
 
-The main work will be in this two aspects:
+The main work will be in these aspects:
 
 1. Create a user interface for the available formatting options. Please do not use XML Forms like existing SharpDevelop option panels - simply create a Windows Forms or WPF user control.
 
-2. Improve NRefactory output options (e.g. maximum line length). Also, comments should "stay in position", at least in the most common cases (currently NRefactory will move comments onto their own line). 
+2. Improve NRefactory output options (e.g. maximum line length).
+
+3. Improve preserving the position of comments. At least in the most common cases, should "stay in position" (currently NRefactory will move comments onto their own line).
+
 NRefactory is also used by MonoDevelop, so you might want to coordinate with Mike Krüger.
 
 {BR}{BR}
@@ -237,6 +242,7 @@ Implement or improve refactorings like "Extract Method" etc.
 Several students can potentially work on several different refactorings.
 
 {BR}
+
 
 ## Debugger Features
 #### ** Edit and Continue for C# **
