@@ -315,8 +315,12 @@ Mono Cecil is probably best for reading the assemblies.
 
 Visualizers are used during debugging to represent data in a more meaningful manner.  You task would be to implement one or more visualizers in SharpDevelop.
 
+The visualizer you want to work on is up to your imagination.  For example see:
+[http://www.gnu.org/software/ddd/](http://www.gnu.org/software/ddd/)
+
 
 {BR}
+
 ## Tools
 #### ** Integrated Bug Tracking **
 <table>
