@@ -78,6 +78,9 @@ You can also look for additional ideas on the following two pages: {BR}
 * [[User Wish List|Wish List]]
 * [[Features you could help us with]]
 
+You can also find some ideas in the comments of this blog post: {BR}
+ [http://community.sharpdevelop.net/blogs/dsrbecky/archive/2009/03/24/gsoc2009.aspx#comments](http://community.sharpdevelop.net/blogs/dsrbecky/archive/2009/03/24/gsoc2009.aspx#comments)
+
 In any case, note that you will be expected to work on the project for over two months and you will be paid 4500 USD for it.  The project has to be sufficiently large so that you deserve the money - we are unlikely to accept a proposal that we can accomplish ourselfs over the weekend.  On the other hand, do not be too ambitious - it much better to do smaller project very well than to promise too much and fail.
 
 ## Language Support
