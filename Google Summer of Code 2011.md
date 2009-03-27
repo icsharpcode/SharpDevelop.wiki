@@ -60,6 +60,7 @@ If you have any specific questions, please feel free to contact us directly. {BR
 # How to apply
 You need to submit your application before the **3rd April**. {BR}
 The application is submitted via Google.  Do not send the applications directly to us.
+You can can find the template of the application here: [here](http://socghop.appspot.com/org/show/google/gsoc2009/sharpdevelop)
 
 Use this page to submit the application: [http://socghop.appspot.com/student/apply/google/gsoc2009](http://socghop.appspot.com/student/apply/google/gsoc2009)
 
