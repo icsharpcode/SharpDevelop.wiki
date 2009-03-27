@@ -1,5 +1,7 @@
 AvalonEdit is the name of the new WPF-based text editor in SharpDevelop 4.x "Mirador"
 
+You can download AvalonEdit as part of SharpDevelop 4.x from our [[subversion repository|Accessing the Repository]] or from the  [build server](http://build.sharpdevelop.net/BuildArtefacts/).
+
 # Blogs Posts / Articles on AvalonEdit
 
 ## From the Team
