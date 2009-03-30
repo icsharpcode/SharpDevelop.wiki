@@ -8,7 +8,7 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>SD 4.0 alpha</td>
 </tr></thead>
 <tr>
-<td><a href="http://micger.blogspot.com/">Eazfuscator.NET Addin</a>        </td>
+<td><a href="http://micger.blogspot.com/2009/03/eazfuscatornet-addin-to-sahrpdevelop.html">Eazfuscator.NET Addin</a>        </td>
 <td>No    </td>
 <td>Yes</td>
 <td>Yes</td>
