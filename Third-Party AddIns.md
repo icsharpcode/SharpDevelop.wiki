@@ -11,7 +11,7 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td><a href="http://micger.blogspot.com/2009/03/eazfuscatornet-addin-to-sahrpdevelop.html">Eazfuscator.NET Addin</a>        </td>
 <td>No    </td>
 <td>Yes</td>
-<td>Yes</td>
+<td>No</td>
 </tr><tr>
 <td><a href="http://sourceforge.net/projects/sdclassdiagram/">Class Diagram AddIn</a>        </td>
 <td>Yes    </td>
