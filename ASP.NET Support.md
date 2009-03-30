@@ -23,11 +23,14 @@ _(based on mail from David Alpert, sharp develop community forums & my personal 
 ### forum threads:
 [http://community.sharpdevelop.net/forums/thread/3361.aspx](http://community.sharpdevelop.net/forums/thread/3361.aspx){BR}
 [http://community.sharpdevelop.net/forums/thread/2428.aspx](http://community.sharpdevelop.net/forums/thread/2428.aspx){BR}
+[http://community.sharpdevelop.net/forums/p/9283/25882.aspx#25882](http://community.sharpdevelop.net/forums/p/9283/25882.aspx#25882){BR}
 
 
 ### people interested in contributing:
 [Mieszko Lassota aka Miechu](http://community.sharpdevelop.net/members/miechu.aspx){BR}
 [David Alpert](http://community.sharpdevelop.net/members/davidalpert.aspx){BR}
+[VijayWroX](http://community.sharpdevelop.net/members/VijayWroX.aspx){BR}
+
 
 
 ### additional references:
