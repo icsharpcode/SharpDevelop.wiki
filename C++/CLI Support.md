@@ -4,7 +4,7 @@ Welcome to the C++/CLI support page. I found that only a few has a clear idea of
 
 Anyone can contribute to this page to make it the central point of discussion for C++/CLI support.
 
-This page was created based on my forum discussions with Chris and some other developers.
+This page was created based on my discussions with Bernhard Spuida, David Srbecky and some other developers.
 
 ## Content
 
@@ -12,6 +12,11 @@ Chris recommends one to explore Visual C++ 2008 before starting to work on the C
 A free trial copy can be downloaded [here](http://www.microsoft.com/express/download/#webInstall).
 
 Anyone interested in implementing the C++/CLI support must first explore the partial add-in project available in the samples/ directory in the SharpDevelop source code. It may be obtained [here](http://sharpdevelop.net/OpenSource/SD/Download/GetFile.aspx?What=Source&Release=Montferrer). The sample has a basic C++ project. It just needs some modifications.
+
+The first thing to do is implement support for MSBuild using the sample project code given in the /samples directory.
+
+### The Procedure
+{BR}{BR}
 
 The following improvements are needed to make it workable:
 * Allow creation of C++ project files.
