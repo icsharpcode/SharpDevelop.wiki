@@ -31,7 +31,9 @@ They are further briefly explained below:
 ### 3. Create a 'project options' dialog
 {BR}{BR}
 ### 4. Code-completion service
-{BR}{BR}
+
+You can use the sample project 'HTMLSyntaxcolorizer' as an example for this. That should effectively prove to be a first step.
+
 
 
 
