@@ -180,6 +180,9 @@ Difficulty varies depending on the level of support of the language.
 There is already a sample C++ AddIn in the SharpDevelop 'samples' directory, it only needs some simple improvements to get usable: allow creating new C++ projects, allow adding new files to C++ projects, create 'Project Options' dialog. This part would be easy.
 On top of that, it would be nice to have C++ code-completion - here you would have to look for available open source C++ parsers/code-completion engines and try to integrate one into SharpDevelop.
 
+**Forum Discussions:**
+* C++/CLI Support - [http://wiki.sharpdevelop.net/CPPSupportPage.ashx](http://wiki.sharpdevelop.net/CPPSupportPage.ashx)
+
 {BR}{BR}
 #### ** Support for your favourite .NET language **
 <table>
