@@ -24,6 +24,7 @@ _(based on mail from David Alpert, sharp develop community forums & my personal 
 [http://community.sharpdevelop.net/forums/thread/3361.aspx](http://community.sharpdevelop.net/forums/thread/3361.aspx){BR}
 [http://community.sharpdevelop.net/forums/thread/2428.aspx](http://community.sharpdevelop.net/forums/thread/2428.aspx){BR}
 [http://community.sharpdevelop.net/forums/p/9283/25882.aspx#25882](http://community.sharpdevelop.net/forums/p/9283/25882.aspx#25882){BR}
+(Needs some posts to become complete...)
 
 
 ### people interested in contributing:
