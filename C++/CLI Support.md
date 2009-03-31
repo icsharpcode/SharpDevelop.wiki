@@ -8,11 +8,10 @@ This page was created based on my forum discussions with Chris and some other de
 
 ## Content
 
-:::_(Type all your thoughts here.)_
-{BR}{BR}
 Chris recommends one to explore Visual C++ 2008 before starting to work on the C++ editor.
 A free trial copy can be downloaded [here](http://www.microsoft.com/express/download/#webInstall).
 
+Anyone interested in implementing the C++/CLI support must first explore the partial add-in project available in the samples/ directory in the SharpDevelop source code. It may be obtained [here](http://sharpdevelop.net/OpenSource/SD/Download/GetFile.aspx?What=Source&Release=Montferrer). The sample has a basic C++ project. It just needs some modifications.
 
 
 
