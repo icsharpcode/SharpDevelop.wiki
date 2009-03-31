@@ -13,6 +13,26 @@ A free trial copy can be downloaded [here](http://www.microsoft.com/express/down
 
 Anyone interested in implementing the C++/CLI support must first explore the partial add-in project available in the samples/ directory in the SharpDevelop source code. It may be obtained [here](http://sharpdevelop.net/OpenSource/SD/Download/GetFile.aspx?What=Source&Release=Montferrer). The sample has a basic C++ project. It just needs some modifications.
 
+The following improvements are needed to make it workable:
+* Allow creation of C++ project files.
+* Allow creation of new files to the C++ project.
+* Create a 'project options' dialog.
+* Create code-completion service for C++ projects.
+
+
+They are further briefly explained below:
+
+:::_I will edit this soon..._
+
+### 1. Creating project files
+{BR}{BR}
+### 2. Creating new files in the project
+{BR}{BR}
+### 3. Create a 'project options' dialog
+{BR}{BR}
+### 4. Code-completion service
+{BR}{BR}
+
 
 
 
