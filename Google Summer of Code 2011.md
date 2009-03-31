@@ -66,6 +66,8 @@ Use this page to submit the application: [http://socghop.appspot.com/student/app
 
 If you want to discuss your idea with us, please feel free to contact us. (preferably sooner rather than later)
 
+**Please try to submit your application early**, so that we can comment on it (even if the application still is not polished).  You can still edit the application after you submit it.
+
 See this page for some advice: [http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents](http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents)
 
 
