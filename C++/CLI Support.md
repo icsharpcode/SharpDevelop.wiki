@@ -19,6 +19,8 @@ The first thing to do is implement support for MSBuild using the sample project 
 {BR}{BR}
 
 The following improvements are needed to make it workable:
+
+* Make MSBuild to communicate with the compiler and execute the output.
 * Allow creation of C++ project files.
 * Allow creation of new files to the C++ project.
 * Create a 'project options' dialog.
@@ -28,6 +30,7 @@ The following improvements are needed to make it workable:
 They are further briefly explained below:
 
 :::_I will edit this soon..._
+
 
 ### 1. Creating project files
 {BR}{BR}
