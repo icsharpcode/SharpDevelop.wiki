@@ -20,8 +20,15 @@ The first thing to do is implement support for MSBuild using the sample project 
 Looking at the CodeGuru website [article](http://www.developer.com/net/cplus/article.php/3807746) on MSBuild tasks, gives us a rough idea on what MSBuild is what it does in the VC++. 
 
 A short explanation would be this:
+
 _MSBuild is a documented, powerful, and extensible build engine that far exceeds the capabilities of the previous Visual C++ build engine. MSBuild takes Items and associated Properties as inputs into a Task, and Tasks are grouped together into Targets to form a high-level build activity. MSBuild will be welcomed by C++ developers who miss the power and expressiveness of MAK files, and for developers who have yet to explore the world of build customization and extension, the introduction of MSBuild as the project file format for Visual C++ 2010 represents the best time to get started._
-:::::::::::::::- _CodeGuru_
+
+:::::::::::::::::::::::::::::::::::::::::::::- _CodeGuru_
+
+Then, dive into the sample project **CPPBackendBinding**. _You have to build the #D first before building any of the sample projects or add-ins._ Explore a little of the code with some IDE(either use #D itself or use VS08 if you have it). Find out where the compiler is called. There you may have to make some changes to make it call or trigger the MSBuild instead.
+
+(_I will provide more details when I have done it myself._){BR}
+If anyone have any idea, let me know. Please... :-|
 {BR}
 
 The following improvements are needed to make it workable:
@@ -35,7 +42,8 @@ The following improvements are needed to make it workable:
 
 They are further briefly explained below:
 
-:::_I will edit this soon..._
+:::_I will edit these soon... Forgive me, but without any help these can be tough.{BR}
+I will surely edit this within a day or two._
 
 
 ### 1. Creating project files
