@@ -2,7 +2,7 @@
 _(based on mail from David Alpert, sharp develop community forums & my personal thoughts)_{BR}
 
 * Designer for HTML (XHTML and other standards); no reformatting of source code
-* Designer for ASP.NET (server-side controls)
+* Designer for ASP.NET (server-side controls)(see the wiki page [[here.|ASP.NET Designer]])
 * Projects based on directory (both VS project formats should be supported)
 * Code completion for asp.net, javascript and css
 * Integration code behind with aspx - controls variables & stuff
@@ -17,6 +17,7 @@ _(based on mail from David Alpert, sharp develop community forums & my personal 
 * more than one connection open at the same time
 * local start iis & open page (via right click - 'view page')
 * publish release build to ftp
+
 
 
 
