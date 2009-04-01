@@ -16,7 +16,13 @@ Anyone interested in implementing the C++/CLI support must first explore the par
 The first thing to do is implement support for MSBuild using the sample project code given in the /samples directory.
 
 ### The Procedure
-{BR}{BR}
+
+Looking at the CodeGuru website [article](http://www.developer.com/net/cplus/article.php/3807746) on MSBuild tasks, gives us a rough idea on what MSBuild is what it does in the VC++. 
+
+A short explanation would be this:
+_MSBuild is a documented, powerful, and extensible build engine that far exceeds the capabilities of the previous Visual C++ build engine. MSBuild takes Items and associated Properties as inputs into a Task, and Tasks are grouped together into Targets to form a high-level build activity. MSBuild will be welcomed by C++ developers who miss the power and expressiveness of MAK files, and for developers who have yet to explore the world of build customization and extension, the introduction of MSBuild as the project file format for Visual C++ 2010 represents the best time to get started._
+:::::::::::::::- _CodeGuru_
+{BR}
 
 The following improvements are needed to make it workable:
 
@@ -53,6 +59,8 @@ You can use the sample project 'HTMLSyntaxcolorizer' as an example for this. Tha
 ## References
 * [C++ Settings/Specifications](http://msdn.microsoft.com/en-us/library/w7hc4wz6.aspx){BR}
 * [Visual C++ Whats New?](http://msdn.microsoft.com/en-us/library/zdbe067e.aspx){BR}
+* [MSBuild for Visual C++ 2010](http://www.codeguru.com/columns/kate/article.php/c15857/){BR}
+* [Custom MSBuild tasks for Visual C++](http://www.developer.com/net/cplus/article.php/3807746){BR}
 
 
 
