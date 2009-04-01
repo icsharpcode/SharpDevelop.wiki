@@ -13,7 +13,9 @@ _(Add your thoughts here...)_
 {BR}{BR}
 
 # References
+* [CodePlex projects for ASPX Designer](http://www.codeplex.com/site/search?projectSearchText=ASP.NET designer)
 {BR}{BR}
+
 
 # Contributors
 * [VijayWroX](http://community.sharpdevelop.net/members/VijayWroX.aspx)
