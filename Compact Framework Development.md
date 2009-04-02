@@ -14,5 +14,4 @@ As of now, i'm not sure 3.5 is supported in SharpDevelop 3.xx{BR}
 4/2/09 - .Net CF 3.5 Class Library DLL successfully created and tested (version 3.0.0.3800).  Create a new VBNet Class Library (for Windows, not under Compact Framework), and change the Target Framework to Compact Framework 3.5 (click Project->Project Options->Compiling Tab, about half way down is a drop down box for Target Framework).
 
 Known errors :
-
-[Windows Mobile Form Designer](http://community.sharpdevelop.net/forums/t/8893.aspx)
+[Windows Mobile Form Designer](http://community.sharpdevelop.net/forums/t/8893.aspx) (Can anyone comment on if this should still be here?)
