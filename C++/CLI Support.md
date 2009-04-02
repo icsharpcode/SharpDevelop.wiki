@@ -10,7 +10,7 @@ Anyone can contribute to this page to make it a point of discussion for C++/CLI 
 
 > This page was created based on my discussions with Bernhard Spuida, David Srbecky, Christopher Wille and my general forum discussions.
 
-And I plan to keep it my base while I'm working for the project. I'll update it when as and when I'm accomplishing certain tasks.
+And I plan to keep it my base while I'm working for the project. I'll update it as and when I'm accomplishing certain tasks.
 
 ## Content
 
