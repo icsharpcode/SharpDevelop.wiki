@@ -58,7 +58,11 @@ Explore a little of the code with some IDE(either use #D itself or use VS08 if y
 ### 3. Creating new files in the project
 {BR}{BR}
 ### 4. Create a 'project options' dialog
+
+The MSBuild project format in VS2010 allows users to define their own options dialog pages.
+See <http://blogs.msdn.com/vcblog/archive/2009/04/01/vc-msbuild-extensibility-example.aspx>
 {BR}{BR}
+
 ### 5. Code-completion service
 
 You can use the sample project 'HTMLSyntaxcolorizer' as an example for this. That should effectively prove to be a first step.
