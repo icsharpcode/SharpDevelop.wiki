@@ -46,11 +46,15 @@ A short gist of the article would be this:
 
 **But, this step is very difficult to accomplish by ourselves and it is not worth the effort as Microsoft will do just that in its upcoming VC++ of the VS 2010 edition. Hence, we will not work on it now.**
 
-Instead, we will 'call' MSBuild after the compiler finishes its work. We will use the sample project code given in the /samples directory.
+Instead, we could use VCBuild.exe directly (the sample in SharpDevelop/samples/CppBackendBinding demonstrates this).
+But starting in VS 2010, [MSBuild can be used with C++](http://blogs.msdn.com/vcblog/archive/2008/11/20/printf-hello-msbuild-n.aspx).
+
+More details on the new build task: <http://blogs.msdn.com/vcblog/archive/2008/12/16/msbuild-task.aspx>
 
 _You have to build the #D first before building any of the sample projects or add-ins._
 
 Explore a little of the code with some IDE(either use #D itself or use VS08 if you have it). Find out where the compiler is called. There you may have to make some changes to make it call or trigger the MSBuild instead.
+
 
 
 ### 2. Creating project files
