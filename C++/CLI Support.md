@@ -87,6 +87,8 @@ You can use the sample project 'HTMLSyntaxcolorizer' as an example for this. Tha
 
 ## Contributers and Interested Members
 * [VijayWroX](http://www.community.sharpdevelop.net/members/VijayWroX.aspx)
+* [Daniel Grunwald](http://www.community.sharpdevelop.net/members/DanielGrunwald.aspx)
+
 
 ## Contact Members
 * Contact [VijayWroX](http://www.community.sharpdevelop.net/members/VijayWroX.aspx) at _[[the.dark.teacher@gmail.com]]_
