@@ -2,7 +2,7 @@
 
 Welcome to the C++/CLI support page. I found that only a few has a clear idea of what to do to make SharpDevelop support C++ completely. Hence, I created this page to enable all to know what is actually needed.
 
-This would be my proposal and submission fot the GSoC event. Since the time frame of GSoC is narrow, I will accomplish some of the C++ support features for this event and pursue on to create the full support within this year. 
+`{{This would be my proposal and submission fot the '''GSoC event'''. Since the time {BR}frame of GSoC is narrow, I will accomplish some of the C++ support features for this{BR} event and pursue on to create the full support within this year. `}}
 
 Hopefully, by 2010, #D would have a fully-functional C++/CLI support module. And I hope to see #D 4.0 prowling around with professional, state-of-art C++/CLI project support.
 
@@ -46,7 +46,7 @@ A short gist of the article would be this:
 
 **But, this step is very difficult to accomplish by ourselves and it is not worth the effort as Microsoft will do just that in its upcoming VC++ of the VS 2010 edition. Hence, we will not work on it now.**
 
-Instead, we could use VCBuild.exe directly (the sample in SharpDevelop/samples/CppBackendBinding demonstrates this).
+Instead, we could use VCBuild.exe directly (the sample in **SharpDevelop/samples/CppBackendBinding** demonstrates this).
 But starting in VS 2010, [MSBuild can be used with C++](http://blogs.msdn.com/vcblog/archive/2008/11/20/printf-hello-msbuild-n.aspx).
 
 More details on the new build task: <http://blogs.msdn.com/vcblog/archive/2008/12/16/msbuild-task.aspx>
@@ -63,11 +63,17 @@ Explore a little of the code with some IDE(either use #D itself or use VS08 if y
 {BR}{BR}
 ### 4. Create a 'project options' dialog
 
-The MSBuild project format in VS2010 allows users to define their own options dialog pages.
-See <http://blogs.msdn.com/vcblog/archive/2009/04/01/vc-msbuild-extensibility-example.aspx>
+The MSBuild project format in VS2010 allows users to define their own options dialog pages. See the link below:
+{BR}<http://blogs.msdn.com/vcblog/archive/2009/04/01/vc-msbuild-extensibility-example.aspx>
 {BR}{BR}
 
+### 5. Syntax-Colorisation service
+
+This service can be easily implemented using only the **Lexical Analyser** or more commonly known as **Lexer**.
+
 ### 5. Code-completion service
+
+This and the next project will be tough to implement as they need a fully functional open source C++ parser. I searched for weeks and couldn't find one. If anyone knows where I can find one, just drop me a line. I couldn't move on without that parser...
 
 You can use the sample project 'HTMLSyntaxcolorizer' as an example for this. That should effectively prove to be a first step.
 
