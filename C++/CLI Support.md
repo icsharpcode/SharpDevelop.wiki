@@ -2,11 +2,11 @@
 
 Welcome to the C++/CLI support page. I found that only a few has a clear idea of what to do to make SharpDevelop support C++ completely. Hence, I created this page to enable all to know what is actually needed.
 
-`{{This would be my proposal and submission fot the '''GSoC event'''. Since the time {BR}frame of GSoC is narrow, I will accomplish some of the C++ support features for this{BR} event and pursue on to create the full support within this year. `}}
+> This would be my proposal and submission fot the **GSoC event**. Since the time frame of GSoC is narrow, I will accomplish some of the C++ support features for this event and pursue on to create the full support within this year.
 
 Hopefully, by 2010, #D would have a fully-functional C++/CLI support module. And I hope to see #D 4.0 prowling around with professional, state-of-art C++/CLI project support.
 
-Anyone can contribute to this page to make it a point of discussion for C++/CLI support.
+**Anyone can contribute to this page to make it a point of discussion for C++/CLI support.**
 
 > This page was created based on my discussions with Bernhard Spuida, David Srbecky, Christopher Wille and my general forum discussions.
 
@@ -26,8 +26,8 @@ The following improvements are needed to make it workable:
 * Allow creation of C++ project files.
 * Allow creation of new files to the C++ project.
 * Create a 'project options' dialog.
-* Create code-completion service for C++ projects.
-* Create the Smart-Indentation service.
+* Create code-completion service for C++ projects.<sup>$</sup>
+* Create the Smart-Indentation service.<sup>$</sup>
 
 They are further briefly explained below:
 
@@ -80,6 +80,9 @@ You can use the sample project 'HTMLSyntaxcolorizer' as an example for this. Tha
 ### 6. Smart Indentation service
 {BR}{BR}
 
+
+## Footnotes
+1. Symbol <sup>$</sup> - {BR}Implementation will be done at a later stage and is not intended for the GSoC event.
 
 
 ## References
