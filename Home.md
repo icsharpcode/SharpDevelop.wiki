@@ -33,6 +33,7 @@
     * [[Screen Recordings|ScreenRecordingsForDevelopers]]
     * [[AddIn Writing Help]]
     * [[Using the texteditor]]
+    * [[Code Completion]]
 
 
 ## FAQ
