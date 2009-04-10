@@ -1,3 +1,5 @@
+This FAQ applies to ICSharpCode.TextEditor (the editor used in SharpDevelop 3.x), not to [[AvalonEdit]].
+
 **Q: How can I access the currently selected text?**
 
 **A: ** For accessing the currently selected text you can either use the simple version or the more complicated version. The more complicated version has the advantage, that it can easily be expanded to multiple selections, which will be possible in future.
