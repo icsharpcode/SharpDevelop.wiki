@@ -32,6 +32,7 @@ _(based on mail from David Alpert, sharp develop community forums & my personal 
 [Mieszko Lassota aka Miechu](http://community.sharpdevelop.net/members/miechu.aspx){BR}
 [David Alpert](http://community.sharpdevelop.net/members/davidalpert.aspx){BR}
 [VijayWroX](http://community.sharpdevelop.net/members/VijayWroX.aspx){BR}
+[Mansoor](http://community.sharpdevelop.net/members/mansoorkhan.aspx){BR}
 
 
 
