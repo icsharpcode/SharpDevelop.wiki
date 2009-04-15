@@ -1,0 +1,30 @@
+<table>
+<td>Contributor since:</td>
+<td>March 2008</td>
+<tr>
+<td>E-Mail:</td>
+<td>sie_pam at gmx dot at</td>
+</tr><tr>
+<td>Skype:</td>
+<td>siegi4 (please mention SharpDevelop, when making a contact request)</td>
+</tr><tr>
+<td>Location:</td>
+<td>Steyr, Upper Austria, Austria</td>
+</tr><tr>
+<td>Languages:</td>
+<td>German (mother tongue), English, Latin</td>
+</tr>
+</table>
+
+Worked on:
+
+* SharpDevelop 3.0
+    * Hex Editor
+    * Watch pad
+    * Extract Method refactoring
+
+* SharpDevelop 3.1
+    * Profiler
+
+* SharpDevelop 4.0
+    * XAML binding
