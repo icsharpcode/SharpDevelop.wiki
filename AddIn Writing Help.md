@@ -6,3 +6,4 @@ This page lists resources that can help you understanding how to write SharpDeve
 * [Building Applications with the SharpDevelop Core](http://www.codeproject.com/csharp/ICSharpCodeCore.asp) - using the AddInTree outside SharpDevelop
 * [LineCounter - SharpDevelop AddIn](http://www.codeproject.com/cs/samples/LineCounterSDAddIn.asp) - porting a VS 2005 AddIn to SharpDevelop
 * [short explanation on how to write a language binding](http://community.sharpdevelop.net/forums/thread/11031.aspx)
+* [IronPython AddIn Internals](http://community.sharpdevelop.net/blogs/mattward/archive/2007/11/18/IronPythonAddInInternals.aspx) - describes writing a language binding using IronPython as an example
