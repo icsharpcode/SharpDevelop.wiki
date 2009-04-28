@@ -4,6 +4,7 @@
 * [HTML preview](http://laputa.sharpdevelop.net/WritingASharpDevelopAddInHtmlPreview.aspx) - Creating a custom secondary display binding.
 * [Image viewer](http://laputa.sharpdevelop.net/WritingASharpDevelopAddInImageViewer.aspx) - Creating a primary display display.
 
+See [[AddinWritingHelp|AddIn Writing Help]] for non-video help on writing AddIns.
 
 # Other tutorial videos
 * [NRefactory](http://laputa.sharpdevelop.net/NRefactoryTutorialVideo.aspx) - Use NRefactory to modify your C# or VB code.
