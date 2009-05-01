@@ -10,6 +10,7 @@ Features listed here are most important to me and will be finished as soon as po
 
 #### **SharpDevelop 4.x (Mirador)**
 * General
+    * Ensure compatibility to .NET 4.0 CLR
     * Parallelize whenever possible
 
 * PQL improvements (see PQL section)
@@ -17,6 +18,15 @@ Features listed here are most important to me and will be finished as soon as po
 * Timeline
     * Implementation of new timeline
     * Allow splitting timeline into multiple views (e. g. one for each thread or one for a group of threads)
+
+# Medium priority
+
+#### **SharpDevelop 4.x (Mirador)**
+* General
+    * Implement "Attach to process"
+    * Allow profiling of apps using mixed CLRs (2.0 and 4.0)
+
+* Timeline
     * Show "events" in timeline (e. g. when a method of a certain group is called, or a mouse click/movement or keyboard action occurs)
     * Show performance counter data in timeline
 
