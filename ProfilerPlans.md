@@ -17,7 +17,7 @@ Features listed here are most important to me and will be finished as soon as po
 * Timeline
     * Implementation of new timeline
     * Allow splitting timeline into multiple views (e. g. one for each thread or one for a group of threads)
-    * Show "events" in timeline (e. g. when a method of a certain group is called)
+    * Show "events" in timeline (e. g. when a method of a certain group is called, or a mouse click/movement or keyboard action occurs)
     * Show performance counter data in timeline
 
 * Allow grouping of profiled methods into categories (e. g. WPF, System, "data processing", ...)
@@ -33,8 +33,8 @@ All features on this list will be implemented, after all high priority work is d
 * New Features
     * Add notes and annotations to profiling sessions
     * Allow adding notes and annotations to parts of the timeline(s)
-* Architectural changes
-    * rewrite Controller in C++/CLI
+* Non goals
+    * (maybe) rewrite Controller in C++/CLI
 
 # Profiler Query Language
 * PQL v1.1 (SharpDevelop 4.x)
