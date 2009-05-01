@@ -27,6 +27,7 @@
 * Feature plans
     *  [[Refactoring|RefactoringPlans]]
     *  [[Integrated debugger|DebuggerPlans]]
+    *  [[Integrated profiler|ProfilerPlans]]
 * Developer Documentation
     * [[SharpDevelop sites and servers|Sites]]
     * [[Guideline for committing|CommitGuidelines]]
