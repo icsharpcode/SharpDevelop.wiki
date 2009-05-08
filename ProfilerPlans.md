@@ -50,6 +50,7 @@ All features on this list will be implemented, after all high priority work is d
 * PQL v1.1 (SharpDevelop 4.x)
     * Extend PQL capabilities (Views and Categories)
     * PQL code completion and editing improvements
+    * PQL performance improvements
 * PQL v2.0 (future)
     * Optimized LINQ implementation
 
