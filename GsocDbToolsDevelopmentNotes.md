@@ -24,6 +24,7 @@ Student: Philipp Maihart
 
 ## Useful Links
 
+* http://blogs.msdn.com/efdesign/
 * http://code.msdn.microsoft.com/adonetefx/
 * http://cfx.codeplex.com/
 
@@ -35,3 +36,4 @@ Student: Philipp Maihart
 
 * http://www.iis.net/extensions/DatabaseManager
 * http://www.dotnetprofessional.com/blog/page/Database-Explorer-API-Overview.aspx
+* http://weblogs.asp.net/zeeshanhirani/archive/2008/12/05/my-christmas-present-to-the-entity-framework-community.aspx (EF Learning Guide)
