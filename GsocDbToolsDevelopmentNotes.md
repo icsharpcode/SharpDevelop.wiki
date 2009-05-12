@@ -31,6 +31,8 @@ Student: Philipp Maihart
 ## Interesting EF 4.0 / EDM Designer 4.0 Information
 
 * http://channel9.msdn.com/shows/10-4/10-4-Episode-15-Model-First-Development-with-the-Entity-Framework-40/
+* http://blogs.msdn.com/adonet/archive/2009/05/11/update-on-the-entity-framework-in-net-4-and-visual-studio-2010.aspx
+* http://blogs.msdn.com/adonet/archive/2009/05/11/sneak-preview-persistence-ignorance-and-poco-in-entity-framework-4-0.aspx
 
 ## Uncategorized
 
