@@ -8,6 +8,8 @@ Features listed here are most important to me and will be finished as soon as po
 * Perform tests and wide range beta testing (will be announced in forums soon!)
 * Fix basic execution problems in special cases, improve stability and performance
 
+* Allow profiling Unit Tests (suggested by Cyryl Plotnicki-Chudyk)
+
 #### **SharpDevelop 4.x (Mirador)**
 * General
     * Ensure compatibility to .NET 4.0 CLR
