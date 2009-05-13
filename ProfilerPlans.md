@@ -9,6 +9,8 @@ Features listed here are most important to me and will be finished as soon as po
 * Fix basic execution problems in special cases, improve stability and performance
 
 * Allow profiling Unit Tests (suggested by Cyryl Plotnicki-Chudyk)
+    * It'd be nice to have one more button - "run with profiler" near the existing ones, eg "run with code coverage"
+*** it should run the selected tests and present some per-test profiler report after
 
 #### **SharpDevelop 4.x (Mirador)**
 * General
@@ -20,6 +22,7 @@ Features listed here are most important to me and will be finished as soon as po
 * Timeline
     * Implementation of new timeline
     * Allow splitting timeline into multiple views (e. g. one for each thread or one for a group of threads)
+
 
 # Medium priority
 
