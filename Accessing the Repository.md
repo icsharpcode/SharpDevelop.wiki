@@ -41,3 +41,5 @@ To be notified of new checkins, please subscribe to the mailing list fed by our 
 [https://lists.sourceforge.net/lists/listinfo/sharpdevelop-commit](https://lists.sourceforge.net/lists/listinfo/sharpdevelop-commit)
 
 When discussing repository builds in the [forums](http://community.sharpdevelop.net/forums/), please always specify the revision you are using.
+
+The server URLs given above are for the read-only mirror server. If you do have commit access, you need to checkout from svn://sharpdevelop.net/sharpdevelop/ instead. You can get commit access to the subversion repository when you have [[joined the team|Joining the Team]] and posted a few good patches.
