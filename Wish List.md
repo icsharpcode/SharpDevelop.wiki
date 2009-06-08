@@ -7,12 +7,15 @@
 * Portable.NET Backend
 
 # Editor enhancements
+* Goto definition (variable reference context menu)
+* Goto definition (type name context menu) in editor when local, in reflector when not.
 * AutoComplete feature (CTRL+Space) shows the entire list of APIs and Classes that your project references, and if you choose one that there's no import in this document (i.e. using Blablabla) it automatic includes the import (Eclipse like).
 * Automatically start code completion when typing - already implemented for C# in SharpDevelop 3, still missing for VB
 * Trigger automatic indentation when pasting code.
 * Spellchecker
 * VIM plugin or integration
 * emacs plugin or integration
+
 
 
 # Tool support
