@@ -257,6 +257,11 @@ Ctrl-OemQuestion**</td>
 <td>**Code folding:** Show definitions only   
 </td>
 </tr><tr>
+<td>**Tab**</td>
+<td>**Indent** selected code</td>
+</tr><tr>
+<td>**Shift-Tab**</td>
+<td>**Dedent** selected code</td>
 </tr><tr>
 <thead><tr>
 <td>ShortCut</td>
