@@ -42,11 +42,11 @@ For partial classes, a return type will never point to a part, only to the IClas
 Return types can be a 'proxy' for other types. For example, the "GetClassReturnType" will fetch the latest version of a class and then defer the real work to its "DefaultReturnType". An "InferredReturnType" may do complex resolving and overload resolution work, and then forward the method call to the resolved return type (its BaseType).
 
 In a sense, return types can be nested in another. Assuming "var x = new List&lt;int[>&gt;()", then the type of x is actually a complex nesting:
-* InferredReturnType "new List&lt;int[[]&gt;()"
-    * ConstructedReturnType "List&lt;int[]]&gt;"
+* InferredReturnType "new List&lt;int&#0091;&#0093;&gt;()"
+    * ConstructedReturnType "List&lt;int&#0091;&#0093;&gt;"
 *** BaseType = SearchClassReturnType "List&lt;&gt;"
 **** DefaultReturnType "System.Collections.Generic.List&lt;T&gt;"
-*** TypeArgument = ArrayReturnType "int[]"
+*** TypeArgument = ArrayReturnType "int&#0091;&#0093;"
 **** BaseType = GetClassReturnType "System.Array"
 ***** DefaultReturnType "System.Array"
 **** ElementType = GetClassReturnType "System.Int32"
