@@ -6,6 +6,7 @@ Let's start with a 10000 feet overview of the libraries involved:
 * ICSharpCode.SharpDevelop.Dom is a type system and can resolve
 * ICSharpCode.TextEditor is the text editor used in SharpDevelop 3
 * ICSharpCode.[[AvalonEdit]] is the text editor used in SharpDevelop 4
+* [[ICSharpCode.SharpDevelop.Editor|ITextEditor]] is a set of interfaces that allow AddIns to work independently of the actual text editor in use
 
 Language bindings like CSharpBinding handle the text editor's code completion requests and use ICSharpCode.SharpDevelop.Dom to get the entries that should be displayed.
 
