@@ -29,9 +29,10 @@ Most important interfaces:
 
 ## Thread safety
 IClass, IMember etc. all implement IFreezable: once the parser has returned a ICompilationUnit, it and all objects contained in it will be marked as frozen (become immutable). This allows multiple threads in SharpDevelop to access them without worrying about thread safety.
-So if you have a IClass instance, you can be sure so other thread is modifying it.
+So if you have a IClass instance, you can be sure no other thread is modifying it.
 
 IReturnType however is a different story: it is also thread-safe, but it might resolve to a new version of the class every time you call a method on it (in SharpDevelop, the parser runs on a background thread).
+
 
 ## IReturnType
 
