@@ -1,3 +1,10 @@
+#  Text editors in SharpDevelop 
+
+* ICSharpCode.TextEditor is the text editor used in SharpDevelop 3
+* [[ICSharpCode.AvalonEdit|AvalonEdit]] is the text editor used in SharpDevelop 4
+* [[ICSharpCode.SharpDevelop.Editor|ITextEditor]] is a set of interfaces that allow AddIns to work independently of the actual text editor in use
+
+# ICSharpCode.TextEditor
 The SharpDevelop texteditor was designed as a text editor for Integrated Development Environments (IDEs). For this reason it provides some nice features, every IDE editor should have.
 
 * [[Syntax highlighting]]
