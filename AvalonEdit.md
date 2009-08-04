@@ -29,4 +29,6 @@ The compiled help file is not yet available, you'll have to build it yourself.
 # Links to Algorithms
 
 * [Interval Tree](http://en.wikipedia.org/wiki/Interval_tree#Augmented_tree)
-
+* [Ropes: an Alternative to Strings](http://www.cs.ubc.ca/local/reading/proceedings/spe91-95/spe/vol25/issue12/spe986.pdf)
+* [AVL Tree](http://en.wikipedia.org/wiki/Avl_tree)
+* [Red-Black Tree](http://en.wikipedia.org/wiki/Red_black_tree)
