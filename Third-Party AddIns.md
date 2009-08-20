@@ -33,6 +33,11 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>Yes     </td>
 <td>Yes         </td>
 </tr><tr>
+<td><a href="http://danielgrunwald.de/coding/git/">Git AddIn</a>                             </td>
+<td>No     </td>
+<td>Yes     </td>
+<td>Yes         </td>
+</tr><tr>
 <td><a href="http://www.codeplex.com/sharpdevcommunity">Code Annotations</a>                 </td>
 <td>Yes    </td>
 <td>No     </td>
