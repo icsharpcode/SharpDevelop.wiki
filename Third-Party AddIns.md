@@ -4,7 +4,7 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <thead><tr>
 <td>AddIn name                                                                 </td>
 <td>SD 2.1/2.2</td>
-<td>SD 3.0</td>
+<td>SD 3.x</td>
 <td>SD 4.0 alpha</td>
 </tr></thead>
 <tr>
@@ -22,11 +22,6 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>Broken </td>
 <td>No     </td>
 <td>No           </td>
-</tr><tr>
-<td><a href="http://sdwwf.sourceforge.net">Windows Workflow Foundation</a>                   </td>
-<td>Broken </td>
-<td>No     </td>
-<td>Built-in     </td>
 </tr><tr>
 <td><a href="http://www.codeplex.com/alex ">AStyle AddIn</a>                                 </td>
 <td>Yes    </td>
