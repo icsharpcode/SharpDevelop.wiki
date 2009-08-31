@@ -28,3 +28,5 @@ Worked on:
 
 * SharpDevelop 4.0
     * XAML binding
+    * smaller bug fixes
+    * ported some features from SharpDevelop 3.x to the new architecture
