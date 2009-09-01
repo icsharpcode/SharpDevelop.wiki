@@ -45,7 +45,8 @@ Worked on
 * SharpDevelop 3.0
     * Improved C# <-> VB converter (now using information from referenced libraries)
     * C# 3.0 code completion support	
-    * WPF designer (first implementation, was never finished)
 * SharpDevelop 4.0
     * WPF workbench
     * AvalonEdit
+    * Ported project system to MSBuild 4.0
+    * WPF designer
