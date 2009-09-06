@@ -4,14 +4,9 @@
 
 Features listed here are most important to me and will be finished as soon as possible.
 
-#### **SharpDevelop 3.x (Montferrer)**
-* Perform tests and wide range beta testing (will be announced in forums soon!)
-* Fix basic execution problems in special cases, improve stability and performance
-
 #### **SharpDevelop 4.x (Mirador)**
 * General
     * Ensure compatibility to .NET 4.0 CLR
-    * Parallelize whenever possible
 
 * PQL improvements (see PQL section)
 
@@ -19,13 +14,11 @@ Features listed here are most important to me and will be finished as soon as po
     * Implementation of new timeline
     * Allow splitting timeline into multiple views (e. g. one for each thread or one for a group of threads)
 
-* display per-test profiler report after profiling unit tests
 
 # Medium priority
 
 #### **SharpDevelop 4.x (Mirador)**
 * General
-    * Implement "Attach to process"
     * Allow profiling of apps using mixed CLRs (2.0 and 4.0)
 
 * Timeline
@@ -36,6 +29,7 @@ Features listed here are most important to me and will be finished as soon as po
 * Add performance counters (per process or per thread)
 * improved search, filtering and new charts for better presentation
 
+
 # Low priority
 
 All features on this list will be implemented, after all high priority work is done.
@@ -45,8 +39,6 @@ All features on this list will be implemented, after all high priority work is d
 * New Features
     * Add notes and annotations to profiling sessions
     * Allow adding notes and annotations to parts of the timeline(s)
-* Non goals
-    * (maybe) rewrite Controller in C++/CLI
 
 # Profiler Query Language
 * PQL v1.1 (SharpDevelop 4.x)
