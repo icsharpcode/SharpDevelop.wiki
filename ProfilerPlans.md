@@ -50,3 +50,5 @@ All features on this list will be implemented, after all high priority work is d
 
 # Wish list
 If you want to suggest a great new feature, please add it here.
+
+* Compare two profiler runs (ie baseline vs changes)
