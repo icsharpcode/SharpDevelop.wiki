@@ -59,5 +59,6 @@ URL: [http://codeconverter.sharpdevelop.net/](http://codeconverter.sharpdevelop.
 
 Christoph Wille is maintaining the code converter.
 
+Implementation description: [[Code Converter]]
 # SharpDevelop Reports
 URL: [http://sharpdevelopreports.net/](http://sharpdevelopreports.net/)
