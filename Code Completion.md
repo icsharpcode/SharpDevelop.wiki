@@ -2,10 +2,10 @@ This page tries to give an overview of the code completion infrastructure in Sha
 This is mostly information copied together from chats/questions asked by other developers.
 
 Let's start with a 10000 feet overview of the libraries involved:
-* ICSharpCode.NRefactory contains a C# and VB parser, and an Abstract Source Tree to represent parsed code,
+* [[ICSharpCode.NRefactory|NRefactory]] contains a C# and VB parser, and an Abstract Source Tree to represent parsed code,
 * ICSharpCode.SharpDevelop.Dom is a type system and can resolve
 * ICSharpCode.TextEditor is the text editor used in SharpDevelop 3
-* ICSharpCode.[[AvalonEdit]] is the text editor used in SharpDevelop 4
+* [[ICSharpCode.AvalonEdit|AvalonEdit]] is the text editor used in SharpDevelop 4
 * [[ICSharpCode.SharpDevelop.Editor|ITextEditor]] is a set of interfaces that allow AddIns to work independently of the actual text editor in use
 
 Language bindings like CSharpBinding handle the text editor's code completion requests and use ICSharpCode.SharpDevelop.Dom to get the entries that should be displayed.
