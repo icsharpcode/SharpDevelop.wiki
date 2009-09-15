@@ -9,13 +9,14 @@ It is the root element for the syntax definition. It is compulsory for the synta
 #### Attributes
 * **name:** The name of the mode. This is used when you, in the defintion of a RuleSet refers to another mode. I.e., one that is defined in an external file. For an example of this see the HTML-Mode that uses the JavaScript-mode this way.
 * **extends:** _Optional._ With this you can extend an existing definition. Use the name of the other definition. The HighlightingManager will look for it, but both definition-files must be in the same directory.
-* **extensions:** _Optional._ The file extensions that the mode is applicable for. Extensions must be written with lower case and should include the ., as in .txt. If several extensions are applicable they should be separeated with &lsquo;;&lsquo;.
+* **extensions:** _Optional._ The file extensions that the mode is applicable for. Extensions must be written with lower case and should include the ., as in .txt. If several extensions are applicable they should be separated with &lsquo;;&lsquo;.
 
 #### Example
 `{{<esc><SyntaxDefinition name="Example" extensions=".ex;.ext;.exf" extends="C#">
     <!&ndash;&ndash; definitions ... &ndash;&ndash;>
 </SyntaxDefinition>
 </esc>`}}
+
 
 ### Environment
 Contains a list of "EnvironmentEntry"-Tags or "CustomEnvironmentEntry"-Tags.
@@ -65,7 +66,7 @@ Each rule set is a set of keyword lists, spans and additional rules like MarkPre
 </esc>`}}
 
 ### Delimiters
-Defines the delimiting characters of the syntax, e.g., the characters that, "break up" a line into separate symbols, typically key words. It is not necessary, or desirable to include the characters that denot the start or end of a span. Space and Tab are implicitly defined as delimeters and they don't need to be includeded explicitly (this will probably be changed at some future time).
+Defines the delimiting characters of the syntax, e.g., the characters that, "break up" a line into separate symbols, typically key words. It is not necessary, or desirable to include the characters that denote the start or end of a span. Space and Tab are implicitly defined as delimeters and they don't need to be included explicitly (this will probably be changed at some future time).
 
 #### Example
 `{{<esc>
@@ -81,5 +82,6 @@ Defines the delimiting characters of the syntax, e.g., the characters that, "bre
     </RuleSets>
 </SyntaxDefinition>
 </esc>`}}
+
 
 ### Spans
