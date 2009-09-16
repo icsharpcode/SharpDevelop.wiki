@@ -14,13 +14,11 @@
     * [[Keyboard Shortcuts]]
 * [[Tutorials]]
 * [[Screen Recordings|ScreenRecordingsForUsersOfSharpDevelop]]
-    * [college paper](http://www.college-paper.org)
-    * [term papers](http://www.bestessays.com.au )
 
 ## Developer Zone
 * [[Joining the Team]]
 * [[Google Summer Of Code 2009|Google Summer of Code 2011]]
-* [[Features you could help us with]] [buy essay](http://www.essayontime.com)
+* [[Features you could help us with]]
 * Roadmap
     *  [[4.x|RoadmapVersion4x]] (Mirador)
     *  [[3.x|RoadmapVersion3x]] (Montferrer)
