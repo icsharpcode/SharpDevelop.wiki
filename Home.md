@@ -14,6 +14,7 @@
     * [[Keyboard Shortcuts]]
 * [[Tutorials]]
 * [[Screen Recordings|ScreenRecordingsForUsersOfSharpDevelop]]
+    * [college paper](http://www.college-paper.org)
 
 ## Developer Zone
 * [[Joining the Team]]
