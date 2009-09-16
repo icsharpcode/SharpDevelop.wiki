@@ -15,6 +15,7 @@
 * [[Tutorials]]
 * [[Screen Recordings|ScreenRecordingsForUsersOfSharpDevelop]]
     * [college paper](http://www.college-paper.org)
+    * [term papers](http://www.bestessays.com.au )
 
 ## Developer Zone
 * [[Joining the Team]]
