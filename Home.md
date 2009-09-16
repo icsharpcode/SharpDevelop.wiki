@@ -19,7 +19,7 @@
 ## Developer Zone
 * [[Joining the Team]]
 * [[Google Summer Of Code 2009|Google Summer of Code 2011]]
-* [[Features you could help us with]]
+* [[Features you could help us with]] [buy essay](http://www.essayontime.com)
 * Roadmap
     *  [[4.x|RoadmapVersion4x]] (Mirador)
     *  [[3.x|RoadmapVersion3x]] (Montferrer)
@@ -36,6 +36,7 @@
     * [[AddIn Writing Help]]
     * [[Using the texteditor]]
     * [[Code Completion]]
+
 
 
 ## FAQ
