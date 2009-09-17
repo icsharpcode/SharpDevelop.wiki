@@ -42,6 +42,9 @@ Users: Please see [[Accessing the repository|Accessing the Repository]]
 
 Developers: To get commit rights for the subversion server, you may ask for them on the contributors mailing list.
 
+To browse SVN on the web: Use [FishEye](http://fisheye2.atlassian.com/browse/sharpdevelop)
+
+
 # Bug tracker
 URL: [http://bugtracker.sharpdevelop.net/](http://bugtracker.sharpdevelop.net/)
 
