@@ -42,4 +42,6 @@ To be notified of new checkins, please subscribe to the mailing list fed by our 
 
 When discussing repository builds in the [forums](http://community.sharpdevelop.net/forums/), please always specify the revision you are using.
 
+For browsing the SVN repository, take a look at [FishEye](http://fisheye2.atlassian.com/browse/sharpdevelop).
+
 The server URLs given above are for the read-only mirror server. If you do have commit access, you need to checkout from svn://sharpdevelop.net/sharpdevelop/ instead. You can get commit access to the subversion repository when you have [[joined the team|Joining the Team]] and posted a few good patches.
