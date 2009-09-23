@@ -20,15 +20,17 @@ Plans, Ideas:
 
 * Rewrite the text editor to be based on WPF, add more extensibility points (see [[AvalonEdit]])
 * User-configurable shortcuts, shortcuts compatible with VS
+* Support multiple selection in Project pad
 * Switch the tree-view based pads to WPF for ease of design (Project, Classes, Unit Tests)
-* Add Profiler (Siegfried Pammer)
+    * Improvements to the tree-views likely won't happen in 4.0. Maybe in 4.1?
+* Add Profiler (Siegfried Pammer) (already added in SharpDevelop 3.1)
 * Add Database Explorer (Matt Ward)
 * Change the start page from Web browser control to WPF document (rev:3490)
-* Support multiple selection in Project pad
 * Think Maintainability (in terms of our source code and quality tools to integrate)
     * [ConQAT](http://conqat.cs.tum.edu/index.php/What_is_ConQAT%3F) (see also [Clone Detective](http://www.codeplex.com/CloneDetectiveVS))
     * [Source Monitor](http://www.campwoodsw.com/sourcemonitor.html)
 * Optional: new splash screen implementation [more infos](http://blogs.msdn.com/jgoldb/archive/2008/08/12/what-s-new-in-wpf-3-5-sp1-splash-screen-to-improve-perceived-startup-perf.aspx)
+    * Not required. Our current splash screen already comes up before WPF will be loaded.
 
 Feature changes:
 
@@ -39,6 +41,7 @@ Feature changes:
 Wish list:
 
 * Complete WF designer rewrite
+
 
 # Non-Goals
 * Ribbon UI. The license for ribbons is not suitable for open source projects.
