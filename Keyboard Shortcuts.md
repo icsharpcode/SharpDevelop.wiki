@@ -634,7 +634,7 @@ Incremental Search</td>
 </td>
 </tr><tr>
 <td>**Shift-Esc**</td>
-<td>Toggle **Maximizing** the source window   
+<td>Toggle **Maximizing** the source window (toggles **Plain layout**)   
 </td>
 </tr><tr>
 <td>**Ctrl-PageUp**  
