@@ -1,16 +1,16 @@
 AvalonEdit is the name of the new WPF-based text editor in SharpDevelop 4.x "Mirador"
 
-You can download AvalonEdit as part of SharpDevelop 4.x from our [[subversion repository|Accessing the Repository]] or from the  [build server](http://build.sharpdevelop.net/BuildArtefacts/). These builds target .NET 4.0, but ICSharpCode.AvalonEdit.dll is being compiled for .NET 3.5 SP1.
+You can download AvalonEdit as part of SharpDevelop 4.x from our [[subversion repository|Accessing the Repository]] or from the [build server](http://build.sharpdevelop.net/BuildArtefacts/). These builds target .NET 4.0, but ICSharpCode.AvalonEdit.dll is being compiled for .NET 3.5 SP1.
 
 # Documentation
 The source code download of AvalonEdit contains sources for a help file (created with Sandcastle, if you don't like reading the XML sources).
-The compiled help file is not yet available, you'll have to build it yourself.
+The compiled help file is currently only available as download on the "Using AvalonEdit" CodeProject article.
 
 # Blogs Posts / Articles on AvalonEdit
 
 ## From the Team
 
-* 
+* [Using AvalonEdit - CodeProject article](http://www.codeproject.com/KB/edit/AvalonEdit.aspx)
 
 ## On the Web
 
