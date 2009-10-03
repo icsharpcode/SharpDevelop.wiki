@@ -11,6 +11,9 @@ The compiled help file is currently only available as download on the "Using Ava
 ## From the Team
 
 * [Using AvalonEdit - CodeProject article](http://www.codeproject.com/KB/edit/AvalonEdit.aspx)
+* 'lost chapters' from above article: removed because the article got too long; not completely finished
+    * [Document](http://danielgrunwald.de/coding/AvalonEdit/document.php)
+    * [Rendering](http://danielgrunwald.de/coding/AvalonEdit/rendering.php)
 
 ## On the Web
 
