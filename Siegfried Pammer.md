@@ -3,7 +3,7 @@
 <td>March 2008</td>
 <tr>
 <td>E-Mail:</td>
-<td>sie_pam at gmx dot at</td>
+<td>sie_pam at gmx dot at, siegfriedpammer at gmail dot com</td>
 </tr><tr>
 <td>Skype:</td>
 <td>siegi4 (please mention SharpDevelop, when making a contact request)</td>
@@ -24,7 +24,7 @@ Worked on:
     * Extract Method refactoring
 
 * SharpDevelop 3.1
-    * Profiler
+    * [[Integrated Profiler|ProfilerPlans]]
 
 * SharpDevelop 4.0
     * XAML binding
