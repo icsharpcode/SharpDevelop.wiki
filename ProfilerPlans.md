@@ -11,7 +11,6 @@ Features listed here are most important to me and will be finished as soon as po
 * PQL improvements (see PQL section)
 
 * Timeline
-    * Implementation of new timeline
     * Allow splitting timeline into multiple views (e. g. one for each thread or one for a group of threads)
 
 
@@ -20,10 +19,6 @@ Features listed here are most important to me and will be finished as soon as po
 #### **SharpDevelop 4.x (Mirador)**
 * General
     * Allow profiling of apps using mixed CLRs (2.0 and 4.0)
-
-* Timeline
-    * Show "events" in timeline (e. g. when a method of a certain group is called, or a mouse click/movement or keyboard action occurs)
-    * Show performance counter data in timeline
 
 * Allow grouping of profiled methods into categories (e. g. WPF, System, "data processing", ...)
 * Add performance counters (per process or per thread)
@@ -44,9 +39,8 @@ All features on this list will be implemented, after all high priority work is d
 * PQL v1.1 (SharpDevelop 4.x)
     * Extend PQL capabilities (Views and Categories)
     * PQL code completion and editing improvements
-    * PQL performance improvements
-* PQL v2.0 (future)
-    * Optimized LINQ implementation
+    * PQL performance improvements (optimized LINQ implementation LINQ-to-Profiler)
+
 
 # Wish list
 If you want to suggest a great new feature, please add it here.
