@@ -14,7 +14,7 @@ The compiled help file is currently only available as download on the "Using Ava
 * 'lost chapters' from above article: removed because the article got too long; not completely finished
     * [Document](http://danielgrunwald.de/coding/AvalonEdit/document.php)
     * [Rendering](http://danielgrunwald.de/coding/AvalonEdit/rendering.php)
-
+* [Forum post on retrieving syntax highlighting information](http://community.sharpdevelop.net/forums/p/10458/28830.aspx)
 ## On the Web
 
 * 
