@@ -1,3 +1,5 @@
+This document describes the **old** .xshd file format used in ICSharpCode.TextEditor. [[[AvalonEdit]]] can also read this format, but you should **use the new file format instead**.
+
 # Basics
 The Texteditor uses socalled "XML Syntaxhightlighting Definition" (*.xshd) files to define a set of syntaxhighlighting rules.
 ## Attach a syntaxhighlighting to the Text editor
