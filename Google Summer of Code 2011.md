@@ -1,4 +1,4 @@
-![Google Summer of Code 2009](http://code.google.com/images/2009socwithlogo.gif)
+![Google Summer of Code 2010](http://code.google.com/images/2009socwithlogo.gif)
 
 Google Summer of Code is a program that offers student developers stipends to write code for various open source projects.  It has taken place for the last four years and the last year 175 organizations and 1125 students took part in the program.  In order to participate in the program, you must be a student.  The stipend is worth 5000 USD per accepted student developer - **4500 USD** goes to the student and 500 USD goes to the mentoring organization.
 
@@ -11,18 +11,12 @@ For more information see the homepage: [http://www.icsharpcode.net/OpenSource/SD
 
 ![Screenshot of SharpDevelop](http://upload.wikimedia.org/wikipedia/en/thumb/b/b6/SharpDevelop.png/250px-SharpDevelop.png)
 
+[[SharpDevelop GSoC 2009|Google Summer of Code 2009]]
 
 # Timeline
-<table>
-<td>_March 23 ~12 noon PDT / 19:00 UTC_</td>
-<td>Student application period opens.</td>
-<tr>
-<td>**_April 3** 5:00 PM PDT / ~12 noon PDT / 19:00 UTC_</td>
-<td>Student application **deadline**</td>
-</tr>
-</table>
+?
 
-For the whole timeline see [http://socghop.appspot.com/document/show/program/google/gsoc2009/faqs#timeline](http://socghop.appspot.com/document/show/program/google/gsoc2009/faqs#timeline)
+For the whole timeline see [http://socghop.appspot.com/document/show/program/google/gsoc2010/faqs#timeline](http://socghop.appspot.com/document/show/program/google/gsoc2010/faqs#timeline)
 
 
 # Contact
@@ -34,7 +28,7 @@ You can also reach us thought the public forum: [http://community.sharpdevelop.n
 <table>
 <td><a href="DavidSrbecky">David Srbecky</a></td>
 <td>Email: dsrbecky(at)gmail.com</td>
-</tr><tr>
+<tr>
 <td> </td>
 <td>MSN: dsrbecky(at)gmail.com</td>
 </tr><tr>
@@ -58,7 +52,7 @@ You can also reach us thought the public forum: [http://community.sharpdevelop.n
 If you have any specific questions, please feel free to contact us directly. {BR}
 
 # How to apply
-You need to submit your application before the **3rd April**. {BR}
+You need to submit your application before the **3rd April 2009** (_what's the date for GSoC 2010?_). {BR}
 The application is submitted via Google.  Do not send the applications directly to us.
 You can can find the template of the application here: [here](http://socghop.appspot.com/org/show/google/gsoc2009/sharpdevelop)
 
@@ -87,7 +81,7 @@ You can also find some ideas in the comments of this blog post: {BR}
 In any case, note that you will be expected to work on the project for over two months and you will be paid 4500 USD for it.  The project has to be sufficiently large so that you deserve the money - we are unlikely to accept a proposal that we can accomplish ourselfs over the weekend.  On the other hand, do not be too ambitious - it much better to do smaller project very well than to promise too much and fail.
 
 ## Language Support
-#### ** VB 9.0 (LINQ) code-completion support **
+#### ** VB 10.0 code-completion support **
 <table>
 <td>**Difficulty:**</td>
 <td>Varies</td>
@@ -100,13 +94,13 @@ In any case, note that you will be expected to work on the project for over two 
 </tr>
 </table>
 
-This involves adding support for the new VB 9.0 features to SharpDevelop's code-completion engine. This is shared between C# and VB, so some features for LINQ support are already present and just need some adjustment because VB has different LINQ features.
+This involves adding support for the new VB 9.0 and VB 10.0 features to SharpDevelop's code-completion engine. This is shared between C# and VB, so some features for LINQ support are already present and just need some adjustment because VB has different LINQ features.
 
 **Links and References:** {BR}
-* VB .NET Language Specification - <http://www.microsoft.com/DownLoads/details.aspx?FamilyID=39de1dd0-f775-40bf-a191-09f5a95ef500&displaylang=en>
+* VB .NET 9.0 Language Specification - <http://www.microsoft.com/DownLoads/details.aspx?FamilyID=39de1dd0-f775-40bf-a191-09f5a95ef500&displaylang=en>
 
 {BR}{BR}
-#### ** VB 9.0 parser (XML literals) **
+#### ** VB 10.0 parser (XML literals) **
 <table>
 <td>**Difficulty:**</td>
 <td>Varies</td>
@@ -119,10 +113,10 @@ This involves adding support for the new VB 9.0 features to SharpDevelop's code-
 </tr>
 </table>
 
-The VB parser in NRefactory needs to be improved for VB 9.0. The main task would be to add support for XML literals. This requires adding the node types to the abstract source tree; and implementing a lexer and parser for VB's XML literals. The existing VB lexer needs to enter some kind of special mode when it detects an XML literal, as VB uses different lexical rules in XML literals. See the VB specification for details.
+The VB parser in NRefactory needs to be improved for VB 9.0 and VB 10.0. The main task would be to add support for XML literals. This requires adding the node types to the abstract source tree; and implementing a lexer and parser for VB's XML literals. The existing VB lexer needs to enter some kind of special mode when it detects an XML literal, as VB uses different lexical rules in XML literals. See the VB specification for details.
 
 **Links and References:** {BR}
-* VB .NET Language Specification - <http://www.microsoft.com/DownLoads/details.aspx?FamilyID=39de1dd0-f775-40bf-a191-09f5a95ef500&displaylang=en>
+* VB .NET 9.0 Language Specification - <http://www.microsoft.com/DownLoads/details.aspx?FamilyID=39de1dd0-f775-40bf-a191-09f5a95ef500&displaylang=en>
 
 {BR}{BR}
 #### ** ASP.NET (.aspx) support **
@@ -143,28 +137,6 @@ The whole ASP.NET support is a huge task and you are expected to focus only on s
 See the dedicated page for [[Support for asp.net|ASP.NET Support]]
 
 {BR}{BR}
-#### ** XAML code-completion **
-<table>
-<td>**Difficulty:**</td>
-<td>Medium</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>-</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
-</tr>
-</table>
-
-Extend the XAML code completion to include support for attached properties, events, and markup extensions.
-Some specific markup extensions like 'Binding' can also have code-completion for some of their properties (e.g. 'ElementName').
-
-Also, it might be a good idea to take a look at the new features in XAML 2009, the new version of XAML shipping with Visual Studio 2010.
-
-**Links and References:**
-* MSDN topics about XAML - <http://msdn.microsoft.com/en-us/library/ms747122.aspx>
-
-{BR}{BR}
 #### ** Integration of C++/CLI **
 <table>
 <td>**Difficulty:**</td>
@@ -180,7 +152,7 @@ Also, it might be a good idea to take a look at the new features in XAML 2009, t
 
 Difficulty varies depending on the level of support of the language.
 There is already a sample C++ AddIn in the SharpDevelop 'samples' directory, it only needs some simple improvements to get usable: allow creating new C++ projects, allow adding new files to C++ projects, create 'Project Options' dialog. This part would be easy.
-On top of that, it would be nice to have C++ code-completion - here you would have to look for available open source C++ parsers/code-completion engines and try to integrate one into SharpDevelop.
+On top of that, it would be nice to have C++ code-completion - here you would have to look for available open source C++ parsers/code-completion engines and try to integrate one into SharpDevelop. We except you to take a look at 
 
 **Forum Discussions:**
 * C++/CLI Support - [http://wiki.sharpdevelop.net/CPPSupportPage.ashx](http://wiki.sharpdevelop.net/CPPSupportPage.ashx)
@@ -305,26 +277,6 @@ Mono Cecil is probably best for reading the assemblies.
 * Mono Project Page - <http://www.mono-project.com/>
 * Mono Cecil - <http://www.mono-project.com/Cecil>
 
-{BR}{BR}
-#### ** Debugger Visualizers **
-<table>
-<td>**Difficulty:**</td>
-<td>Depends on the visualizer(s) implemented</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>-</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td><a href="DavidSrbecky">David Srbecky</a></td>
-</tr>
-</table>
-
-Visualizers are used during debugging to represent data in a more meaningful manner.  You task would be to implement one or more visualizers in SharpDevelop.
-
-The visualizer you want to work on is up to your imagination.  For example see:
-[http://www.gnu.org/software/ddd/](http://www.gnu.org/software/ddd/)
-
-
 {BR}
 
 ## Tools
@@ -345,40 +297,4 @@ Easy, fast, ready-to-go bug/feature tracking for a single developer {BR}
 Option to integrate with team-based bug tracker backends {BR}
 Integration with SCM system (subversion etc.) to link bugs to SCM revisions
 
-{BR}{BR}
-#### ** Customization of all keyboard shortcuts / Improve Keyboard Experience**
-<table>
-<td>**Difficulty:**</td>
-<td>Medium to hard</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>-</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td>-</td>
-</tr>
-</table>
-
-Probably involves abstracting all actions to some kind of global list and providing a central accesspoint in the addin model where addins can retrieve and store shortcuts. Currently, each addin handles its own shortcuts, so this would probably entail some re-engineering of the addin model and implementation. A particular challenge will be avoiding conflicts between addins that use this mechanism and those that rely on the current model, as there are third party addins which may not be adapted to a new model.
-
-{BR}{BR}
-#### ** Database Tools **
-<table>
-<td>**Difficulty:**</td>
-<td>Medium</td>
-</tr><tr>
-<td>**Required skills:**  </td>
-<td>C#</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td><a href="MattWard">Matt Ward</a></td>
-</tr>
-</table>
-
-Create a new Server Explorer/Database Explorer that has similar features to Visual Studio. The database explorer should be based around MyMeta, an open source API that can be used to get metadata from a database, which is part of the MyGeneration code generator toolset. Add support for the Entity Framework, an object-relational mapping (ORM) framework for .NET, by integrating the open source Entity Framework Designer on CodePlex. All UI to be written in WPF. Good unit tests and code coverage required for new code.
-
-
-**Links and References:** {BR}
-* MyGeneration Project Page - [http://mygeneration.sourceforge.net/](http://mygeneration.sourceforge.net/)
-* Entity Framework Designer - [http://www.codeplex.com/edmdesigner](http://www.codeplex.com/edmdesigner)
 {BR}{BR}
