@@ -11,7 +11,15 @@ For more information see the homepage: [http://www.icsharpcode.net/OpenSource/SD
 
 ![Screenshot of SharpDevelop](http://upload.wikimedia.org/wikipedia/en/thumb/b/b6/SharpDevelop.png/250px-SharpDevelop.png)
 
-[[SharpDevelop GSoC 2009|Google Summer of Code 2009]]
+## [[SharpDevelop GSoC 2009|Google Summer of Code 2009]]
+
+Our project participated in GSoC 2009. The following student projects are already part of SharpDevelop 4.0:
+
+* XAML Code Completion (Siegfried Pammer)
+* Entity Framework EDM Designer (Philipp Maihart)
+* Debugger Visualizers (Martin Konicek)
+
+The customizable shortcut feature is scheduled for 4.0 inclusion, the C++ backend binding is part of the extension source samples.
 
 # Timeline
 ?
@@ -100,6 +108,24 @@ This involves adding support for the new VB 9.0 and VB 10.0 features to SharpDev
 * VB .NET 9.0 Language Specification - <http://www.microsoft.com/DownLoads/details.aspx?FamilyID=39de1dd0-f775-40bf-a191-09f5a95ef500&displaylang=en>
 
 {BR}{BR}
+#### ** F# Code Completion **
+<table>
+<td>**Difficulty:**</td>
+<td>Varies</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>Knowledge of LL-parsers</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
+</tr>
+</table>
+
+There is no code-completion for F# yet, which would be the most important feature for F# (visual designer support is
+rather low for this language)
+
+{BR}{BR}
+
 #### ** VB 10.0 parser (XML literals) **
 <table>
 <td>**Difficulty:**</td>
@@ -119,114 +145,8 @@ The VB parser in NRefactory needs to be improved for VB 9.0 and VB 10.0. The mai
 * VB .NET 9.0 Language Specification - <http://www.microsoft.com/DownLoads/details.aspx?FamilyID=39de1dd0-f775-40bf-a191-09f5a95ef500&displaylang=en>
 
 {BR}{BR}
-#### ** ASP.NET (.aspx) support **
-<table>
-<td>**Difficulty:**</td>
-<td>Varies</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>-</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td>-</td>
-</tr>
-</table>
-
-The whole ASP.NET support is a huge task and you are expected to focus only on some specific area which you like.
-
-See the dedicated page for [[Support for asp.net|ASP.NET Support]]
-
-{BR}{BR}
-#### ** Integration of C++/CLI **
-<table>
-<td>**Difficulty:**</td>
-<td>Varies</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>-</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td>-</td>
-</tr>
-</table>
-
-Difficulty varies depending on the level of support of the language.
-There is already a sample C++ AddIn in the SharpDevelop 'samples' directory, it only needs some simple improvements to get usable: allow creating new C++ projects, allow adding new files to C++ projects, create 'Project Options' dialog. This part would be easy.
-On top of that, it would be nice to have C++ code-completion - here you would have to look for available open source C++ parsers/code-completion engines and try to integrate one into SharpDevelop. We except you to take a look at 
-
-**Forum Discussions:**
-* C++/CLI Support - [http://wiki.sharpdevelop.net/CPPSupportPage.ashx](http://wiki.sharpdevelop.net/CPPSupportPage.ashx)
-
-{BR}{BR}
-#### ** Support for your favourite .NET language **
-<table>
-<td>**Difficulty:**</td>
-<td>Varies</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>-</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td>-</td>
-</tr>
-</table>
-
-Difficulty varies depending on the level of support of the language
-(both parser and code-completion support would be preferred).
-
-You can basically implement back-end for any .NET you like.  
-Bonus points if the language is widely used.
-
-{BR}{BR}
-#### ** Pretty Printer **
-<table>
-<td>**Difficulty:**</td>
-<td>Easy</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>-</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td>-</td>
-</tr><tr>
-<td>**Forum thread:** [http://community.sharpdevelop.net/forums/p/9194/25756.aspx](http://community.sharpdevelop.net/forums/p/9194/25756.aspx)</td>
-</tr>
-</table>
-
-Create a 'reformat code' command for C# and VB that uses the PrettyPrinter in NRefactory (see NRefactory in src\Libraries\NRefactory) to reformat the code.
-The code for the command itself is trivial - it's like the single-file C# <-> VB converter, just without the conversion part :)
-
-The main work will be in these aspects:
-
-1. Create a user interface for the available formatting options. Please do not use XML Forms like existing SharpDevelop option panels - simply create a Windows Forms or WPF user control.
-
-2. Improve NRefactory output options (e.g. maximum line length).
-
-3. Improve preserving the position of comments. At least in the most common cases, should "stay in position" (currently NRefactory will move comments onto their own line).
-
-NRefactory is also used by MonoDevelop, so you might want to coordinate with Mike Krüger.
-
-{BR}{BR}
-#### ** Refactoring **
-<table>
-<td>**Difficulty:**</td>
-<td>Varies</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>-</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td>-</td>
-</tr>
-</table>
-
-Implement or improve refactorings like "Extract Method" etc.
-
-Several students can potentially work on several different refactorings.
 
 {BR}
-
-
 ## Debugger Features
 #### ** Edit and Continue for C# **
 <table>
@@ -279,8 +199,8 @@ Mono Cecil is probably best for reading the assemblies.
 
 {BR}
 
-## Tools
-#### ** Integrated Bug Tracking **
+## Misc
+#### ** Code Quality Analysis **
 <table>
 <td>**Difficulty:**</td>
 <td>Varies</td>
@@ -293,8 +213,143 @@ Mono Cecil is probably best for reading the assemblies.
 </tr>
 </table>
 
-Easy, fast, ready-to-go bug/feature tracking for a single developer {BR}
-Option to integrate with team-based bug tracker backends {BR}
-Integration with SCM system (subversion etc.) to link bugs to SCM revisions
+Think NDepend
+{BR}{BR}
+#### ** Extend the EDM Designer to Support Model-First **
+<table>
+<td>**Difficulty:**</td>
+<td>Varies</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>-</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td>-</td>
+</tr>
+</table>
+
+Use T4 from MonoDevelop
+{BR}{BR}
+#### ** Host WF4 Designer in SharpDevelop **
+<table>
+<td>**Difficulty:**</td>
+<td>Varies</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>-</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td>-</td>
+</tr>
+</table>
+
+Includes Debugging support
+{BR}{BR}
+
+## Lower-Priority Project Ideas From the Team
+#### ** ASP.NET (.aspx) support **
+<table>
+<td>**Difficulty:**</td>
+<td>Varies</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>-</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td>-</td>
+</tr>
+</table>
+
+The whole ASP.NET support is a huge task and you are expected to focus only on some specific area which you like.
+
+See the dedicated page for [[Support for asp.net|ASP.NET Support]]
+
+{BR}{BR}
+#### ** Integration of C++/CLI **
+<table>
+<td>**Difficulty:**</td>
+<td>Varies</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>-</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td>-</td>
+</tr>
+</table>
+
+Difficulty varies depending on the level of support of the language.
+There is already a sample C++ AddIn in the SharpDevelop 'samples' directory, it only needs some simple improvements to get usable: allow creating new C++ projects, allow adding new files to C++ projects, create 'Project Options' dialog. This part would be easy.
+On top of that, it would be nice to have C++ code-completion - here you would have to look for available open source C++ parsers/code-completion engines and try to integrate one into SharpDevelop. We except you to take a look at 
+
+**Forum Discussions:**
+* C++/CLI Support - [http://wiki.sharpdevelop.net/CPPSupportPage.ashx](http://wiki.sharpdevelop.net/CPPSupportPage.ashx)
+
+{BR}{BR}
+
+#### ** Pretty Printer **
+<table>
+<td>**Difficulty:**</td>
+<td>Easy</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>-</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td>-</td>
+</tr><tr>
+<td>**Forum thread:** [http://community.sharpdevelop.net/forums/p/9194/25756.aspx](http://community.sharpdevelop.net/forums/p/9194/25756.aspx)</td>
+</tr>
+</table>
+
+Create a 'reformat code' command for C# and VB that uses the PrettyPrinter in NRefactory (see NRefactory in src\Libraries\NRefactory) to reformat the code.
+The code for the command itself is trivial - it's like the single-file C# <-> VB converter, just without the conversion part :)
+
+The main work will be in these aspects:
+
+1. Create a user interface for the available formatting options. Please do not use XML Forms like existing SharpDevelop option panels - simply create a Windows Forms or WPF user control.
+
+2. Improve NRefactory output options (e.g. maximum line length).
+
+3. Improve preserving the position of comments. At least in the most common cases, should "stay in position" (currently NRefactory will move comments onto their own line).
+
+NRefactory is also used by MonoDevelop, so you might want to coordinate with Mike Krüger.
+
+{BR}{BR}
+#### ** Refactoring **
+<table>
+<td>**Difficulty:**</td>
+<td>Varies</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>-</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td>-</td>
+</tr>
+</table>
+
+Implement or improve refactorings like "Extract Method" etc.
+
+Several students can potentially work on several different refactorings.
+{BR}{BR}
+#### ** Support for your favourite .NET language **
+<table>
+<td>**Difficulty:**</td>
+<td>Varies</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>-</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td>-</td>
+</tr>
+</table>
+
+Difficulty varies depending on the level of support of the language
+(both parser and code-completion support would be preferred).
+
+You can basically implement back-end for any .NET you like.  
+Bonus points if the language is widely used.
 
 {BR}{BR}
