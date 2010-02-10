@@ -2,6 +2,8 @@ SharpDevelop "Mirador" (4.0) is based on Microsoft .NET Framework 4.0. Developme
 
 This page is team-maintained.
 
+# Release Plans
+* Beta 1 (not feature-complete): February 2010
 
 # Where to Download
 Integration builds are available on our [build server](http://build.sharpdevelop.net/BuildArtefacts/).
@@ -20,17 +22,14 @@ Plans, Ideas:
 
 * Rewrite the text editor to be based on WPF, add more extensibility points (see [[AvalonEdit]])
 * User-configurable shortcuts, shortcuts compatible with VS
+* WPF Designer
+* Usage Data Collector to be able to analyze where to invest future development resources
 * Support multiple selection in Project pad
-* Switch the tree-view based pads to WPF for ease of design (Project, Classes, Unit Tests)
-    * Improvements to the tree-views likely won't happen in 4.0. Maybe in 4.1?
-* Add Profiler (Siegfried Pammer) (already added in SharpDevelop 3.1)
 * Add Database Explorer / EDM Designer (Philipp Maihart)
 * Change the start page from Web browser control to WPF document (rev:3490)
-* Think Maintainability (in terms of our source code and quality tools to integrate)
-    * [ConQAT](http://conqat.cs.tum.edu/index.php/What_is_ConQAT%3F) (see also [Clone Detective](http://www.codeplex.com/CloneDetectiveVS))
-    * [Source Monitor](http://www.campwoodsw.com/sourcemonitor.html)
-* Optional: new splash screen implementation [more infos](http://blogs.msdn.com/jgoldb/archive/2008/08/12/what-s-new-in-wpf-3-5-sp1-splash-screen-to-improve-perceived-startup-perf.aspx)
-    * Not required. Our current splash screen already comes up before WPF will be loaded.
+* Add Profiler (Siegfried Pammer) (already added in SharpDevelop 3.1)
+* Switch the tree-view based pads to WPF for ease of design (Project, Classes, Unit Tests)
+    * Improvements to the tree-views likely won't happen in 4.0. Maybe in 4.1?
 
 Feature changes:
 
@@ -38,9 +37,15 @@ Feature changes:
 * Make Component Inspector a sample
 * Remove Options panel for editing syntax highlighting definitions (rev:3568)
 
-Wish list:
+Deferred / but initially planned:
 
 * Complete WF designer rewrite
+* Optional: new splash screen implementation [more infos](http://blogs.msdn.com/jgoldb/archive/2008/08/12/what-s-new-in-wpf-3-5-sp1-splash-screen-to-improve-perceived-startup-perf.aspx)
+    * Not required. Our current splash screen already comes up before WPF will be loaded.
+* Think Maintainability (in terms of our source code and quality tools to integrate)
+    * [ConQAT](http://conqat.cs.tum.edu/index.php/What_is_ConQAT%3F) (see also [Clone Detective](http://www.codeplex.com/CloneDetectiveVS))
+    * [Source Monitor](http://www.campwoodsw.com/sourcemonitor.html)
+
 
 
 # Non-Goals
@@ -52,5 +57,4 @@ Wish list:
 * New pre-commit hook to check for adding / changing of .xfrm's and prohibit checkin (using CaptainHook framework)
 * Integration of Subversion repository with Gemini bug tracker (using CaptainHook framework)
 
-# Release Plans
-* Beta 1 (not feature-complete): February 2010
+
