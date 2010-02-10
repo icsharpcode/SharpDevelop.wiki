@@ -148,6 +148,11 @@ The VB parser in NRefactory needs to be improved for VB 9.0 and VB 10.0. The mai
 
 {BR}
 ## Debugger Features
+
+#### ** Tools for debugging parallel applications **
+
+#### ** Visualizers **
+
 #### ** Edit and Continue for C# **
 <table>
 <td>**Difficulty:**</td>
@@ -198,6 +203,7 @@ Mono Cecil is probably best for reading the assemblies.
 * Mono Cecil - <http://www.mono-project.com/Cecil>
 
 {BR}
+
 
 ## Misc
 #### ** Code Quality Analysis **
