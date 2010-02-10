@@ -1,4 +1,4 @@
-SharpDevelop "Mirador" (4.0) is based on Microsoft .NET Framework 3.5 SP1 (RTM: .NET 4.0). Development started with a WPF frame prototype on 5th August 2008. 
+SharpDevelop "Mirador" (4.0) is based on Microsoft .NET Framework 4.0. Development started with a WPF frame prototype on 5th August 2008.
 
 This page is team-maintained.
 
@@ -53,4 +53,4 @@ Wish list:
 * Integration of Subversion repository with Gemini bug tracker (using CaptainHook framework)
 
 # Release Plans
-* no dates
+* Beta 1 (not feature-complete): February 2010
