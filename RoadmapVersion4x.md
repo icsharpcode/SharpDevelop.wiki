@@ -24,7 +24,7 @@ Plans, Ideas:
 * Switch the tree-view based pads to WPF for ease of design (Project, Classes, Unit Tests)
     * Improvements to the tree-views likely won't happen in 4.0. Maybe in 4.1?
 * Add Profiler (Siegfried Pammer) (already added in SharpDevelop 3.1)
-* Add Database Explorer (Matt Ward)
+* Add Database Explorer / EDM Designer (Philipp Maihart)
 * Change the start page from Web browser control to WPF document (rev:3490)
 * Think Maintainability (in terms of our source code and quality tools to integrate)
     * [ConQAT](http://conqat.cs.tum.edu/index.php/What_is_ConQAT%3F) (see also [Clone Detective](http://www.codeplex.com/CloneDetectiveVS))
