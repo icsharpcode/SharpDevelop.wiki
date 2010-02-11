@@ -32,6 +32,9 @@ If you are interested in any project or if you have an idea of your own, please 
 
 You can also reach us thought the public forum: [http://community.sharpdevelop.net/forums/](http://community.sharpdevelop.net/forums/)
 
+We have set up an IRC Channel at [[irc://irc.freenode.org/#sharpdevelop]]
+
+
 # Mentors
 <table>
 <td><a href="DavidSrbecky">David Srbecky</a></td>
