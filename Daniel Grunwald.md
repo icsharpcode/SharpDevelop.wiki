@@ -8,14 +8,20 @@
 <td>E-Mail:</td>
 <td>daniel at danielgrunwald.de</td>
 </tr><tr>
-<td>Skype:</td>
-<td>grunwald931 (please mention SharpDevelop when making a contact request)</td>
+<td>MSN Messenger:</td>
+<td>daniel at danielgrunwald.de</td>
+</tr><tr>
+<td>XMPP (Jabber):</td>
+<td>daniel.grunwald at gmail.com (please mention SharpDevelop when making a contact request)</td>
+</tr><tr>
+<td>IRC:</td>
+<td>'dgrunwald' on freenode. Usually you'll find me in <a href="irc://irc.freenode.org/#sharpdevelop">#sharpdevelop</a>.</td>
 </tr><tr>
 <td>Location:</td>
 <td><a href="http://www.viamichelin.com/viamichelin/gbr/dyn/controller/mapPerformPage?expressMap=false&act=&strAddress=Bierberger+Str.+9&strLocation=Oedelum&strCP=31174&strCountry=240&productId=&x=33&y=12 ">Oedelum</a> (near Hildesheim, Germany)</td>
 </tr><tr>
 <td>Languages:</td>
-<td>German (mother language), English, Latin and French</td>
+<td>German (mother language), English</td>
 </tr>
 </table>
 
@@ -47,6 +53,6 @@ Worked on
     * C# 3.0 code completion support	
 * SharpDevelop 4.0
     * WPF workbench
-    * AvalonEdit
+    * [[AvalonEdit]]
     * Ported project system to MSBuild 4.0
     * WPF designer
