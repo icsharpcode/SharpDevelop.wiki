@@ -362,3 +362,17 @@ You can basically implement back-end for any .NET you like.
 Bonus points if the language is widely used.
 
 {BR}{BR}
+
+## Others
+
+#### ** UML with roundtripping **
+
+#### ** NRefactory roundtripping **
+
+#### ** Silverlight **
+
+#### ** ASP.NET **
+
+#### ** NHibernate **
+
+#### ** IronRuby, IronPython, IronJS **
