@@ -1,11 +1,11 @@
-![Google Summer of Code 2010](http://code.google.com/images/2009socwithlogo.gif)
+![Google Summer of Code 2010](http://code.google.com/images/2010soclogo.jpg)
 
-Google Summer of Code is a program that offers student developers stipends to write code for various open source projects.  It has taken place for the last four years and the last year 175 organizations and 1125 students took part in the program.  In order to participate in the program, you must be a student.  The stipend is worth 5000 USD per accepted student developer - **4500 USD** goes to the student and 500 USD goes to the mentoring organization.
+Google Summer of Code is a program that offers student developers stipends to write code for various open source projects.  It has taken place for the last five years and the last year 150 organizations and 1000 students took part in the program.  In order to participate in the program, you must be a student.  The stipend is worth 5000 USD per accepted student developer - **4500 USD** goes to the student and 500 USD goes to the mentoring organization.
 
 For more information about the program see [http://code.google.com/soc/](http://code.google.com/soc/)
 
 # SharpDevelop
-[SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/) is an open source IDE for C#, VB.NET and other languages on the .NET platform. It is typically used as an alternative to Microsoft's Visual Studio .NET. It includes features like a forms designer, code completion, code generation, integrated debugger, refactoring support, SVN integration, code conversion between C# and VB.NET, integrated support for testing and many other features. The project is as old as the .NET platform itself - it started in the year 2000 and it has been actively developed ever since. SharpDevelop is translated by the community to over 18 languages and it is downloaded over 2000 times each day.
+[SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/) is an open source IDE for C#, VB.NET and other languages on the .NET platform. It is typically used as an alternative to Microsoft's Visual Studio .NET. It includes features like a forms designer, code completion, code generation, integrated debugger, refactoring support, SVN integration, code conversion between C# and VB.NET, integrated support for testing and many other features. The project is as old as the .NET platform itself - it started in the year 2000 and it has been actively developed ever since. SharpDevelop is translated by the community to over 18 languages and it is downloaded 2000 times each day.
 
 For more information see the homepage: [http://www.icsharpcode.net/OpenSource/SD/](http://www.icsharpcode.net/OpenSource/SD/)
 
@@ -21,28 +21,21 @@ Our project participated in GSoC 2009. The following student projects are alread
 
 The customizable shortcut feature is scheduled for 4.0 inclusion, the C++ backend binding is part of the extension source samples.
 
-# Timeline
-?
+# Contacts
 
-For the whole timeline see [http://socghop.appspot.com/document/show/program/google/gsoc2010/faqs#timeline](http://socghop.appspot.com/document/show/program/google/gsoc2010/faqs#timeline)
-
-
-# Contact
 If you are interested in any project or if you have an idea of your own, please send us a short mail to: [[gsoc@icsharpcode.net]]
 
 You can also reach us thought the public forum: [http://community.sharpdevelop.net/forums/](http://community.sharpdevelop.net/forums/)
 
 We have set up an IRC Channel at [[irc://irc.freenode.org/#sharpdevelop]]
 
+If you have any specific questions, please feel free to contact the mentors directly.
 
 # Mentors
 <table>
 <td><a href="DavidSrbecky">David Srbecky</a></td>
-<td>Email: dsrbecky(at)gmail.com</td>
+<td>Email/MSN/XMPP: dsrbecky(at)gmail.com</td>
 <tr>
-<td> </td>
-<td>MSN: dsrbecky(at)gmail.com</td>
-</tr><tr>
 <td> </td>
 <td>Skype: dsrbecky</td>
 </tr><tr>
@@ -60,23 +53,20 @@ We have set up an IRC Channel at [[irc://irc.freenode.org/#sharpdevelop]]
 </tr>
 </table>
 
-If you have any specific questions, please feel free to contact us directly. {BR}
-
 # How to apply
-You need to submit your application before the **3rd April 2009** (_what's the date for GSoC 2010?_). {BR}
+You need to submit your application before the **9th April 2010**.
 The application is submitted via Google.  Do not send the applications directly to us.
-You can can find the template of the application here: [here](http://socghop.appspot.com/org/show/google/gsoc2009/sharpdevelop)
+You can can find the template of the application here: [here](http://socghop.appspot.com/org/show/google/gsoc2009/sharpdevelop) **(TODO: Update)**
 
-Use this page to submit the application: [http://socghop.appspot.com/student/apply/google/gsoc2009](http://socghop.appspot.com/student/apply/google/gsoc2009)
+For the whole timeline see [http://socghop.appspot.com/document/show/gsoc_program/google/gsoc2010/faqs#timeline](http://socghop.appspot.com/document/show/gsoc_program/google/gsoc2010/faqs#timeline)
+
+Use this page to submit the application: [http://socghop.appspot.com/student/apply/google/gsoc2009](http://socghop.appspot.com/student/apply/google/gsoc2009) **(TODO: Update)**
 
 If you want to discuss your idea with us, please feel free to contact us. (preferably sooner rather than later)
 
 **Please try to submit your application early**, so that we can comment on it (even if the application still is not polished).  You can still edit the application after you submit it.
 
 See this page for some advice: [http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents](http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents)
-
-
-
 
 # Project Ideas
 Note that you will be expected to complete most of the projects in C#. This list is by no means exhaustive or fixed.  Feel free to modify the ideas to your liking or come up with your own idea.  **We really value student generated ideas.**
@@ -86,12 +76,13 @@ You can also look for additional ideas on the following two pages: {BR}
 * [[User Wish List|Wish List]]
 * [[Features you could help us with]]
 
-You can also find some ideas in the comments of this blog post: {BR}
- [http://community.sharpdevelop.net/blogs/dsrbecky/archive/2009/03/24/gsoc2009.aspx#comments](http://community.sharpdevelop.net/blogs/dsrbecky/archive/2009/03/24/gsoc2009.aspx#comments)
+You can also find some ideas in the comments of [this blog post](http://community.sharpdevelop.net/blogs/dsrbecky/archive/2010/02/20/gsoc2010.aspx)
 
 In any case, note that you will be expected to work on the project for over two months and you will be paid 4500 USD for it.  The project has to be sufficiently large so that you deserve the money - we are unlikely to accept a proposal that we can accomplish ourselfs over the weekend.  On the other hand, do not be too ambitious - it much better to do smaller project very well than to promise too much and fail.
 
-## Language Support
+## Higher-Priority Project Ideas From the Team
+
+{BR}
 #### ** VB 10.0 code-completion support **
 <table>
 <td>**Difficulty:**</td>
@@ -110,25 +101,7 @@ This involves adding support for the new VB 9.0 and VB 10.0 features to SharpDev
 **Links and References:** {BR}
 * VB .NET 9.0 Language Specification - <http://www.microsoft.com/DownLoads/details.aspx?FamilyID=39de1dd0-f775-40bf-a191-09f5a95ef500&displaylang=en>
 
-{BR}{BR}
-#### ** F# Code Completion **
-<table>
-<td>**Difficulty:**</td>
-<td>Varies</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>Knowledge of LL-parsers</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
-</tr>
-</table>
-
-There is no code-completion for F# yet, which would be the most important feature for F# (visual designer support is
-rather low for this language)
-
-{BR}{BR}
-
+{BR}
 #### ** VB 10.0 parser (XML literals) **
 <table>
 <td>**Difficulty:**</td>
@@ -147,68 +120,60 @@ The VB parser in NRefactory needs to be improved for VB 9.0 and VB 10.0. The mai
 **Links and References:** {BR}
 * VB .NET 9.0 Language Specification - <http://www.microsoft.com/DownLoads/details.aspx?FamilyID=39de1dd0-f775-40bf-a191-09f5a95ef500&displaylang=en>
 
-{BR}{BR}
+{BR}
+#### ** F# Code Completion **
+<table>
+<td>**Difficulty:**</td>
+<td>Varies</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>Knowledge of LL-parsers</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
+</tr>
+</table>
+
+There is no code-completion for F# yet, which would be the most important feature for F# (visual designer support is
+rather low for this language)
 
 {BR}
-## Debugger Features
-
 #### ** Tools for debugging parallel applications **
-
-#### ** Visualizers **
-
-#### ** Edit and Continue for C# **
 <table>
 <td>**Difficulty:**</td>
-<td>Hard</td>
+<td>Medium</td>
 </tr><tr>
 <td>**Required skills:**</td>
-<td>Compiler design</td>
-</tr><tr>
-<td> </td>
-<td>IL bytecode</td>
+<td>Multi-threading, Reflection-API, WPF</td>
 </tr><tr>
 <td>**Mentor:**</td>
 <td><a href="DavidSrbecky">David Srbecky</a></td>
 </tr>
 </table>
 
-You do not have to worry about the debugger/runtime side of this.  What we need is a C# compiler that is able to generate updated IL code, metadata and symbols.  Modifying the Mono C# compiler is probably the best way to go.
+The .NET Framework 4.0 has introduce several features that make programming
+for multi-core processors easier.  We need some tools to make debugging
+of the multi-threaded programs easier.
 
-The scope of this project is limited to just being able to modify a body of a method.  For example, adding of a new method is not supported.  We are limited by the capabilities of the .NET Framework anyway.
-
-The problem is that the current Mono compiler compiles the source code and then exits (forgets all the intermediate data).  If a body of a function is modified, it is not necessary to recompile the whole project.  It is only necessary to recompile the function and get the new IL code.  However, to do so, the compiler has to remember some of the state - all the already compiled classes and their members.
-
-**Links and References:** {BR}
-* Mono Project Page - <http://www.mono-project.com/>
-* Mono C# compiler - <http://www.mono-project.com/CSharp_Compiler>
-
-{BR}{BR}
-#### ** Edit and Continue for any language **
-<table>
-<td>**Difficulty:**</td>
-<td>Medium to hard</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>IL bytecode</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td><a href="DavidSrbecky">David Srbecky</a></td>
-</tr>
-</table>
-
-This is other approach to Edit and Continue.  It is more general, but also slower.  Instead for modifying the compiler, just recompile the whole program and then find differences between the old and new assembly.
-
-Mono Cecil is probably best for reading the assemblies.
-
-
-**Links and References:** {BR}
-* Mono Project Page - <http://www.mono-project.com/>
-* Mono Cecil - <http://www.mono-project.com/Cecil>
+See the features in Visual Studio 2010.
 
 {BR}
+#### ** Debugger Visualizers **
+<table>
+<td>**Difficulty:**</td>
+<td>Medium</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>Reflection-API, WPF</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td><a href="DavidSrbecky">David Srbecky</a></td>
+</tr>
+</table>
 
+Create some interesting and useful debugger visualizer.
 
-## Misc
+{BR}
 #### ** Code Quality Analysis **
 <table>
 <td>**Difficulty:**</td>
@@ -223,7 +188,8 @@ Mono Cecil is probably best for reading the assemblies.
 </table>
 
 Think NDepend
-{BR}{BR}
+
+{BR}
 #### ** Extend the EDM Designer to Support Model-First **
 <table>
 <td>**Difficulty:**</td>
@@ -238,7 +204,8 @@ Think NDepend
 </table>
 
 Use T4 from MonoDevelop
-{BR}{BR}
+
+{BR}
 #### ** Host WF4 Designer in SharpDevelop **
 <table>
 <td>**Difficulty:**</td>
@@ -253,9 +220,11 @@ Use T4 from MonoDevelop
 </table>
 
 Includes Debugging support
-{BR}{BR}
 
+{BR}
 ## Lower-Priority Project Ideas From the Team
+
+{BR}
 #### ** ASP.NET (.aspx) support **
 <table>
 <td>**Difficulty:**</td>
@@ -273,7 +242,7 @@ The whole ASP.NET support is a huge task and you are expected to focus only on s
 
 See the dedicated page for [[Support for asp.net|ASP.NET Support]]
 
-{BR}{BR}
+{BR}
 #### ** Integration of C++/CLI **
 <table>
 <td>**Difficulty:**</td>
@@ -294,8 +263,7 @@ On top of that, it would be nice to have C++ code-completion - here you would ha
 **Forum Discussions:**
 * C++/CLI Support - [http://wiki.sharpdevelop.net/CPPSupportPage.ashx](http://wiki.sharpdevelop.net/CPPSupportPage.ashx)
 
-{BR}{BR}
-
+{BR}
 #### ** Pretty Printer **
 <table>
 <td>**Difficulty:**</td>
@@ -324,7 +292,7 @@ The main work will be in these aspects:
 
 NRefactory is also used by MonoDevelop, so you might want to coordinate with Mike Krüger.
 
-{BR}{BR}
+{BR}
 #### ** Refactoring **
 <table>
 <td>**Difficulty:**</td>
@@ -341,7 +309,8 @@ NRefactory is also used by MonoDevelop, so you might want to coordinate with Mik
 Implement or improve refactorings like "Extract Method" etc.
 
 Several students can potentially work on several different refactorings.
-{BR}{BR}
+
+{BR}
 #### ** Support for your favourite .NET language **
 <table>
 <td>**Difficulty:**</td>
@@ -361,18 +330,74 @@ Difficulty varies depending on the level of support of the language
 You can basically implement back-end for any .NET you like.  
 Bonus points if the language is widely used.
 
-{BR}{BR}
+{BR}
+#### ** Edit and Continue for C# **
+<table>
+<td>**Difficulty:**</td>
+<td>Hard</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>Compiler design</td>
+</tr><tr>
+<td> </td>
+<td>IL bytecode</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td><a href="DavidSrbecky">David Srbecky</a></td>
+</tr>
+</table>
 
-## Others
+Low-priority project.
 
+You do not have to worry about the debugger/runtime side of this.  What we need is a C# compiler that is able to generate updated IL code, metadata and symbols.  Modifying the Mono C# compiler is probably the best way to go.
+
+The scope of this project is limited to just being able to modify a body of a method.  For example, adding of a new method is not supported.  We are limited by the capabilities of the .NET Framework anyway.
+
+The problem is that the current Mono compiler compiles the source code and then exits (forgets all the intermediate data).  If a body of a function is modified, it is not necessary to recompile the whole project.  It is only necessary to recompile the function and get the new IL code.  However, to do so, the compiler has to remember some of the state - all the already compiled classes and their members.
+
+**Links and References:** {BR}
+* Mono Project Page - <http://www.mono-project.com/>
+* Mono C# compiler - <http://www.mono-project.com/CSharp_Compiler>
+
+{BR}
+#### ** Edit and Continue for any language **
+<table>
+<td>**Difficulty:**</td>
+<td>Medium to hard</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>IL bytecode</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td><a href="DavidSrbecky">David Srbecky</a></td>
+</tr>
+</table>
+
+Low-priority project.
+
+This is other approach to Edit and Continue.  It is more general, but also slower.  Instead for modifying the compiler, just recompile the whole program and then find differences between the old and new assembly.
+
+Mono Cecil is probably best for reading the assemblies.
+
+
+**Links and References:** {BR}
+* Mono Project Page - <http://www.mono-project.com/>
+* Mono Cecil - <http://www.mono-project.com/Cecil>
+
+{BR}
+## Other project ideas
+
+{BR}
 #### ** UML with roundtripping **
 
 #### ** NRefactory roundtripping **
 
 #### ** Silverlight **
 
-#### ** ASP.NET **
-
 #### ** NHibernate **
 
-#### ** IronRuby, IronPython, IronJS **
+#### ** IronRuby**
+
+#### ** IronPython**
+
+#### ** IronJS**
