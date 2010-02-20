@@ -273,9 +273,6 @@ On top of that, it would be nice to have C++ code-completion - here you would ha
 <td>-</td>
 </tr><tr>
 <td>**Mentor:**</td>
-<td>-</td>
-</tr><tr>
-<td>**Forum thread:** [http://community.sharpdevelop.net/forums/p/9194/25756.aspx](http://community.sharpdevelop.net/forums/p/9194/25756.aspx)</td>
 </tr>
 </table>
 
@@ -291,6 +288,9 @@ The main work will be in these aspects:
 3. Improve preserving the position of comments. At least in the most common cases, should "stay in position" (currently NRefactory will move comments onto their own line).
 
 NRefactory is also used by MonoDevelop, so you might want to coordinate with Mike Krüger.
+
+**Links:**
+* Forum thread: [http://community.sharpdevelop.net/forums/p/9194/25756.aspx](http://community.sharpdevelop.net/forums/p/9194/25756.aspx)
 
 {BR}
 #### ** Refactoring **
@@ -385,6 +385,7 @@ Mono Cecil is probably best for reading the assemblies.
 * Mono Cecil - <http://www.mono-project.com/Cecil>
 
 {BR}
+
 ## Other project ideas
 
 {BR}
