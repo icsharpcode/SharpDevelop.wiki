@@ -1,6 +1,6 @@
 ![Google Summer of Code 2010](http://code.google.com/images/2010soclogo.jpg)
 
-Google Summer of Code is a program that offers student developers stipends to write code for various open source projects.  It has taken place for the last five years and the last year 150 organizations and 1000 students took part in the program.  In order to participate in the program, you must be a student.  The stipend is worth 5000 USD per accepted student developer - **4500 USD** goes to the student and 500 USD goes to the mentoring organization.
+Google Summer of Code is a program that offers student developers stipends to write code for various open source projects.  It has taken place for the last five years and the last year 150 organizations and 1000 students took part in the program.  In order to participate in the program, you must be a student.  The stipend is worth 5500 USD per accepted student developer - **5000 USD** goes to the student and 500 USD goes to the mentoring organization.
 
 For more information about the program see [http://code.google.com/soc/](http://code.google.com/soc/)
 
