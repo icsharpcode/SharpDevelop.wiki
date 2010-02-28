@@ -66,6 +66,8 @@ If you want to discuss your idea with us, please feel free to contact us. (prefe
 
 **Please try to submit your application early**, so that we can comment on it (even if the application still is not polished).  You can still edit the application after you submit it.
 
+We suggest that you **start coding even before the application deadline**.  Some preliminary code allows us to see that you can understand and extend the SharpDevelop source code.  It also show us that you are motivated and can write good C# code.
+
 See this page for some advice: [http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents](http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents)
 
 # Project Ideas
