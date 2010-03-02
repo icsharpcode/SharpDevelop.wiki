@@ -226,23 +226,6 @@ Includes Debugging support
 {BR}
 ## Lower-Priority Project Ideas From the Team
 
-{BR}
-#### ** ASP.NET (.aspx) support **
-<table>
-<td>**Difficulty:**</td>
-<td>Varies</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>-</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td>-</td>
-</tr>
-</table>
-
-The whole ASP.NET support is a huge task and you are expected to focus only on some specific area which you like.
-
-See the dedicated page for [[Support for asp.net|ASP.NET Support]]
 
 {BR}
 #### ** Integration of C++/CLI **
@@ -313,26 +296,6 @@ Implement or improve refactorings like "Extract Method" etc.
 Several students can potentially work on several different refactorings.
 
 {BR}
-#### ** Support for your favourite .NET language **
-<table>
-<td>**Difficulty:**</td>
-<td>Varies</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>-</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td>-</td>
-</tr>
-</table>
-
-Difficulty varies depending on the level of support of the language
-(both parser and code-completion support would be preferred).
-
-You can basically implement back-end for any .NET you like.  
-Bonus points if the language is widely used.
-
-{BR}
 #### ** Edit and Continue for C# **
 <table>
 <td>**Difficulty:**</td>
@@ -388,10 +351,11 @@ Mono Cecil is probably best for reading the assemblies.
 
 {BR}
 
+
 ## Other random ideas
 
 {BR}
-#### ** Team Foundation Server source control plugin **
+#### ** Team Foundation Server source control plugin (using http://code.google.com/p/opentf/) **
 
 #### ** DGML Viewer **
 
