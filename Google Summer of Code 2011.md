@@ -391,6 +391,10 @@ Mono Cecil is probably best for reading the assemblies.
 ## Other random ideas
 
 {BR}
+#### ** Team Foundation Server source control plugin **
+
+#### ** DGML Viewer **
+
 #### ** UML with roundtripping **
 
 #### ** NRefactory roundtripping **
