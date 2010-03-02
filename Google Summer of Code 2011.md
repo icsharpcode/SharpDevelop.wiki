@@ -140,7 +140,7 @@ There is no code-completion for F# yet, which would be the most important featur
 rather low for this language)
 
 {BR}
-#### ** Tools for debugging parallel applications **
+#### **Tools for debugging parallel applications + (Debugger GUI)**
 <table>
 <td>**Difficulty:**</td>
 <td>Medium</td>
@@ -388,7 +388,7 @@ Mono Cecil is probably best for reading the assemblies.
 
 {BR}
 
-## Other project ideas
+## Other random ideas
 
 {BR}
 #### ** UML with roundtripping **
