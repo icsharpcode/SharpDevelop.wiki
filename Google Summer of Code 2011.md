@@ -140,24 +140,35 @@ There is no code-completion for F# yet, which would be the most important featur
 rather low for this language)
 
 {BR}
-#### **Tools for debugging parallel applications + (Debugger GUI)**
+#### **Debugger GUI**
 <table>
 <td>**Difficulty:**</td>
-<td>Medium</td>
+<td>Medium (A lot of work though)</td>
 </tr><tr>
 <td>**Required skills:**</td>
-<td>Multi-threading, Reflection-API, WPF</td>
+<td>Reflection-API, WPF, <Multi-threading></td>
 </tr><tr>
 <td>**Mentor:**</td>
 <td><a href="DavidSrbecky">David Srbecky</a></td>
 </tr>
 </table>
 
-The .NET Framework 4.0 has introduce several features that make programming
-for multi-core processors easier.  We need some tools to make debugging
-of the multi-threaded programs easier.
+The debugging user interface needs some improvements or additions:
 
-See the features in Visual Studio 2010.
+ - The current pads need to be rewritten to WPF
+ - Parallel task pad (see Visual Studio 2010)
+ - Parallel callstacks pad (see Visual Studio 2010)  Low-priority?
+ - Allow the user select which handled exceptions should break execution 
+ - Allow the user select which MDAs should break execution
+ - Some usability improvements in the tooltips
+   - Edit values
+   - Search by name
+   - "Star" some names
+ - Rewrite options page to WPF
+ - Anything else you can think of...
+
+The items are relatively small so you might be able to do all of them.
+However, doing just a few of them well would be fine.
 
 {BR}
 #### ** Debugger Visualizers **
