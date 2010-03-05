@@ -21,7 +21,7 @@ This list is by no means exhaustive:
 * [[Siegfried Pammer]]
 
 ## Past developers
-* Mike Krüger
+* [Mike Krüger](http://www.icsharpcode.net/pub/relations/krueger.aspx)
 * Andrea Paatz
 * Georg Brandl
 * Roman Taranchenko
