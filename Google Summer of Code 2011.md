@@ -372,20 +372,14 @@ Mono Cecil is probably best for reading the assemblies.
 {BR}
 #### ** Team Foundation Server source control plugin (using http://code.google.com/p/opentf/) **
 
+#### ** Silverlight (based on WPF Designer, support for Windows Phone 7 Series) **
+
 #### ** DGML Viewer **
 
 #### ** UML with roundtripping **
 
 #### ** NRefactory roundtripping **
 
-#### ** Silverlight **
-
 #### ** NHibernate **
-
-#### ** IronRuby**
-
-#### ** IronPython**
-
-#### ** IronJS**
 
 #### ** CodeGeneration**
