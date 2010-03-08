@@ -240,8 +240,6 @@ Includes Debugging support
 
 {BR}
 ## Lower-Priority Project Ideas From the Team
-
-
 {BR}
 #### ** Integration of C++/CLI **
 <table>
@@ -365,6 +363,7 @@ Mono Cecil is probably best for reading the assemblies.
 * Mono Cecil - <http://www.mono-project.com/Cecil>
 
 {BR}
+
 
 
 ## Other random ideas
