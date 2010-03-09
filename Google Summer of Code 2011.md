@@ -82,8 +82,7 @@ You can also find some ideas in the comments of [this blog post](http://communit
 
 In any case, note that you will be expected to work on the project for over two months and you will be paid 4500 USD for it.  The project has to be sufficiently large so that you deserve the money - we are unlikely to accept a proposal that we can accomplish ourselfs over the weekend.  On the other hand, do not be too ambitious - it much better to do smaller project very well than to promise too much and fail.
 
-## Higher-Priority Project Ideas From the Team
-
+## Higher-Priority Project Ideas
 {BR}
 #### ** VB 10.0 code-completion support **
 <table>
@@ -136,8 +135,7 @@ The VB parser in NRefactory needs to be improved for VB 9.0 and VB 10.0. The mai
 </tr>
 </table>
 
-There is no code-completion for F# yet, which would be the most important feature for F# (visual designer support is
-rather low for this language)
+There is no code-completion for F# yet, which would be the most important feature for F# (visual designer support is rather low for this language)
 
 {BR}
 #### **Debugger GUI**
@@ -239,7 +237,35 @@ Use T4 from MonoDevelop
 Includes Debugging support
 
 {BR}
-## Lower-Priority Project Ideas From the Team
+## Medium-Priority Project Ideas
+{BR}
+#### ** Implement some ReSharper features **
+<table>
+<td>**Difficulty:**</td>
+<td>Medium</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>-</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td>-</td>
+</tr>
+</table>
+
+ReSharper provides many great features that make the work of Visual Studio programmers easier.  You task would be implement some of these features in SharpDevelop as well.
+
+For example:
+* Quick-fixes for some common compile errors
+* Navigation short-cuts
+* Refactorings(although SharpDevelop already implements several of these)
+
+Feel free to pick any ReSharper features that you think are important or come up with your own ideas.  The goal is to make life of SharpDevelop programmers easier.
+
+**Links and References:** {BR}
+* ReSharper features - http://www.jetbrains.com/resharper/features/index.html
+
+{BR}
+## Lower-Priority Project Ideas
 {BR}
 #### ** Integration of C++/CLI **
 <table>
@@ -262,7 +288,7 @@ On top of that, it would be nice to have C++ code-completion - here you would ha
 * C++/CLI Support - [http://wiki.sharpdevelop.net/CPPSupportPage.ashx](http://wiki.sharpdevelop.net/CPPSupportPage.ashx)
 
 {BR}
-#### ** Pretty Printer **
+#### ** Improve NRefactory Pretty Printing **
 <table>
 <td>**Difficulty:**</td>
 <td>Easy</td>
@@ -289,24 +315,6 @@ NRefactory is also used by MonoDevelop, so you might want to coordinate with Mik
 
 **Links:**
 * Forum thread: [http://community.sharpdevelop.net/forums/p/9194/25756.aspx](http://community.sharpdevelop.net/forums/p/9194/25756.aspx)
-
-{BR}
-#### ** Refactoring **
-<table>
-<td>**Difficulty:**</td>
-<td>Varies</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>-</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td>-</td>
-</tr>
-</table>
-
-Implement or improve refactorings like "Extract Method" etc.
-
-Several students can potentially work on several different refactorings.
 
 {BR}
 #### ** Edit and Continue for C# **
@@ -366,8 +374,7 @@ Mono Cecil is probably best for reading the assemblies.
 
 
 
-## Other random ideas
-
+## Other random ideas (unsorted)
 {BR}
 #### ** Team Foundation Server source control plugin (using http://code.google.com/p/opentf/) **
 
@@ -377,12 +384,8 @@ Mono Cecil is probably best for reading the assemblies.
 
 #### ** UML with roundtripping **
 
-#### ** NRefactory roundtripping **
-
 #### ** NHibernate **
 
 #### ** CodeGeneration**
-
-#### ** Implement some ReSharper features **
 
 #### ** WPF designer **
