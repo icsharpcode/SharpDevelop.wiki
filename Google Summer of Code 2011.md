@@ -122,20 +122,25 @@ The VB parser in NRefactory needs to be improved for VB 9.0 and VB 10.0. The mai
 * VB .NET 9.0 Language Specification - <http://www.microsoft.com/DownLoads/details.aspx?FamilyID=39de1dd0-f775-40bf-a191-09f5a95ef500&displaylang=en>
 
 {BR}
-#### ** F# Code Completion **
+#### ** WPF designer **
 <table>
 <td>**Difficulty:**</td>
-<td>Varies</td>
+<td>Hard</td>
 </tr><tr>
 <td>**Required skills:**</td>
-<td>Knowledge of LL-parsers</td>
+<td>WPF, Xaml</td>
 </tr><tr>
 <td>**Mentor:**</td>
 <td><a href="DanielGrunwald">Daniel Grunwald</a></td>
 </tr>
 </table>
 
-There is no code-completion for F# yet, which would be the most important feature for F# (visual designer support is rather low for this language)
+...
+
+Changes in the designer should be immediately visible in the Xaml source code.
+Similarly, changes in the Xaml source code should be immediately visible 
+in the designer (that is, faster then reloading the whole xaml file).
+We have some ideas about how to do this.  In particular, we have a our own custom XML parsing library that can notify you when parts of the Xaml file are changed.
 
 {BR}
 #### **Debugger GUI**
@@ -166,6 +171,8 @@ The items are relatively small so you might be able to do all of them.
 However, doing just a few of them well would be fine as well.
 
 {BR}
+## Medium-Priority Project Ideas
+{BR}
 #### ** Debugger Visualizers **
 <table>
 <td>**Difficulty:**</td>
@@ -179,14 +186,56 @@ However, doing just a few of them well would be fine as well.
 </tr>
 </table>
 
-Lower-priority then ** Debugger GUI **.
-
 Create some interesting and useful debugger visualizer.
 It is up to you to come up with some ideas.
 You can create one complex visualizer or several simple ones.
 
+The visualizers should be written in WPF.
+
 Porting of some open-source Visual Studio visualizers might also be
 an option - however, discuss that with me first.
+
+{BR}
+#### ** Implement some ReSharper features **
+<table>
+<td>**Difficulty:**</td>
+<td>Easy</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>-</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td>-</td>
+</tr>
+</table>
+
+ReSharper provides many great features that make the work of Visual Studio programmers easier.  You task would be implement some of these features in SharpDevelop as well.
+
+For example:
+* Quick-fixes for some common compile errors
+* Navigation short-cuts
+* Refactorings(although SharpDevelop already implements several of these)
+
+Feel free to pick any ReSharper features that you think are important or come up with your own ideas.  The goal is to make life of SharpDevelop programmers easier.  Most of the features do not seem particularly difficult so you might be able to implement quite a few.
+
+**Links and References:** {BR}
+* ReSharper features - http://www.jetbrains.com/resharper/features/index.html
+
+{BR}
+#### ** F# Code Completion **
+<table>
+<td>**Difficulty:**</td>
+<td>Varies</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>Knowledge of LL-parsers</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
+</tr>
+</table>
+
+There is no code-completion for F# yet, which would be the most important feature for F# (visual designer support is rather low for this language)
 
 {BR}
 #### ** Code Quality Analysis **
@@ -237,34 +286,7 @@ Use T4 from MonoDevelop
 Includes Debugging support
 
 {BR}
-## Medium-Priority Project Ideas
-{BR}
-#### ** Implement some ReSharper features **
-<table>
-<td>**Difficulty:**</td>
-<td>Medium</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>-</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td>-</td>
-</tr>
-</table>
 
-ReSharper provides many great features that make the work of Visual Studio programmers easier.  You task would be implement some of these features in SharpDevelop as well.
-
-For example:
-* Quick-fixes for some common compile errors
-* Navigation short-cuts
-* Refactorings(although SharpDevelop already implements several of these)
-
-Feel free to pick any ReSharper features that you think are important or come up with your own ideas.  The goal is to make life of SharpDevelop programmers easier.
-
-**Links and References:** {BR}
-* ReSharper features - http://www.jetbrains.com/resharper/features/index.html
-
-{BR}
 ## Lower-Priority Project Ideas
 {BR}
 #### ** Integration of C++/CLI **
@@ -387,5 +409,3 @@ Mono Cecil is probably best for reading the assemblies.
 #### ** NHibernate **
 
 #### ** CodeGeneration**
-
-#### ** WPF designer **
