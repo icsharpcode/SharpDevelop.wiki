@@ -382,3 +382,7 @@ Mono Cecil is probably best for reading the assemblies.
 #### ** NHibernate **
 
 #### ** CodeGeneration**
+
+#### ** Implement some ReSharper features **
+
+#### ** WPF designer **
