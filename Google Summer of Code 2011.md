@@ -173,7 +173,6 @@ The items are relatively small so you might be able to do all of them.
 However, doing just a few of them well would be fine as well.
 
 {BR}
-
 ## Medium-Priority Project Ideas
 {BR}
 #### ** Debugger Visualizers **
@@ -197,6 +196,9 @@ The visualizers should be written in WPF.
 
 Porting of some open-source Visual Studio visualizers might also be
 an option - however, discuss that with me first.
+
+**Links and References:** {BR}
+* Mole for WPF visualizer - [http://www.codeproject.com/KB/WPF/MoleForWPF.aspx](http://www.codeproject.com/KB/WPF/MoleForWPF.aspx)
 
 {BR}
 #### ** Implement some ReSharper features **
@@ -223,22 +225,6 @@ Feel free to pick any ReSharper features that you think are important or come up
 
 **Links and References:** {BR}
 * ReSharper features - [http://www.jetbrains.com/resharper/features/index.html](http://www.jetbrains.com/resharper/features/index.html)
-
-{BR}
-#### ** F# Code Completion **
-<table>
-<td>**Difficulty:**</td>
-<td>Varies</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>Knowledge of LL-parsers</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
-</tr>
-</table>
-
-There is no code-completion for F# yet, which would be the most important feature for F# (visual designer support is rather low for this language)
 
 {BR}
 #### ** Code Quality Analysis **
@@ -294,6 +280,24 @@ Note that MyGeneration is open-source some parts of it might be useful.
 * T4 in Mono - <http://dan.s.wards.ws/how-to-execute-t4-text-templates-in-monodevelop/>
 
 {BR}
+## Lower-Priority Project Ideas
+{BR}
+#### ** F# Code Completion **
+<table>
+<td>**Difficulty:**</td>
+<td>Varies</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>Knowledge of LL-parsers</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
+</tr>
+</table>
+
+There is no code-completion for F# yet, which would be the most important feature for F# (visual designer support is rather low for this language)
+
+{BR}
 #### ** Host WF4 Designer in SharpDevelop **
 <table>
 <td>**Difficulty:**</td>
@@ -309,10 +313,6 @@ Note that MyGeneration is open-source some parts of it might be useful.
 
 Includes Debugging support
 
-{BR}
-
-
-## Lower-Priority Project Ideas
 {BR}
 #### ** Code-completion for C++/CLI **
 <table>
