@@ -135,12 +135,12 @@ The VB parser in NRefactory needs to be improved for VB 9.0 and VB 10.0. The mai
 </tr>
 </table>
 
-...
+The WPF designer is the most important feature of SharpDevelop 4.x. It should contain different editing features. The basic grid editing features are implemented, things that need to be done include:
+* specific Canvas, Stackpanel, Dockpanel editing
+* adorners for different controls to increase usability (offer shortcuts)
+* etc.
 
-Changes in the designer should be immediately visible in the Xaml source code.
-Similarly, changes in the Xaml source code should be immediately visible 
-in the designer (that is, faster then reloading the whole xaml file).
-We have some ideas about how to do this.  In particular, we have a our own custom XML parsing library that can notify you when parts of the Xaml file are changed.
+Furthermore changes in the designer should be immediately visible in the XAML source code. Similarly, changes in the XAML source code should be immediately visible in the designer (that is, faster then reloading the whole XAML file). We have some ideas about how to do this. In particular, we have a our own custom XML parsing library that can notify you when parts of the XAML file are changed.
 
 {BR}
 #### **Debugger GUI**
@@ -171,6 +171,7 @@ The items are relatively small so you might be able to do all of them.
 However, doing just a few of them well would be fine as well.
 
 {BR}
+
 ## Medium-Priority Project Ideas
 {BR}
 #### ** Debugger Visualizers **
