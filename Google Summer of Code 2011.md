@@ -251,7 +251,19 @@ There is no code-completion for F# yet, which would be the most important featur
 </tr>
 </table>
 
-Think NDepend
+Code Quality Analysis is important, it is even more important to have that directly integrated into the IDE and that it works out-of-the-box. You can think of CQA as the following:
+
+* dependency graphs/matrices
+* analysis of code complexity using metrices
+* find unused/dead code
+* etc.
+
+A good example of CQA is NDepend. It was launched as an OSSP, as it became very successful it was turned into closed source. Internally it uses components created by the SharpDevelop team, e. g. NRefactory.
+
+NDepend had a wide acceptance in the Windows .NET Open Source world and you can help to bring it back.
+
+**Links and References:** {BR}
+* NDepend features - [http://www.ndepend.com/Features.aspx](http://www.ndepend.com/Features.aspx)
 
 {BR}
 #### ** Code Generation / Model-First Support for EDM**
@@ -295,6 +307,7 @@ Note that MyGeneration is open-source some parts of it might be useful.
 Includes Debugging support
 
 {BR}
+
 
 ## Lower-Priority Project Ideas
 {BR}
