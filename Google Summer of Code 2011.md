@@ -87,7 +87,7 @@ In any case, note that you will be expected to work on the project for over two 
 #### ** VB 10.0 code-completion support **
 <table>
 <td>**Difficulty:**</td>
-<td>Varies</td>
+<td>Hard</td>
 </tr><tr>
 <td>**Required skills:**</td>
 <td>-</td>
@@ -106,7 +106,7 @@ This involves adding support for the new VB 9.0 and VB 10.0 features to SharpDev
 #### ** VB 10.0 parser (XML literals) **
 <table>
 <td>**Difficulty:**</td>
-<td>Varies</td>
+<td>Hard</td>
 </tr><tr>
 <td>**Required skills:**</td>
 <td>Knowledge of LL-parsers</td>
@@ -125,7 +125,7 @@ The VB parser in NRefactory needs to be improved for VB 9.0 and VB 10.0. The mai
 #### ** WPF designer **
 <table>
 <td>**Difficulty:**</td>
-<td>Hard</td>
+<td>Varies</td>
 </tr><tr>
 <td>**Required skills:**</td>
 <td>WPF, Xaml</td>
@@ -140,7 +140,9 @@ The WPF designer is the most important feature of SharpDevelop 4.x. It should co
 * adorners for different controls to increase usability (offer shortcuts)
 * etc.
 
-Furthermore changes in the designer should be immediately visible in the XAML source code. Similarly, changes in the XAML source code should be immediately visible in the designer (that is, faster then reloading the whole XAML file). We have some ideas about how to do this. In particular, we have a our own custom XML parsing library that can notify you when parts of the XAML file are changed.
+Furthermore changes in the designer should be immediately visible in the XAML source code. Similarly, changes in the XAML source code should be immediately visible in the designer (that is, faster then reloading the whole XAML file). We have some ideas about how to do this. In particular, we have a our own custom XML parsing library that can notify you when parts of the XAML file are changed. (but this for you only if you're interested in implementing a difficult feature)
+
+Difficulty varies based on which features you plan to implement. We expect your GSoC application to contain a detailed list of the features you want to implement. You could just try the existing WPF designer to see what's missing. Then, please discuss your feature list with us before submitting your application!
 
 {BR}
 #### **Debugger GUI**
