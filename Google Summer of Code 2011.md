@@ -216,10 +216,10 @@ For example:
 * Navigation short-cuts
 * Refactorings(although SharpDevelop already implements several of these)
 
-Feel free to pick any ReSharper features that you think are important or come up with your own ideas.  The goal is to make life of SharpDevelop programmers easier.  Most of the features do not seem particularly difficult so you might be able to implement quite a few.
+Feel free to pick any ReSharper features that you think are important or come up with your own ideas.  The goal is to make life of SharpDevelop programmers easier.  Most of the features do not seem particularly difficult so you might be able to implement quite a few of them.
 
 **Links and References:** {BR}
-* ReSharper features - http://www.jetbrains.com/resharper/features/index.html
+* ReSharper features - [http://www.jetbrains.com/resharper/features/index.html](http://www.jetbrains.com/resharper/features/index.html)
 
 {BR}
 #### ** F# Code Completion **
@@ -254,10 +254,10 @@ There is no code-completion for F# yet, which would be the most important featur
 Think NDepend
 
 {BR}
-#### ** Extend the EDM Designer to Support Model-First **
+#### ** Code Generation / Model-First Support for EDM**
 <table>
 <td>**Difficulty:**</td>
-<td>Varies</td>
+<td>Medium</td>
 </tr><tr>
 <td>**Required skills:**</td>
 <td>-</td>
@@ -267,7 +267,16 @@ Think NDepend
 </tr>
 </table>
 
-Use T4 from MonoDevelop
+Use T4 from MonoDevelop.  T4 is text templating system which is supported in Visual Studio.  It is quite similar to the other know templating systems such as MyGeneration and CodeSmith.
+
+The goal of the project would be to implement support for T4 and then write templates for the Entity Framework that will generate SQL code necessary to create a database on the server.
+
+Note that MyGeneration is open-source some parts of it might be useful.
+
+**Links and References:** {BR}
+* T4 description on MSDN - <http://msdn.microsoft.com/en-us/library/bb126445.aspx>
+* More about T4 - <http://www.olegsych.com/2007/12/text-template-transformation-toolkit/>
+* T4 in Mono - <http://dan.s.wards.ws/how-to-execute-t4-text-templates-in-monodevelop/>
 
 {BR}
 #### ** Host WF4 Designer in SharpDevelop **
@@ -407,5 +416,3 @@ Mono Cecil is probably best for reading the assemblies.
 #### ** UML with roundtripping **
 
 #### ** NHibernate **
-
-#### ** CodeGeneration**
