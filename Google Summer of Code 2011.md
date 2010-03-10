@@ -258,7 +258,7 @@ Code Quality Analysis is important, it is even more important to have that direc
 * find unused/dead code
 * etc.
 
-A good example of CQA is NDepend. It was launched as an OSSP, as it became very successful it was turned into closed source. Internally it uses components created by the SharpDevelop team, e. g. NRefactory.
+A good example of CQA is NDepend. It was launched as an OSSP, as it became very successful it was turned into closed source. Internally it used components created by the SharpDevelop team, e. g. NRefactory.
 
 NDepend had a wide acceptance in the Windows .NET Open Source world and you can help to bring it back.
 
