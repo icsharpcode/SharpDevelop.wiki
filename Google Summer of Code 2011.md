@@ -312,22 +312,21 @@ Includes Debugging support
 
 ## Lower-Priority Project Ideas
 {BR}
-#### ** Integration of C++/CLI **
+#### ** Code-completion for C++/CLI **
 <table>
 <td>**Difficulty:**</td>
-<td>Varies</td>
+<td>Difficult</td>
 </tr><tr>
 <td>**Required skills:**</td>
-<td>-</td>
+<td>Knowledge in compiler theory; </td>
 </tr><tr>
 <td>**Mentor:**</td>
 <td>-</td>
 </tr>
 </table>
 
-Difficulty varies depending on the level of support of the language.
-There is already a sample C++ AddIn in the SharpDevelop 'samples' directory, it only needs some simple improvements to get usable: allow creating new C++ projects, allow adding new files to C++ projects, create 'Project Options' dialog. This part would be easy.
-On top of that, it would be nice to have C++ code-completion - here you would have to look for available open source C++ parsers/code-completion engines and try to integrate one into SharpDevelop. We except you to take a look at 
+Low-priority project. Difficulty varies depending on the level of support of the language.
+Parsing C++ is extremely hard, you will be required to pick and reuse an existing open-source parser implementation. [clang](http://clang.llvm.org/features.html#diverseclients) might be an option.
 
 **Forum Discussions:**
 * C++/CLI Support - [http://wiki.sharpdevelop.net/CPPSupportPage.ashx](http://wiki.sharpdevelop.net/CPPSupportPage.ashx)
@@ -416,6 +415,7 @@ Mono Cecil is probably best for reading the assemblies.
 * Mono Cecil - <http://www.mono-project.com/Cecil>
 
 {BR}
+
 
 
 
