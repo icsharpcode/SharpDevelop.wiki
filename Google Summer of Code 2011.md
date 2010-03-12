@@ -58,8 +58,6 @@ You need to submit your application before the **9th April 2010**.
 The application is submitted via Google.  Do not send the applications directly to us.
 You can can find the template of the application here: [here](http://socghop.appspot.com/org/show/google/gsoc2009/sharpdevelop) **(TODO: Update)**
 
-For the whole timeline see [http://socghop.appspot.com/document/show/gsoc_program/google/gsoc2010/faqs#timeline](http://socghop.appspot.com/document/show/gsoc_program/google/gsoc2010/faqs#timeline)
-
 Use this page to submit the application: [http://socghop.appspot.com/student/apply/google/gsoc2009](http://socghop.appspot.com/student/apply/google/gsoc2009) **(TODO: Update)**
 
 If you want to discuss your idea with us, please feel free to contact us. (preferably sooner rather than later)
@@ -69,6 +67,7 @@ If you want to discuss your idea with us, please feel free to contact us. (prefe
 We suggest that you **start coding even before the application deadline**.  Some preliminary code allows us to see that you can understand and extend the SharpDevelop source code.  It also show us that you are motivated and can write good C# code.
 
 See this page for some advice: [http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents](http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents)
+
 
 # Project Ideas
 Note that you will be expected to complete most of the projects in C#. This list is by no means exhaustive or fixed.  Feel free to modify the ideas to your liking or come up with your own idea.  We really value student generated ideas (see below).
