@@ -282,38 +282,6 @@ Note that MyGeneration is open-source some parts of it might be useful.
 {BR}
 ## Lower-Priority Project Ideas
 {BR}
-#### ** F# Code Completion **
-<table>
-<td>**Difficulty:**</td>
-<td>Varies</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>Knowledge of LL-parsers</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
-</tr>
-</table>
-
-There is no code-completion for F# yet, which would be the most important feature for F# (visual designer support is rather low for this language)
-
-{BR}
-#### ** Host WF4 Designer in SharpDevelop **
-<table>
-<td>**Difficulty:**</td>
-<td>Varies</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>-</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td>-</td>
-</tr>
-</table>
-
-Includes Debugging support
-
-{BR}
 #### ** Code-completion for C++/CLI **
 <table>
 <td>**Difficulty:**</td>
@@ -417,6 +385,7 @@ Mono Cecil is probably best for reading the assemblies.
 * Mono Cecil - <http://www.mono-project.com/Cecil>
 
 {BR}
+
 
 
 
