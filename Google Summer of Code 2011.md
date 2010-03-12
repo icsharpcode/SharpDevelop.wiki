@@ -71,16 +71,7 @@ We suggest that you **start coding even before the application deadline**.  Some
 See this page for some advice: [http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents](http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents)
 
 # Project Ideas
-Note that you will be expected to complete most of the projects in C#. This list is by no means exhaustive or fixed.  Feel free to modify the ideas to your liking or come up with your own idea.  **We really value student generated ideas.**
-
-You can also look for additional ideas on the following two pages: {BR}
-(You might need to expand or trim down an idea to make it suitable as a project) {BR}
-* [[User Wish List|Wish List]]
-* [[Features you could help us with]]
-
-You can also find some ideas in the comments of [this blog post](http://community.sharpdevelop.net/blogs/dsrbecky/archive/2010/02/20/gsoc2010.aspx)
-
-In any case, note that you will be expected to work on the project for over two months and you will be paid 4500 USD for it.  The project has to be sufficiently large so that you deserve the money - we are unlikely to accept a proposal that we can accomplish ourselfs over the weekend.  On the other hand, do not be too ambitious - it much better to do smaller project very well than to promise too much and fail.
+Note that you will be expected to complete most of the projects in C#. This list is by no means exhaustive or fixed.  Feel free to modify the ideas to your liking or come up with your own idea.  We really value student generated ideas (see below).
 
 ## Higher-Priority Project Ideas
 {BR}
@@ -385,6 +376,18 @@ Mono Cecil is probably best for reading the assemblies.
 * Mono Cecil - <http://www.mono-project.com/Cecil>
 
 {BR}
+## Student generated Ideas
+Feel free to come up with an idea of your own.
+
+You can also look for additional ideas on the following two pages: {BR}
+(You might need to expand or trim down an idea to make it suitable as a project) {BR}
+* [[User Wish List|Wish List]]
+* [[Features you could help us with]]
+
+You can also find some ideas in the comments of [this blog post](http://community.sharpdevelop.net/blogs/dsrbecky/archive/2010/02/20/gsoc2010.aspx)
+
+In any case, note that you will be expected to work on the project for over two months and you will be paid 5000 USD for it.  The project has to be sufficiently large so that you deserve the money - we are unlikely to accept a proposal that we can accomplish ourselfs over the weekend.  On the other hand, do not be too ambitious - it much better to do smaller project very well than to promise too much and fail.
+
 ## Other random ideas (unsorted)
 
 #### ** F# Code Completion **
