@@ -385,13 +385,12 @@ Mono Cecil is probably best for reading the assemblies.
 * Mono Cecil - <http://www.mono-project.com/Cecil>
 
 {BR}
-
-
-
-
-
 ## Other random ideas (unsorted)
-{BR}
+
+#### ** F# Code Completion **
+
+#### ** Host WF4 Designer in SharpDevelop **
+
 #### ** Team Foundation Server source control plugin (using http://code.google.com/p/opentf/) **
 
 #### ** Silverlight (based on WPF Designer, support for Windows Phone 7 Series) **
