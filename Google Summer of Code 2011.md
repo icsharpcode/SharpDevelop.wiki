@@ -81,7 +81,7 @@ Note that you will be expected to complete most of the projects in C#. This list
 <td>Hard</td>
 </tr><tr>
 <td>**Required skills:**</td>
-<td>-</td>
+<td>VB 10</td>
 </tr><tr>
 <td>**Mentor:**</td>
 <td><a href="DanielGrunwald">Daniel Grunwald</a></td>
@@ -100,7 +100,7 @@ This involves adding support for the new VB 9.0 and VB 10.0 features to SharpDev
 <td>Hard</td>
 </tr><tr>
 <td>**Required skills:**</td>
-<td>Knowledge of LL-parsers</td>
+<td>VB 10, Knowledge of LL-parsers</td>
 </tr><tr>
 <td>**Mentor:**</td>
 <td><a href="DanielGrunwald">Daniel Grunwald</a></td>
@@ -116,7 +116,7 @@ The VB parser in NRefactory needs to be improved for VB 9.0 and VB 10.0. The mai
 #### ** WPF designer **
 <table>
 <td>**Difficulty:**</td>
-<td>Varies</td>
+<td>Medium-Hard</td>
 </tr><tr>
 <td>**Required skills:**</td>
 <td>WPF, Xaml</td>
@@ -198,7 +198,7 @@ an option - however, discuss that with me first.
 <td>Easy</td>
 </tr><tr>
 <td>**Required skills:**</td>
-<td>-</td>
+<td>Experience with ReSharper advantage</td>
 </tr><tr>
 <td>**Mentor:**</td>
 <td>-</td>
@@ -221,10 +221,10 @@ Feel free to pick any ReSharper features that you think are important or come up
 #### ** Code Quality Analysis **
 <table>
 <td>**Difficulty:**</td>
-<td>Varies</td>
+<td>Medium</td>
 </tr><tr>
 <td>**Required skills:**</td>
-<td>-</td>
+<td>NRefactory, Background in Code Analysis</td>
 </tr><tr>
 <td>**Mentor:**</td>
 <td>-</td>
@@ -249,10 +249,10 @@ NDepend had a wide acceptance in the Windows .NET Open Source world and you can 
 #### ** Code Generation / Model-First Support for EDM**
 <table>
 <td>**Difficulty:**</td>
-<td>Medium</td>
+<td>Easy-Medium</td>
 </tr><tr>
 <td>**Required skills:**</td>
-<td>-</td>
+<td>Entity Framework</td>
 </tr><tr>
 <td>**Mentor:**</td>
 <td>-</td>
@@ -276,7 +276,7 @@ Note that MyGeneration is open-source some parts of it might be useful.
 #### ** Code-completion for C++/CLI **
 <table>
 <td>**Difficulty:**</td>
-<td>Difficult</td>
+<td>Hard</td>
 </tr><tr>
 <td>**Required skills:**</td>
 <td>Knowledge in compiler theory; </td>
