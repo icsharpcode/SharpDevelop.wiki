@@ -62,7 +62,7 @@ Use this page to submit the application: [http://socghop.appspot.com/student/app
 
 If you want to discuss your idea with us, please feel free to contact us. (preferably sooner rather than later)
 
-**Please try to submit your application early**, so that we can comment on it (even if the application still is not polished).  You can still edit the application after you submit it.
+Please try to submit your application early even if the application still is not polished - just mention that you are still working on it.  **You can still edit the application after you submit it**.  This way, we might be able to give you some early feedback, but most importantly, you will have the application submitted.  It is very easy for something to go wrong just before the deadline (eg. overloaded server or you can just get the time wrong) and the online system is very strict - if you are even just one minute late, it will not let you submit it.
 
 We suggest that you **start coding even before the application deadline**.  Some preliminary code allows us to see that you can understand and extend the SharpDevelop source code.  It also show us that you are motivated and can write good C# code.
 
