@@ -56,15 +56,15 @@ If you have any specific questions, please feel free to contact the mentors dire
 # How to apply
 You need to submit your application before the **9th April 2010**.
 The application is submitted via Google.  Do not send the applications directly to us.
-You can can find the template of the application here: [here](http://socghop.appspot.com/org/show/google/gsoc2009/sharpdevelop) **(TODO: Update)**
-
-Use this page to submit the application: [http://socghop.appspot.com/student/apply/google/gsoc2009](http://socghop.appspot.com/student/apply/google/gsoc2009) **(TODO: Update)**
+You can can find the template of the application [here](http://socghop.appspot.com/gsoc/org/show/google/gsoc2010/sharpdevelop).
 
 If you want to discuss your idea with us, please feel free to contact us. (preferably sooner rather than later)
 
 Please try to submit your application early even if the application still is not polished - just mention that you are still working on it.  **You can still edit the application after you submit it**.  This way, we might be able to give you some early feedback, but most importantly, you will have the application submitted.  It is very easy for something to go wrong just before the deadline (eg. overloaded server or you can just get the time wrong) and the online system is very strict - if you are even just one minute late, it will not let you submit it.
 
-We suggest that you **start coding even before the application deadline**.  Some preliminary code allows us to see that you can understand and extend the SharpDevelop source code.  It also show us that you are motivated and can write good C# code.
+We suggest that you **start coding even before the application deadline**.  Some preliminary code allows us to see that you can understand and extend the SharpDevelop source code.  It also show us that you are motivated and can write good C# code.  Last year we had only 5 slots for 50 applicants so demonstrating you capabilities soon can really help you.
+
+Note that you can **submit multiple applications**.  We strongly suggest that you focus one application and try to make it as good as possible.  However, you can submit an application for some other project(s) that you like as well.  That would come handy if someone great applies to your project as well.  We could accept you for the other project rather then having to pick just one of the students.
 
 See this page for some advice: [http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents](http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents)
 
@@ -272,6 +272,38 @@ Note that MyGeneration is open-source some parts of it might be useful.
 {BR}
 ## Lower-Priority Project Ideas
 {BR}
+#### ** F# Code Completion **
+<table>
+<td>**Difficulty:**</td>
+<td>Varies</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>Knowledge of LL-parsers</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
+</tr>
+</table>
+
+There is no code-completion for F# yet, which would be the most important feature for F# (visual designer support is rather low for this language)
+
+{BR}
+#### ** Host WF4 Designer in SharpDevelop **
+<table>
+<td>**Difficulty:**</td>
+<td>Varies</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>-</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td>-</td>
+</tr>
+</table>
+
+Includes Debugging support
+
+{BR}
 #### ** Code-completion for C++/CLI **
 <table>
 <td>**Difficulty:**</td>
@@ -389,16 +421,10 @@ In any case, note that you will be expected to work on the project for over two 
 
 ## Other random ideas (unsorted)
 
-#### ** F# Code Completion **
-
-#### ** Host WF4 Designer in SharpDevelop **
-
 #### ** Team Foundation Server source control plugin (using http://code.google.com/p/opentf/) **
 
 #### ** Silverlight (based on WPF Designer, support for Windows Phone 7 Series) **
 
-#### ** DGML Viewer **
-
 #### ** UML with roundtripping **
 
-#### ** NHibernate **
+#### ** DGML Viewer **
