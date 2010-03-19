@@ -56,3 +56,4 @@ Worked on
     * [[AvalonEdit]]
     * Ported project system to MSBuild 4.0
     * WPF designer
+    * lots of minor features, take a look at [my blog](http://community.sharpdevelop.net/blogs/danielgrunwald/default.aspx) for some examples
