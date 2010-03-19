@@ -5,44 +5,45 @@
 * [Bernhard Spuida](http://www.icsharpcode.net/pub/relations/spuida.aspx) (Kalfaktor)
 
 ## Developers
-This list is by no means exhaustive:
 
 * [[Daniel Grunwald]] (Technical Lead)
 * [[Matt Ward]]
 * [[David Srbecky]] (Debugger)
 * [[Christian Hornung]]
-* [[David Alpert|DavidAlpert]]
 * [[Siegfried Pammer]]
-* Martin Konícek
-* Peter Forstmeier
+* [[Martin Konícek|Martin Konicek]]
+* [[Peter Forstmeier|PeterForstmeier]] (SharpDevelop Reports)
 
 ## Past developers
-* [Mike Krüger](http://www.icsharpcode.net/pub/relations/krueger.aspx)
-* Andrea Paatz
-* Georg Brandl
-* Roman Taranchenko
-* Denis ERCHOFF
-* Nathan Allan
-* Ifko Kovacka
+This list is by no means exhaustive:
+
+* [Mike Krüger](http://www.icsharpcode.net/pub/relations/krueger.aspx) (Project Founder)
 * Alexandre Semenov
-* [[Itai Bar-Haim]]
-* [[Russell Wilkins|RussellWilkins]]
+* Andrea Paatz
+* David Alpert
+* Denis ERCHOFF
 * [[Dickon Field]]
-* [[Markus Palme]]
-* [[Troy Simpson|TroySimpson]]
+* Georg Brandl
+* Ifko Kovacka
+* [[Itai Bar-Haim]]
 * Ivan Shumilin
 * John Reilly
 * John Simons
-* [[Justin Dearing|JustinDearing]]
+* Justin Dearing
+* [[Markus Palme]]
 * Mathias Simmack
 * Matt Everson
+* Nathan Allan
 * Nikola Kavaldjiev
 * Philipp Maihart
 * Poul Staugaard
 * Robert Pickering
 * Robert Zaunere
+* Roman Taranchenko
 * Russell Wilkins
 * Scott Ferrett
 * Sergej Andrejev
 * Shinsaku Nakagawa
 * Tomasz Tretkowski
+* Troy Simpson
+
