@@ -141,7 +141,7 @@ Difficulty varies based on which features you plan to implement. We expect your 
 <td>Medium (A lot of work though)</td>
 </tr><tr>
 <td>**Required skills:**</td>
-<td>Reflection-API, WPF, (Multi-threading)</td>
+<td>WPF, (Reflection-API and Multi-threading wouble be advantage)</td>
 </tr><tr>
 <td>**Mentor:**</td>
 <td><a href="DavidSrbecky">David Srbecky</a></td>
@@ -171,7 +171,7 @@ However, doing just a few of them well would be fine as well.
 <td>Medium</td>
 </tr><tr>
 <td>**Required skills:**</td>
-<td>Reflection-API, WPF</td>
+<td>WPF, (Reflection-API wouble be advantage)</td>
 </tr><tr>
 <td>**Mentor:**</td>
 <td><a href="DavidSrbecky">David Srbecky</a></td>
@@ -278,7 +278,7 @@ Note that MyGeneration is open-source some parts of it might be useful.
 <td>Varies</td>
 </tr><tr>
 <td>**Required skills:**</td>
-<td>Knowledge of LL-parsers</td>
+<td>F#, Knowledge of LL-parsers</td>
 </tr><tr>
 <td>**Mentor:**</td>
 <td><a href="DanielGrunwald">Daniel Grunwald</a></td>
