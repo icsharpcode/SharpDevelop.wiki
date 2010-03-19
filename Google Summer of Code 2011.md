@@ -36,6 +36,14 @@ Note that you can **submit multiple applications**.  We strongly suggest that yo
 
 See this page for some advice: [http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents](http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents)
 
+You can find the list of projects that you can work on bellow.  This list is by no means exhaustive or fixed.  Feel free to modify the ideas to your liking or come up with your own idea.  The project are grouped into categories depending on how important we consider them.  Don't feel pressured to work to the high-priority ones - you might have less competition for the other projects.  Ultimately, the most important thing is that you convince us that you are a capable student.
+
+# Requirements
+
+You will have to write the code in C# and you should base it on the current SVN trunk (SharpDevelop 4.0).  See [[AccessingTheRepository|Accessing the Repository]].
+
+You are expected to be already familiar with the .NET and C#.  You might also need to familiar with technologies related to the project you want to work on.  Familiarity with SharpDevelop and the SharpDevelop source code is advantage but not necessary.
+
 
 # Mentors
 <table>
@@ -59,10 +67,7 @@ See this page for some advice: [http://code.google.com/p/google-summer-of-code/w
 </tr>
 </table>
 
-# Project Ideas
-Note that you will be expected to complete most of the projects in C#. This list is by no means exhaustive or fixed.  Feel free to modify the ideas to your liking or come up with your own idea.  We really value student generated ideas (see below).
-
-## Higher-Priority Project Ideas
+# Higher-Priority Project Ideas
 {BR}
 #### ** VB 10.0 code-completion support **
 <table>
@@ -153,7 +158,7 @@ The items are relatively small so you might be able to do all of them.
 However, doing just a few of them well would be fine as well.
 
 {BR}
-## Medium-Priority Project Ideas
+# Medium-Priority Project Ideas
 {BR}
 #### ** Debugger Visualizers **
 <table>
@@ -260,7 +265,7 @@ Note that MyGeneration is open-source some parts of it might be useful.
 * T4 in Mono - <http://dan.s.wards.ws/how-to-execute-t4-text-templates-in-monodevelop/>
 
 {BR}
-## Lower-Priority Project Ideas
+# Lower-Priority Project Ideas
 {BR}
 #### ** F# Code Completion **
 <table>
@@ -397,7 +402,7 @@ Mono Cecil is probably best for reading the assemblies.
 * Mono Cecil - <http://www.mono-project.com/Cecil>
 
 {BR}
-## Student generated Ideas
+# Student generated Ideas
 Feel free to come up with an idea of your own.
 
 You can also look for additional ideas on the following two pages: {BR}
@@ -409,7 +414,7 @@ You can also find some ideas in the comments of [this blog post](http://communit
 
 In any case, note that you will be expected to work on the project for over two months and you will be paid 5000 USD for it.  The project has to be sufficiently large so that you deserve the money - we are unlikely to accept a proposal that we can accomplish ourselfs over the weekend.  On the other hand, do not be too ambitious - it much better to do smaller project very well than to promise too much and fail.
 
-## Other random ideas (unsorted)
+# Other random ideas (unsorted)
 
 #### ** Team Foundation Server source control plugin (using http://code.google.com/p/opentf/) **
 
