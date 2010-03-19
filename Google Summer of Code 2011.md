@@ -21,15 +21,21 @@ Our project participated in GSoC 2009. The following student projects are alread
 
 The customizable shortcut feature is scheduled for 4.0 inclusion, the C++ backend binding is part of the extension source samples.
 
-# Contacts
+# How to apply
+You need to submit your application before the **9th April 2010**.
+The application is submitted via Google.  Do not send the applications directly to us.
+You can can find the template of the application [here](http://socghop.appspot.com/gsoc/org/show/google/gsoc2010/sharpdevelop).  The Google website will start accepting applications on the 29th March 2010.
 
-If you are interested in any project or if you have an idea of your own, please send us a short mail to: [[gsoc@icsharpcode.net]]
+If you want to discuss your idea with us or if you just want to introduce yourself and say hi, please **feel free to contact us** (preferably sooner rather than later).  You reach us via email ([[gsoc@icsharpcode.net]]), the public forum ([http://community.sharpdevelop.net/forums/](http://community.sharpdevelop.net/forums/)) or IRC ([[irc://irc.freenode.org/#sharpdevelop]]).  If you have any specific questions, please feel free to contact the mentors directly.
 
-You can also reach us thought the public forum: [http://community.sharpdevelop.net/forums/](http://community.sharpdevelop.net/forums/)
+Please try to submit your application early even if the application still is not polished - just mention that you are still working on it.  **You can still edit the application after you submit it**.  This way, we might be able to give you some early feedback, but most importantly, you will have the application submitted.  It is very easy for something to go wrong just before the deadline (eg. overloaded server or you can just get the time wrong) and the online system is very strict - if you are even just one minute late, it will not let you submit it.
 
-We have set up an IRC Channel at [[irc://irc.freenode.org/#sharpdevelop]]
+We suggest that you **start coding even before the application deadline**.  Some preliminary code allows us to see that you can understand and extend the SharpDevelop source code.  It also show us that you are motivated and can write good C# code.  Last year we had only 5 slots for 50 applicants so demonstrating you capabilities can really help you.
 
-If you have any specific questions, please feel free to contact the mentors directly.
+Note that you can **submit multiple applications**.  We strongly suggest that you focus on one application and try to make it as good as possible.  However, you can also submit other application(s) for project(s) that you like as well.  That would come handy if two really good students happen to apply for the same project.  In that case we could still accept both and let one of them work on the backup project.
+
+See this page for some advice: [http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents](http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents)
+
 
 # Mentors
 <table>
@@ -52,22 +58,6 @@ If you have any specific questions, please feel free to contact the mentors dire
 <td>Email: bernhard.spuida(at)gmail.com</td>
 </tr>
 </table>
-
-# How to apply
-You need to submit your application before the **9th April 2010**.
-The application is submitted via Google.  Do not send the applications directly to us.
-You can can find the template of the application [here](http://socghop.appspot.com/gsoc/org/show/google/gsoc2010/sharpdevelop).
-
-If you want to discuss your idea with us, please feel free to contact us. (preferably sooner rather than later)
-
-Please try to submit your application early even if the application still is not polished - just mention that you are still working on it.  **You can still edit the application after you submit it**.  This way, we might be able to give you some early feedback, but most importantly, you will have the application submitted.  It is very easy for something to go wrong just before the deadline (eg. overloaded server or you can just get the time wrong) and the online system is very strict - if you are even just one minute late, it will not let you submit it.
-
-We suggest that you **start coding even before the application deadline**.  Some preliminary code allows us to see that you can understand and extend the SharpDevelop source code.  It also show us that you are motivated and can write good C# code.  Last year we had only 5 slots for 50 applicants so demonstrating you capabilities soon can really help you.
-
-Note that you can **submit multiple applications**.  We strongly suggest that you focus one application and try to make it as good as possible.  However, you can submit an application for some other project(s) that you like as well.  That would come handy if someone great applies to your project as well.  We could accept you for the other project rather then having to pick just one of the students.
-
-See this page for some advice: [http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents](http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents)
-
 
 # Project Ideas
 Note that you will be expected to complete most of the projects in C#. This list is by no means exhaustive or fixed.  Feel free to modify the ideas to your liking or come up with your own idea.  We really value student generated ideas (see below).
