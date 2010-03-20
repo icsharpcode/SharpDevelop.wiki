@@ -69,25 +69,6 @@ You are expected to be already familiar with the .NET and C#.  You might also ne
 
 # Higher-Priority Project Ideas
 {BR}
-#### ** VB 10.0 code-completion support **
-<table>
-<td>**Difficulty:**</td>
-<td>Hard</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>VB 10</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
-</tr>
-</table>
-
-This involves adding support for the new VB 9.0 and VB 10.0 features to SharpDevelop's code-completion engine. This is shared between C# and VB, so some features for LINQ support are already present and just need some adjustment because VB has different LINQ features.
-
-**Links and References:** {BR}
-* VB .NET 9.0 Language Specification - <http://www.microsoft.com/DownLoads/details.aspx?FamilyID=39de1dd0-f775-40bf-a191-09f5a95ef500&displaylang=en>
-
-{BR}
 #### ** VB 10.0 parser (XML literals) **
 <table>
 <td>**Difficulty:**</td>
@@ -101,10 +82,13 @@ This involves adding support for the new VB 9.0 and VB 10.0 features to SharpDev
 </tr>
 </table>
 
-The VB parser in NRefactory needs to be improved for VB 9.0 and VB 10.0. The main task would be to add support for XML literals. This requires adding the node types to the abstract source tree; and implementing a lexer and parser for VB's XML literals. The existing VB lexer needs to enter some kind of special mode when it detects an XML literal, as VB uses different lexical rules in XML literals. See the VB specification for details.
+The VB parser in NRefactory needs to be improved for VB 9.0 and VB 10.0. The task is to update the parser to the VB 10 grammar, including support for XML literals. This requires adding the node types to the abstract source tree; and implementing a lexer and parser for VB's XML literals. The existing VB lexer needs to enter some kind of special mode when it detects an XML literal, as VB uses different lexical rules in XML literals. See the VB specification for details.
+
+For other changes, take a look at the VB 10 language specification.
 
 **Links and References:** {BR}
 * VB .NET 9.0 Language Specification - <http://www.microsoft.com/DownLoads/details.aspx?FamilyID=39de1dd0-f775-40bf-a191-09f5a95ef500&displaylang=en>
+* VB 10 Language Specification Preview - <http://download.microsoft.com/download/D/B/1/DB1E9BCC-A878-4BCC-880F-71387EAAF1E1/Visual%20Basic%20Language%20Specification%2010.0.doc>
 
 {BR}
 #### ** WPF designer **
@@ -158,6 +142,7 @@ The items are relatively small so you might be able to do all of them.
 However, doing just a few of them well would be fine as well.
 
 {BR}
+
 # Medium-Priority Project Ideas
 {BR}
 #### ** Debugger Visualizers **
