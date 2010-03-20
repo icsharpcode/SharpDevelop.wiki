@@ -84,7 +84,9 @@ You are expected to be already familiar with the .NET and C#.  You might also ne
 
 The VB parser in NRefactory needs to be improved for VB 9.0 and VB 10.0. The task is to update the parser to the VB 10 grammar, including support for XML literals. This requires adding the node types to the abstract source tree; and implementing a lexer and parser for VB's XML literals. The existing VB lexer needs to enter some kind of special mode when it detects an XML literal, as VB uses different lexical rules in XML literals. See the VB specification for details.
 
-For other changes, take a look at the VB 10 language specification.
+For other language changes, take a look at the VB 10 language specification.
+
+On top of improving parser support, the code completion implementation in SharpDevelop.Dom should be extended to handle the new node types. However, complex features like completion for XML literals (based on schema) are outside the scope of this project.
 
 **Links and References:** {BR}
 * VB .NET 9.0 Language Specification - <http://www.microsoft.com/DownLoads/details.aspx?FamilyID=39de1dd0-f775-40bf-a191-09f5a95ef500&displaylang=en>
