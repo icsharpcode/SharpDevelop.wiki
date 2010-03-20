@@ -42,7 +42,7 @@ You can find the list of projects that you can work on bellow.  This list is by 
 
 You will have to write the code in C# and you should base it on the current SVN trunk (SharpDevelop 4.0).  See [[AccessingTheRepository|Accessing the Repository]].
 
-You are expected to be already familiar with the .NET and C#.  You might also need to familiar with technologies related to the project you want to work on.  Familiarity with SharpDevelop and the SharpDevelop source code is advantage but not necessary.
+You are expected to be already familiar with the .NET and C#.  You might also need to familiar with technologies related to the project you want to work on.  Familiarity with SharpDevelop and the SharpDevelop source code is advantage but not necessary.  All new GUI should be written in WPF.
 
 
 # Mentors
