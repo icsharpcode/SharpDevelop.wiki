@@ -177,7 +177,7 @@ an option - however, discuss that with me first.
 #### ** Implement some ReSharper features **
 <table>
 <td>**Difficulty:**</td>
-<td>Easy</td>
+<td>Medium-Hard (depends on the features)</td>
 </tr><tr>
 <td>**Required skills:**</td>
 <td>Experience with ReSharper advantage</td>
@@ -253,6 +253,7 @@ Note that MyGeneration is open-source some parts of it might be useful.
 * T4 in Mono - <http://dan.s.wards.ws/how-to-execute-t4-text-templates-in-monodevelop/>
 
 {BR}
+
 # Lower-Priority Project Ideas
 {BR}
 #### ** F# Code Completion **
