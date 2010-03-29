@@ -23,8 +23,8 @@ The customizable shortcut feature is scheduled for 4.0 inclusion, the C++ backen
 
 # How to apply
 You need to submit your application before the **9th April 2010**.
-The application is submitted via Google.  Do not send the applications directly to us.
-You can can find the template of the application [here](http://socghop.appspot.com/gsoc/org/show/google/gsoc2010/sharpdevelop).  The Google website will start accepting applications on the 29th March 2010.
+The application is submitted via Google [here](http://socghop.appspot.com/gsoc/student/apply/google/gsoc2010).  Do not send the applications directly to us.
+You can can find the template of the application [here](http://socghop.appspot.com/gsoc/org/show/google/gsoc2010/sharpdevelop).  The Google website started accepting applications on the 29th March 2010.
 
 If you want to discuss your idea with us or if you just want to introduce yourself and say hi, please **feel free to contact us** (preferably sooner rather than later).  You reach us via email ([[gsoc@icsharpcode.net]]), the public forum ([http://community.sharpdevelop.net/forums/](http://community.sharpdevelop.net/forums/)) or IRC ([[irc://irc.freenode.org/#sharpdevelop]]).  If you have any specific questions, please feel free to contact the mentors directly.
 
