@@ -228,6 +228,22 @@ NDepend had a wide acceptance in the Windows .NET Open Source world and you can 
 * NDepend features - [http://www.ndepend.com/Features.aspx](http://www.ndepend.com/Features.aspx)
 
 {BR}
+#### ** F# Code Completion **
+<table>
+<td>**Difficulty:**</td>
+<td>Varies</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>F#, Knowledge of LL-parsers</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
+</tr>
+</table>
+
+There is no code-completion for F# yet, which would be the most important feature for F# (visual designer support is rather low for this language)
+
+{BR}
 #### ** Code Generation / Model-First Support for EDM**
 <table>
 <td>**Difficulty:**</td>
@@ -255,22 +271,6 @@ Note that MyGeneration is open-source some parts of it might be useful.
 {BR}
 
 # Lower-Priority Project Ideas
-{BR}
-#### ** F# Code Completion **
-<table>
-<td>**Difficulty:**</td>
-<td>Varies</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>F#, Knowledge of LL-parsers</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
-</tr>
-</table>
-
-There is no code-completion for F# yet, which would be the most important feature for F# (visual designer support is rather low for this language)
-
 {BR}
 #### ** Host WF4 Designer in SharpDevelop **
 <table>
