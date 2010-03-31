@@ -190,7 +190,7 @@ an option - however, discuss that with me first.
 </tr>
 </table>
 
-ReSharper provides many great features that make the work of Visual Studio programmers easier.  You task would be implement some of these features in SharpDevelop as well.
+ReSharper provides many great features that make the work of Visual Studio programmers easier.  Your task would be to implement some of these features in SharpDevelop as well.
 
 For example:
 * Quick-fixes for some common compile errors
