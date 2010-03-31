@@ -186,7 +186,7 @@ an option - however, discuss that with me first.
 <td>Experience with ReSharper advantage</td>
 </tr><tr>
 <td>**Mentor:**</td>
-<td>-</td>
+<td><a href="MattWard">Matt Ward</a></td>
 </tr>
 </table>
 
@@ -256,7 +256,7 @@ There is no code-completion for F# yet, which would be the most important featur
 <td>Entity Framework</td>
 </tr><tr>
 <td>**Mentor:**</td>
-<td>-</td>
+<td><a href="MattWard">Matt Ward</a></td>
 </tr>
 </table>
 
@@ -284,7 +284,7 @@ Note that MyGeneration is open-source some parts of it might be useful.
 <td>-</td>
 </tr><tr>
 <td>**Mentor:**</td>
-<td>-</td>
+<td><a href="MattWard">Matt Ward</a></td>
 </tr>
 </table>
 
