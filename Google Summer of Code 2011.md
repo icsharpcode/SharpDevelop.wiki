@@ -110,9 +110,11 @@ On top of improving parser support, the code completion implementation in SharpD
 The WPF designer is the most important feature of SharpDevelop 4.x. It should contain different editing features. The basic grid editing features are implemented, things that need to be done include:
 * specific Canvas, Stackpanel, Dockpanel editing
 * adorners for different controls to increase usability (offer shortcuts)
+* edit attached properties
+* allow using resources (maybe even creating/editing them?)
 * etc.
 
-Furthermore changes in the designer should be immediately visible in the XAML source code. Similarly, changes in the XAML source code should be immediately visible in the designer (that is, faster then reloading the whole XAML file). We have some ideas about how to do this. In particular, we have a our own custom XML parsing library that can notify you when parts of the XAML file are changed. (but this for you only if you're interested in implementing a difficult feature)
+Furthermore changes in the designer should be immediately visible in the XAML source code (think side-by-side view, as in Visual Studio). Similarly, changes in the XAML source code should be immediately visible in the designer (that is, faster than reloading the whole XAML file). We have some ideas about how to do this. In particular, we have a our own custom XML parsing library that can notify you when parts of the XAML file are changed. (but this is for you only if you're interested in implementing a difficult feature)
 
 Difficulty varies based on which features you plan to implement. We expect your GSoC application to contain a detailed list of the features you want to implement. You could just try the existing WPF designer to see what's missing. Then, please discuss your feature list with us before submitting your application!
 
@@ -145,6 +147,7 @@ The items are relatively small so you might be able to do all of them.
 However, doing just a few of them well would be fine as well.
 
 {BR}
+
 
 # Medium-Priority Project Ideas
 {BR}
