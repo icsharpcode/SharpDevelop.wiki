@@ -109,6 +109,7 @@ On top of improving parser support, the code completion implementation in SharpD
 
 The WPF designer is the most important feature of SharpDevelop 4.x. It should contain different editing features. The basic grid editing features are implemented, things that need to be done include:
 * specific Canvas, Stackpanel, Dockpanel editing
+* allow editing menus and toolbars
 * adorners for different controls to increase usability (offer shortcuts)
 * edit attached properties
 * allow using resources (maybe even creating/editing them?)
@@ -147,6 +148,7 @@ The items are relatively small so you might be able to do all of them.
 However, doing just a few of them well would be fine as well.
 
 {BR}
+
 
 
 # Medium-Priority Project Ideas
