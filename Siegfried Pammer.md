@@ -27,6 +27,7 @@ Worked on:
     * [[Integrated Profiler|ProfilerPlans]]
 
 * SharpDevelop 4.0
-    * XAML binding
+    * XAML binding (GSoC 2009)
     * smaller bug fixes
     * ported some features from SharpDevelop 3.x to the new architecture
+    * Introduce Method refactoring
