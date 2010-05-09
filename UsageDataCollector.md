@@ -6,10 +6,14 @@ The idea is based around Eclipse's Usage Data Collector (http://www.eclipse.org/
 
 
 ### Collector,Client-Side
-* Best-practice client sample
+[The Signup Message](http://community.sharpdevelop.net/blogs/christophwille/archive/2010/03/18/usage-data-collector-the-signup-message.aspx)  
+
+[The Local Database](http://community.sharpdevelop.net/blogs/christophwille/archive/2010/04/11/usage-data-collector-the-local-database.aspx)
+
 
 ### Collector, Server-Side
-* add
+[Navigating the Code](http://community.sharpdevelop.net/blogs/christophwille/archive/2010/05/09/usage-data-collector-navigating-the-code.aspx)
+
 
 ### Analysis
 * todo: User account database separate from usage database
