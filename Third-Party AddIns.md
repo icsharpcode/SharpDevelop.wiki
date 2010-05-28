@@ -8,7 +8,7 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>SD 4.0 alpha</td>
 </tr></thead>
 <tr>
-<td><a href="http://sites.google.com/site/infralicht/Home/sharpdevelop">Mercurial AddIn</a>        </td>
+<td><a href="http://bitbucket.org/smiley80/hgaddin/downloads/">Mercurial AddIn</a>        </td>
 <td>No    </td>
 <td>Yes</td>
 <td>No</td>
@@ -85,4 +85,4 @@ Old AddIns (last compatible SharpDevelop version older than 2.1):
 
 [Console addin](http://www.palmbytes.de/content/projects/sharpdevelop.htm )
 
-[Nemerle Backend-Binding](http://nemerle.org/svn/corsavy-addin/trunk/  )
+[Nemerle language integration](http://code.google.com/p/nemerle/  )
