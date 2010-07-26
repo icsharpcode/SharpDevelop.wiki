@@ -34,8 +34,9 @@ Plans, Ideas:
 Feature changes:
 
 * Make IL backend binding a sample
-* Make Component Inspector a sample
+* Make Component Inspector a sample (rev:6217)
 * Remove Options panel for editing syntax highlighting definitions (rev:3568)
+* Remove Compact Framework support
 
 Deferred / but initially planned:
 
