@@ -13,6 +13,8 @@
 * [[Siegfried Pammer]]
 * [[Martin Konícek|Martin Konicek]]
 * [[Peter Forstmeier|PeterForstmeier]] (SharpDevelop Reports)
+* [[Tomáš Linhart|Tomas Linhart]]
+* [[Kumar Devvrat|KumarDevvrat]]
 
 ## Past developers
 This list is by no means exhaustive:
