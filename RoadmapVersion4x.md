@@ -5,7 +5,7 @@ This page is team-maintained.
 # Release Plans
 * Beta 1 Preview: 28th February 2010
 * Beta 1: 13th June 2010
-* Beta 2: August 2010
+* Beta 2: 1st August 2010
 
 # Where to Download
 Integration builds are available on our [build server](http://build.sharpdevelop.net/BuildArtefacts/).
