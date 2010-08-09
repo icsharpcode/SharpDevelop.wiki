@@ -9,7 +9,6 @@
 * [[Daniel Grunwald]] (Technical Lead)
 * [[Matt Ward]]
 * [[David Srbecky]] (Debugger)
-* [[Christian Hornung]]
 * [[Siegfried Pammer]]
 * [[Martin Konícek|Martin Konicek]]
 * [[Peter Forstmeier|PeterForstmeier]] (SharpDevelop Reports)
