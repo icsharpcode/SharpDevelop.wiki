@@ -13,7 +13,7 @@ github only accepts OpenSSH keys; when using Putty you'd have to convert your pu
 Now you'll have to set some options:
 * Right-click in explorer, TortoiseGit > Settings
 * Pick the Git > Config page.
-* Here, put in your name and email (take a look at the attachment from yesterday's mail)
+* Here, put in your name and email (if you already had commit access, please use the same data as in the attachment of Daniel's mail to sharpdevelop-contributors on August 27th, 2010)
 * Make sure "AutoCrlf" is selected (it should be if you installed according to the steps above)
 * Press OK to save the options.
 
