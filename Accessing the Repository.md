@@ -30,4 +30,5 @@ When discussing repository builds in the [forums](http://community.sharpdevelop.
 
 For browsing the SVN repository, take a look at [FishEye](http://fisheye2.atlassian.com/browse/sharpdevelop).
 
-The server URLs given above are for the read-only mirror server. If you do have commit access, you need to checkout from svn://sharpdevelop.net/sharpdevelop/ instead. You can get commit access to the subversion repository when you have [[joined the team|Joining the Team]] and posted a few good patches.
+If you want to contribute to SharpDevelop, take a look at [[how to set up git|How To Set Up Git]] -- that page deals with creating the SSH keys necessary to push to github. If you want to contribute some patches to SharpDevelop, you can use github to fork the SharpDevelop repository, commit your changes there and then send us a pull request.
+If you plan on doing this, please also read [[Joining the team|Joining the Team]] so that we get the legal issues sorted out and can accept your patches.
