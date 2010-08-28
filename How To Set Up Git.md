@@ -33,7 +33,7 @@ Now you need to create an SSH key (if you already have one, I assume you know SS
 
 Finally, let's clone the repository:
 * Use Right click > Git Clone in Windows Explorer.
-* As source URL, use "git@github.com:icsharpcode/sharpdevelop.git" (this is the read+write URL for committers).
+* As source URL, use "git@github.com:icsharpcode/SharpDevelop.git" (this is the read+write URL for committers).
 * You'll have to press "Yes" to accept github's SSH fingerprint (it should be the same as mentioned on your github account page)
 * Press OK.
 * Once the download finishes, you'll have a working copy where you can start developing.
