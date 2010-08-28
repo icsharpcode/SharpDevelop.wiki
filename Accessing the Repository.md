@@ -1,40 +1,26 @@
-We have set up a [build server for SharpDevelop](http://build.sharpdevelop.net/), so you don't need to use [Subversion](http://subversion.tigris.org) to test the latest version.
+We have set up a [build server for SharpDevelop](http://build.sharpdevelop.net/), so you don't need to use [Git](http://git-scm.com/) to test the latest version.
 
-We are using [Subversion](http://subversion.tigris.org/). To be able to use Subversion, you must make sure that the TCP/UDP port 3690 is open on your firewall. You can use anonymous / no password to retrieve the sources. The most convenient way to access our repository is to use [TortoiseSVN](http://tortoisesvn.tigris.org/).
+We are using [GitHub](http://github.com/icsharpcode/sharpdevelop). For Windows, we recommend using [msysgit](http://code.google.com/p/msysgit/) and [TortoiseGit](http://code.google.com/p/tortoisegit/).
 
-SharpDevelop 4.0:
+Take a look at [our github page](http://github.com/icsharpcode/sharpdevelop) to see how to connect to the repository.
+For simple read-only access, you should be able to use
 
-`svn co svn://svnmirror.sharpdevelop.net/sharpdevelop/trunk/SharpDevelop SharpDevelop40`
+`git clone git://github.com/icsharpcode/sharpdevelop.git`
 
-SharpDevelop 3.0+3.1:
+The history in the git repository goes back to SharpDevelop 2.0 (take a look at the tags and branches to find old versions).
 
-`svn co svn://svnmirror.sharpdevelop.net/sharpdevelop/branches/3.0/SharpDevelop SharpDevelop30`
-
-SharpDevelop 2.1+2.2:
-
-`svn co svn://svnmirror.sharpdevelop.net/sharpdevelop/branches/2.1/SharpDevelop SharpDevelop21`
-
-SharpDevelop 2.0:
-
-`svn co svn://svnmirror.sharpdevelop.net/sharpdevelop/branches/2.0/SharpDevelop SharpDevelop20`
-
-SharpDevelop 1.1:
+For SharpDevelop 1.1, you can still access our old Subversion repository:
 
 `svn co svn://sharpdevelop.net/fidalgo/trunk SharpDevelop`
 
-After this initial checkout, you can keep up to date by issuing the following command:
+After the initial git clone, you can keep up to date by issuing the following command:
 
-`svn update`
-
-If you want to switch between SharpDevelop 3.0 and SharpDevelop 4.0, use the command `svn switch`, specifying the new URL as parameter.
-
-`svn switch svn://svnmirror.sharpdevelop.net/sharpdevelop/trunk/SharpDevelop`
+`git pull`
 
 Be warned these versions will often not work properly. Use this code at your own risk. To build SharpDevelop from source code, perform the following steps:
 
-1. Go to the **sharpdevelop\src** folder
-2. Run **clean.bat** to ensure that obsolete files won't cause trouble
-3. Run **releasebuild.bat** to create a new set of executables (if you want to have more info in case of trouble, run **debugbuild.bat**)
+1. Run **clean.bat** to ensure that obsolete files won't cause trouble
+2. Run **releasebuild.bat** to create a new set of executables (if you want to have more info in case of trouble, run **debugbuild.bat**)
 
 To be notified of new checkins, please subscribe to the mailing list fed by our subversion commit-hook:
 
