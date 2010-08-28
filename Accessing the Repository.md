@@ -1,11 +1,11 @@
 We have set up a [build server for SharpDevelop](http://build.sharpdevelop.net/), so you don't need to use [Git](http://git-scm.com/) to test the latest version.
 
-We are using [GitHub](http://github.com/icsharpcode/sharpdevelop). For Windows, we recommend using [msysgit](http://code.google.com/p/msysgit/) and [TortoiseGit](http://code.google.com/p/tortoisegit/).
+We are using [GitHub](http://github.com/icsharpcode/SharpDevelop). For Windows, we recommend using [msysgit](http://code.google.com/p/msysgit/) and [TortoiseGit](http://code.google.com/p/tortoisegit/).
 
-Take a look at [our github page](http://github.com/icsharpcode/sharpdevelop) to see how to connect to the repository.
+Take a look at [our github page](http://github.com/icsharpcode/SharpDevelop) to see how to connect to the repository.
 For simple read-only access, you should be able to use
 
-`git clone git://github.com/icsharpcode/sharpdevelop.git`
+`git clone git://github.com/icsharpcode/SharpDevelop.git`
 
 The history in the git repository goes back to SharpDevelop 2.0 (take a look at the tags and branches to find old versions).
 
