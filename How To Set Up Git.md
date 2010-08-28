@@ -37,3 +37,4 @@ Finally, let's clone the repository:
 * You'll have to press "Yes" to accept github's SSH fingerprint (it should be the same as mentioned on your github account page)
 * Press OK.
 * Once the download finishes, you'll have a working copy where you can start developing.
+* If the download fails with a "Permission to icsharpcode/SharpDevelop denied to USER" error, that's likely because your github account does not have commit access. Please mail your account name to Daniel or Christoph. If you are not a SharpDevelop contributor, use the download URL for read-only access.
