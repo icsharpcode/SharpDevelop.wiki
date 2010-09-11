@@ -31,3 +31,4 @@ Worked on:
     * smaller bug fixes
     * ported some features from SharpDevelop 3.x to the new architecture
     * Introduce Method refactoring
+    * VB .NET 10 support (GSoC 2010)
