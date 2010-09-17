@@ -37,6 +37,8 @@ Christoph Wille is maintaining the build server.
 # Contributor's mailing list
 You will get an invitation when [[Joining the team|Joining the Team]].
 
+The archive is available to team members only.
+
 # Subversion repository
 Users: Please see [[Accessing the repository|Accessing the Repository]]
 
