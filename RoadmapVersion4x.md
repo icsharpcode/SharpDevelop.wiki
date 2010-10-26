@@ -3,9 +3,11 @@ SharpDevelop "Mirador" (4.0) is based on Microsoft .NET Framework 4.0. Developme
 This page is team-maintained.
 
 # Release Plans
-* Beta 1 Preview: 28th February 2010
-* Beta 1: 13th June 2010
+* Beta 4: 26th October 2010
+* Beta 3: 28th September 2010 
 * Beta 2: 1st August 2010
+* Beta 1: 13th June 2010
+* Beta 1 Preview: 28th February 2010
 
 # Where to Download
 Integration builds are available on our [build server](http://build.sharpdevelop.net/BuildArtefacts/).
