@@ -60,3 +60,7 @@ Eusebiu:
 * Format code on save(C#, VB, X(A)ML,)
 * Edit values in debugger tooltip - in dev
 * Debugger improvements -<http://weblogs.asp.net/scottgu/archive/2010/04/21/vs-2010-debugger-improvements-breakpoints-datatips-import-export.aspx> - in dev: pinning data tips &nbsp;&nbsp;
+
+Daniel:
+* Support SQLite in the database explorer
+* Replace SD.Dom with new NRefactory
