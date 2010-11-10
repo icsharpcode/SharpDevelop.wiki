@@ -18,7 +18,7 @@ http://blogs.msdn.com/b/visualstudio/archive/2010/07/20/solution-navigator-blog-
 
 Plans, Ideas:
 
-* T4 / ASP.NET MVC 3 (using IIS Express)
+* T4 / ASP.NET MVC 3 (using [IIS Express](http://www.microsoft.com/web/gallery/install.aspx?appid=IISExpress))
 * "Make it easy to get the project off to a good start by enabling developers to include best-of-breed open source solutions in the project" - [NuGet](http://nuget.codeplex.com/)
 * "Make it easy to develop MVVM WPF applications". This is a huge area (designer, tooling et cetera). Keeping an eye on having the designer modular so we can "branch out" into dev-centric designer and designer-centric designer (Blend), as well as at some point supporting Silverlight.
 * Basic code completion support for F#
