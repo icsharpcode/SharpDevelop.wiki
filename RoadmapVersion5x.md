@@ -60,6 +60,7 @@ Eusebiu:
 * Format code on save(C#, VB, X(A)ML,)
 * Edit values in debugger tooltip - in dev
 * Debugger improvements -<http://weblogs.asp.net/scottgu/archive/2010/04/21/vs-2010-debugger-improvements-breakpoints-datatips-import-export.aspx> - in dev: pinning data tips &nbsp;&nbsp;
+* IntelliTrace - <http://blogs.msdn.com/b/habibh/archive/2009/10/20/getting-started-with-visual-studio-2010-intellitrace-hello-intellitrace.aspx>
 
 Daniel:
 * Support SQLite in the database explorer
