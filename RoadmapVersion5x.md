@@ -14,7 +14,7 @@ General:
 
 * Multi-select in the tree views in our projects and classes pads. These two could share quite a bit of code - for example the "References" node. This way we could also get rid of some UI inconsistencies (e.g. that references can be removed only in the projects pad). Or maybe we should combine the two pads into one, producing something like this:
 http://blogs.msdn.com/b/visualstudio/archive/2010/07/20/solution-navigator-blog-post.aspx 
-* We will replace NRefactory+SD.DOM with the new NRefactory, developed together with MonoDevelop. Currently it looks like Mike contributes the new C# AST and Daniel is writing the Type System + C# Resolver. VB support: likely won't be part of the new NRefactory, but we can rewrite the VB portion of our old NRefactory into "ICSharpCode.NRefactory.VBNet", which then would be independent of the C# AST.
+* We will replace NRefactory+SD.DOM with the new NRefactory, developed together with MonoDevelop. Currently it looks like Mike contributes the new C# AST and Daniel is writing the Type System + C# Resolver. VB support is maintained by Siegfried and located in ICSharpCode.NRefactory.VB (independent of the C# AST) currently it contains no VB Resolver only parser and AST.
 
 Plans, Ideas:
 
