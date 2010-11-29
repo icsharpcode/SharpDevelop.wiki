@@ -49,10 +49,12 @@ David:
 
 Siegfried:
 
-* What I'd like to see would be "bread-crumbs", for code navigation instead of two comboboxes at the top of the code editor.
-* Another thing is making the conditional breakpoints more visible with some WPF popup. Next is a change marker bar with VCS integration (was planned for 4 B3 but did not work as expected).
-* And for the rest of the time I will work on the profiler. At first fix all these ugly fatal bugs and then I want to provide more
-functionality (e. g. comparison of profiling sessions) and maybe start porting it to CLR4.
+* "bread-crumbs" for code navigation instead of two comboboxes at the top of the code editor.
+* change marker bar with VCS integration (was planned for 4 B3 but did not work as expected).
+* Profiler:
+    * fix all these ugly fatal bugs
+    * comparison of profiling sessions
+    * start porting it to CLR4
 
 Eusebiu:
 * Parallel Tasks window/pad
