@@ -11,7 +11,7 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td><a href="http://bitbucket.org/smiley80/hgaddin/downloads/">Mercurial AddIn</a>        </td>
 <td>No    </td>
 <td>Yes</td>
-<td>No</td>
+<td>Yes</td>
 </tr><tr>
 <td><a href="http://micger.blogspot.com/2009/03/eazfuscatornet-addin-to-sahrpdevelop.html">Eazfuscator.NET Addin</a>        </td>
 <td>No    </td>
@@ -23,15 +23,15 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>Built-in</td>
 <td>Built-in</td>
 </tr><tr>
-<td><a href="http://sourceforge.net/projects/entitybuilder/  ">C# EntityClassBuilder</a>     </td>
+<td><a href="http://sourceforge.net/projects/entitybuilder/">C# EntityClassBuilder</a>     </td>
 <td>Broken </td>
 <td>No     </td>
 <td>No           </td>
 </tr><tr>
-<td><a href="http://www.codeplex.com/alex ">AStyle AddIn</a>                                 </td>
+<td><a href="http://alex.codeplex.com/">AStyle AddIn</a>                                 </td>
 <td>Yes    </td>
 <td>Yes    </td>
-<td>No           </td>
+<td>Yes           </td>
 </tr><tr>
 <td><a href="http://danielgrunwald.de/coding/coco/">Coco/R Custom Tool</a>                   </td>
 <td>No     </td>
@@ -79,10 +79,10 @@ Meaning of "No", "Yes", "Broken":
 
 Old AddIns (last compatible SharpDevelop version older than 2.1):
 
-[To Do List Addin](http://vbtricks.vb.funpic.de/index.php?id=587  )
+[To Do List Addin](http://vbtricks.vb.funpic.de/index.php?id=587)
 
 [Simian addin - Identify duplication in source code](http://sourceforge.net/projects/sd-addin-simian/)
 
-[Console addin](http://www.palmbytes.de/content/projects/sharpdevelop.htm )
+[Console addin](http://www.palmbytes.de/content/projects/sharpdevelop.htm)
 
-[Nemerle language integration](http://code.google.com/p/nemerle/  )
+[Nemerle language integration](http://code.google.com/p/nemerle/)
