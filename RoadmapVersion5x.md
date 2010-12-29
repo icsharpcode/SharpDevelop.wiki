@@ -58,10 +58,10 @@ Siegfried:
 
 Eusebiu:
 * Parallel Tasks window/pad
-* Parallel Stacks window/pad
-* Format code on save(C#, VB, X(A)ML,)
-* Edit values in debugger tooltip - in dev
-* Debugger improvements -<http://weblogs.asp.net/scottgu/archive/2010/04/21/vs-2010-debugger-improvements-breakpoints-datatips-import-export.aspx> - in dev: pinning data tips &nbsp;&nbsp;
+* <del>Parallel Stacks window/pad</del> - see SD 4.1 and here<http://community.sharpdevelop.net/blogs/marcueusebiu/archive/2010/12/05/parallel-stacks.aspx>
+* <del>Format code on save(C#, VB, X(A)ML,)</del> - this is equivalent to CTRL + I
+* <del>Edit values in debugger tooltip</del> - see SD 4.1
+* <del>Debugger improvements - pinned data tips</del> -<http://weblogs.asp.net/scottgu/archive/2010/04/21/vs-2010-debugger-improvements-breakpoints-datatips-import-export.aspx> - see SD 4.1 and here<http://community.sharpdevelop.net/blogs/marcueusebiu/archive/2010/12/05/pinned-datatips.aspx>
 * IntelliTrace - <http://blogs.msdn.com/b/habibh/archive/2009/10/20/getting-started-with-visual-studio-2010-intellitrace-hello-intellitrace.aspx>
 
 Daniel:
