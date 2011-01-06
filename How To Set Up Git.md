@@ -1,11 +1,11 @@
-Install msysgit from [http://code.google.com/p/msysgit/downloads/list](http://code.google.com/p/msysgit/downloads/list) (I used Git-1.7.1-preview20100612.exe)  
+Install msysgit from [http://code.google.com/p/msysgit/downloads/list](http://code.google.com/p/msysgit/downloads/list) (I used Git-1.7.3.1-preview20101002.exe)  
 
 Installation Options:
 * Select Components: You should disable the Windows Explorer integration, we'll use TortoiseGit instead
 * PATH: "Run Git from Windows Command Prompt"
 * Line endings: "Checkout Windows-style, commit Unix-style"
 
-Then install TortoiseGit from [http://code.google.com/p/tortoisegit/downloads/list](http://code.google.com/p/tortoisegit/downloads/list) (I used TortoiseGit 1.5.3)  
+Then install TortoiseGit from [http://code.google.com/p/tortoisegit/downloads/list](http://code.google.com/p/tortoisegit/downloads/list) (I used TortoiseGit 1.6.2.0)  
 
 When asked about Putty vs OpenSSH, please make sure you choose OpenSSH.
 github only accepts OpenSSH keys; when using Putty you'd have to convert your public key.
