@@ -6,8 +6,9 @@ Languages:	Romanian (native language), English<br/>
 
 Worked on:
 * conversion of debugger pads to WPF (Bookmarks/Breakpoints/Locals/Watch pads)
-* minor enhancements to debugger service (Edit values in debugger tooltip)
+* enhancements to debugger service and UI (Edit values in debugger tooltip, break at first line, etc.)
 * Parallel Stacks Pad
 * Pinned data tips
-* ASP.NET/IIS support
+* ASP.NET/IIS (all local versions IIS5,6,7 and IIS Express) debug support
 * Spell checker (based on NHunspell)
+* Presenting metadata for referenced types
