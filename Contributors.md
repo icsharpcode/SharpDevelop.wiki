@@ -14,6 +14,7 @@
 * [[Peter Forstmeier|PeterForstmeier]] (SharpDevelop Reports)
 * [[Tomáš Linhart|Tomas Linhart]]
 * [[Kumar Devvrat|KumarDevvrat]]
+* [[Eusebiu Marcu]]
 
 ## Past developers
 This list is by no means exhaustive:
@@ -21,6 +22,7 @@ This list is by no means exhaustive:
 * [Mike Krüger](http://www.icsharpcode.net/pub/relations/krueger.aspx) (Project Founder)
 * Alexandre Semenov
 * Andrea Paatz
+* [[Christian Hornung]]
 * David Alpert
 * Denis ERCHOFF
 * [[Dickon Field]]
