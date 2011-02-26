@@ -104,8 +104,51 @@ Difficulty varies based on which features you plan to implement. We expect your 
 </tr>
 </table>
 
-...
+ILSpy should be integrated into the SharpDevelop code browsing experience. Go to definition should decompile code; and the user should be able to continue navigating in the decompiled code.
+Search features such as 'find references' and 'find overrides' should work both on user code and referenced assemblies.
 
+{BR}
+#### **Search+Replace rewrite**
+<table>
+<td>**Difficulty:**</td>
+<td>Easy</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>WPF, knowledge of Task Parallel Library (System.Threading.Tasks)</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td><a href="MattWard">Matt Ward</a> or <a href="DanielGrunwald">Daniel Grunwald</a></td>
+</tr>
+</table>
+
+The old SearchAndReplace AddIn has several deficiences:
+* It requires running on the main thread
+* It has several [known issues/bugs](http://bugtracker.sharpdevelop.net/Issues.aspx?Tab=Issues&m=1&c=1&v=56&PROJID=4)
+* It is hard to maintain (lots of code duplication)
+
+The goal of this GSoC project is to create a new search engine that is thread-safe and allows searching (potentially in parallel) while SharpDevelop stays interactive.
+It should use a more suitable abstraction of the data source so that 'search in selection' does not need code duplication.
+The search results pad should apply syntax highlighting to all results (not just those in open files).
+
+{BR}
+#### **WPF Project Browser**
+<table>
+<td>**Difficulty:**</td>
+<td>Easy</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>WPF, knowledge of .csproj format (MSBuild)</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
+</tr>
+</table>
+
+Port the project browser to WPF using ICSharpCode.SharpTreeView.
+The main goal is to enable multiple selection; and to increase the extensibility of the project browser by SharpDevelop AddIns.
+Supporting multiple selection will require that a lot of the copy/paste and drag'n'drop code in the project browser is changed. This also is an opportunity to remove code duplication and make the code more maintainable.
+
+The new project browser should use events (e.g. those in ProjectService, maybe introduce additional events in IProject?) to detect and handle changes to the projects. Other parts of SharpDevelop that are modifying the project should not have to deal with updating the project browser.
 
 {BR}
 
