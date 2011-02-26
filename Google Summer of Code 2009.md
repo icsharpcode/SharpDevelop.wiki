@@ -4,6 +4,17 @@ Google Summer of Code is a program that offers student developers stipends to wr
 
 For more information about the program see [http://code.google.com/soc/](http://code.google.com/soc/)
 
+# Results
+
+The following projects were completed successfully:
+* XAML Code Completion (Siegfried Pammer)
+* Entity Framework EDM Designer (Philipp Maihart)
+* Debugger Visualizers (Martin Konicek)
+* Integration of C++/CLI (Tomasz Tretkowski)
+* Customizable Shortcuts (Sergej Andrejev)
+
+The customizable shortcut feature is waiting on a branch in the SharpDevelop repository for cleanup and inclusion. Of the C++ project, only a small part made it into SharpDevelop. The other three projects were fully integrated into SharpDevelop and shipped with SharpDevelop 4.0.
+
 # SharpDevelop
 [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/) is an open source IDE for C#, VB.NET and other languages on the .NET platform. It is typically used as an alternative to Microsoft's Visual Studio .NET. It includes features like a forms designer, code completion, code generation, integrated debugger, refactoring support, SVN integration, code conversion between C# and VB.NET, integrated support for testing and many other features. The project is as old as the .NET platform itself - it started in the year 2000 and it has been actively developed ever since. SharpDevelop is translated by the community to over 18 languages and it is downloaded over 2000 times each day.
 
