@@ -1,4 +1,6 @@
-![Google Summer of Code 2010](http://code.google.com/images/2010soclogo.jpg)
+![Google Summer of Code 2011](http://code.google.com/images/2010soclogo.jpg)
+
+*This page is still being updated for GSoC 2011*
 
 Google Summer of Code is a program that offers student developers stipends to write code for various open source projects.  It has taken place for the last five years and the last year 150 organizations and 1000 students took part in the program.  In order to participate in the program, you must be a student.  The stipend is worth 5500 USD per accepted student developer - **5000 USD** goes to the student and 500 USD goes to the mentoring organization.
 
@@ -11,15 +13,10 @@ For more information see the homepage: [http://www.icsharpcode.net/OpenSource/SD
 
 ![Screenshot of SharpDevelop](http://upload.wikimedia.org/wikipedia/en/thumb/b/b6/SharpDevelop.png/250px-SharpDevelop.png)
 
-## [[SharpDevelop GSoC 2009|Google Summer of Code 2009]]
+## Previous years
 
-Our project participated in GSoC 2009. The following student projects are already part of SharpDevelop 4.0:
-
-* XAML Code Completion (Siegfried Pammer)
-* Entity Framework EDM Designer (Philipp Maihart)
-* Debugger Visualizers (Martin Konicek)
-
-The customizable shortcut feature is scheduled for 4.0 inclusion, the C++ backend binding is part of the extension source samples.
+* [[SharpDevelop GSoC 2009|Google Summer of Code 2009]]
+* [[SharpDevelop GSoC 2010|Google Summer of Code 2010]]
 
 # How to apply
 You need to submit your application before the **9th April 2010**.
@@ -70,30 +67,6 @@ You are expected to be already familiar with the .NET and C#.  You might also ne
 
 # Higher-Priority Project Ideas
 {BR}
-#### ** VB 10.0 parser (XML literals) **
-<table>
-<td>**Difficulty:**</td>
-<td>Hard</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>VB 10, Knowledge of LL-parsers</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
-</tr>
-</table>
-
-The VB parser in NRefactory needs to be improved for VB 9.0 and VB 10.0. The task is to update the parser to the VB 10 grammar, including support for XML literals. This requires adding the node types to the abstract source tree; and implementing a lexer and parser for VB's XML literals. The existing VB lexer needs to enter some kind of special mode when it detects an XML literal, as VB uses different lexical rules in XML literals. See the VB specification for details.
-
-For other language changes, take a look at the VB 10 language specification.
-
-On top of improving parser support, the code completion implementation in SharpDevelop.Dom should be extended to handle the new node types. However, complex features like completion for XML literals (based on schema) are outside the scope of this project.
-
-**Links and References:** {BR}
-* VB .NET 9.0 Language Specification - <http://www.microsoft.com/DownLoads/details.aspx?FamilyID=39de1dd0-f775-40bf-a191-09f5a95ef500&displaylang=en>
-* VB 10 Language Specification Preview - <http://download.microsoft.com/download/D/B/1/DB1E9BCC-A878-4BCC-880F-71387EAAF1E1/Visual%20Basic%20Language%20Specification%2010.0.doc>
-
-{BR}
 #### ** WPF designer **
 <table>
 <td>**Difficulty:**</td>
@@ -107,45 +80,32 @@ On top of improving parser support, the code completion implementation in SharpD
 </tr>
 </table>
 
-The WPF designer is the most important feature of SharpDevelop 4.x. It should contain different editing features. The basic grid editing features are implemented, things that need to be done include:
-* specific Canvas, Stackpanel, Dockpanel editing
-* allow editing menus and toolbars
-* adorners for different controls to increase usability (offer shortcuts)
-* edit attached properties
-* allow using resources (maybe even creating/editing them?)
-* etc.
+The WPF designer architecture was originally written in 2007, when System.Xaml was not available. The project would be to rewrite the designer's backend storage to use System.Xaml. This should improve the designer's compatibility with XAML, as there are some constructs which the designer does not handle yet.
 
 Furthermore changes in the designer should be immediately visible in the XAML source code (think side-by-side view, as in Visual Studio). Similarly, changes in the XAML source code should be immediately visible in the designer (that is, faster than reloading the whole XAML file). We have some ideas about how to do this. In particular, we have a our own custom XML parsing library that can notify you when parts of the XAML file are changed. (but this is for you only if you're interested in implementing a difficult feature)
+
+In addition to these backend changes, SharpDevelop's WPF Designer AddIn should be changed to run in a separate AppDomain. This would allow us to load (and later unload) custom controls in user-defined assemblies.
+
+Lastly, there are still many UI improvements and missing features in the WPF designer. You could include some of them in your proposal as well, if you think you have enough time free (probably only if you don't do the side-by-side view)
 
 Difficulty varies based on which features you plan to implement. We expect your GSoC application to contain a detailed list of the features you want to implement. You could just try the existing WPF designer to see what's missing. Then, please discuss your feature list with us before submitting your application!
 
 {BR}
-#### **Debugger GUI**
+#### ** ILSpy integration in SharpDevelop **
 <table>
 <td>**Difficulty:**</td>
-<td>Medium (A lot of work though)</td>
+<td>Medium</td>
 </tr><tr>
 <td>**Required skills:**</td>
-<td>WPF, (Reflection-API and Multi-threading wouble be advantage)</td>
+<td>WPF</td>
 </tr><tr>
 <td>**Mentor:**</td>
-<td><a href="DavidSrbecky">David Srbecky</a></td>
+<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
 </tr>
 </table>
 
-The debugging user interface needs some improvements and additions:
+...
 
-* The pads need to be rewritten to WPF
-* Allow the user select which handled exceptions should break execution 
-* Allow the user select which MDAs should break execution
-* Some usability improvements in the tooltips (Edit values, Search by name, "Star" some names, "Pin" the tooltip)
-* Rewrite options page to WPF
-* Parallel tasks pad (see Visual Studio 2010)
-* Parallel callstacks pad (see Visual Studio 2010)  Low-priority?
-* Anything else you can think of...
-
-The items are relatively small so you might be able to do all of them.
-However, doing just a few of them well would be fine as well.
 
 {BR}
 
@@ -177,60 +137,6 @@ an option - however, discuss that with me first.
 
 **Links and References:** {BR}
 * Mole for WPF visualizer - [http://www.codeproject.com/KB/WPF/MoleForWPF.aspx](http://www.codeproject.com/KB/WPF/MoleForWPF.aspx)
-
-{BR}
-#### ** Implement some ReSharper features **
-<table>
-<td>**Difficulty:**</td>
-<td>Medium-Hard (depends on the features)</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>Experience with ReSharper advantage</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td><a href="MattWard">Matt Ward</a></td>
-</tr>
-</table>
-
-ReSharper provides many great features that make the work of Visual Studio programmers easier.  Your task would be to implement some of these features in SharpDevelop as well.
-
-For example:
-* Quick-fixes for some common compile errors
-* Navigation short-cuts
-* Refactorings(although SharpDevelop already implements several of these)
-
-Feel free to pick any ReSharper features that you think are important or come up with your own ideas.  The goal is to make life of SharpDevelop programmers easier.  Most of the features do not seem particularly difficult so you might be able to implement quite a few of them.
-
-**Links and References:** {BR}
-* ReSharper features - [http://www.jetbrains.com/resharper/features/index.html](http://www.jetbrains.com/resharper/features/index.html)
-
-{BR}
-#### ** Code Quality Analysis **
-<table>
-<td>**Difficulty:**</td>
-<td>Medium</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>NRefactory, Background in Code Analysis</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td>-</td>
-</tr>
-</table>
-
-Code Quality Analysis is important, it is even more important to have that directly integrated into the IDE and that it works out-of-the-box. You can think of CQA as the following:
-
-* dependency graphs/matrices
-* analysis of code complexity using metrices
-* find unused/dead code
-* etc.
-
-A good example of CQA is NDepend. It was launched as an OSSP, as it became very successful it was turned into closed source. Internally it used components created by the SharpDevelop team, e. g. NRefactory.
-
-NDepend had a wide acceptance in the Windows .NET Open Source world and you can help to bring it back.
-
-**Links and References:** {BR}
-* NDepend features - [http://www.ndepend.com/Features.aspx](http://www.ndepend.com/Features.aspx)
 
 {BR}
 #### ** F# Code Completion **
@@ -275,6 +181,24 @@ Note that MyGeneration is open-source some parts of it might be useful.
 
 {BR}
 
+#### **ILSpy improvements**
+<table>
+<td>**Difficulty:**</td>
+<td>Medium-Hard</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>CIL, some compiler knowledge</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td>Daniel Grunwald or David Srbecky</td>
+</tr>
+</table>
+Fix some issues in ILSpy (e.g. language constructs not supported by the decompiler); or improve the GUI.
+ILSpy is still in rapid development so we're not sure what exactly can be done here, and what will be done by ourselves before GSoC starts.
+
+{BR}
+
+
 # Lower-Priority Project Ideas
 {BR}
 #### ** Host WF4 Designer in SharpDevelop **
@@ -311,35 +235,6 @@ Parsing C++ is extremely hard, you will be required to pick and reuse an existin
 
 **Forum Discussions:**
 * C++/CLI Support - [http://wiki.sharpdevelop.net/CPPSupportPage.ashx](http://wiki.sharpdevelop.net/CPPSupportPage.ashx)
-
-{BR}
-#### ** Improve NRefactory Pretty Printing **
-<table>
-<td>**Difficulty:**</td>
-<td>Easy</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>-</td>
-</tr><tr>
-<td>**Mentor:**</td>
-</tr>
-</table>
-
-Create a 'reformat code' command for C# and VB that uses the PrettyPrinter in NRefactory (see NRefactory in src\Libraries\NRefactory) to reformat the code.
-The code for the command itself is trivial - it's like the single-file C# <-> VB converter, just without the conversion part :)
-
-The main work will be in these aspects:
-
-1. Create a user interface for the available formatting options. Please do not use XML Forms like existing SharpDevelop option panels - simply create a Windows Forms or WPF user control.
-
-2. Improve NRefactory output options (e.g. maximum line length).
-
-3. Improve preserving the position of comments. At least in the most common cases, should "stay in position" (currently NRefactory will move comments onto their own line).
-
-NRefactory is also used by MonoDevelop, so you might want to coordinate with Mike Krüger.
-
-**Links:**
-* Forum thread: [http://community.sharpdevelop.net/forums/p/9194/25756.aspx](http://community.sharpdevelop.net/forums/p/9194/25756.aspx)
 
 {BR}
 #### ** Edit and Continue for C# **
