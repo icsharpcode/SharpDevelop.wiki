@@ -291,6 +291,20 @@ Mono Cecil is probably best for reading the assemblies.
 * Mono Cecil - <http://www.mono-project.com/Cecil>
 
 {BR}
+#### ** Compare SharpDevelop Profiling Sessions **
+<table>
+<td>**Difficulty:**</td>
+<td>Easy</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>-</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td><a href="SiegfriedPammer">Siegfried Pammer</a></td>
+</tr>
+</table>
+
+Allow the user to compare two SDPS files. This involves adding a suitable GUI and implementing different comparison modes (tree comparison, function-based comparison, ...).
 # Student generated Ideas
 Feel free to come up with an idea of your own.
 
