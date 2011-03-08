@@ -50,7 +50,7 @@ David:
 Siegfried:
 
 * "bread-crumbs" for code navigation instead of two comboboxes at the top of the code editor.
-* change marker bar with VCS integration (was planned for 4 B3 but did not work as expected).
+* <del>change marker bar with VCS integration (was planned for 4 B3 but did not work as expected).</del> See SD 4.1
 * Profiler:
     * fix all these ugly fatal bugs
     * comparison of profiling sessions
