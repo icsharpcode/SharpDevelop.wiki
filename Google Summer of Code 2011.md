@@ -1,8 +1,5 @@
-![Google Summer of Code 2011](http://code.google.com/images/2010soclogo.jpg)
-
-*This page is still being updated for GSoC 2011*
-
-Google Summer of Code is a program that offers student developers stipends to write code for various open source projects.  It has taken place for the last five years and the last year 150 organizations and 1000 students took part in the program.  In order to participate in the program, you must be a student.  The stipend is worth 5500 USD per accepted student developer - **5000 USD** goes to the student and 500 USD goes to the mentoring organization.
+<div class="imageright"><img class="image" src="http://code.google.com/images/GSoC2011_300x200.png" alt="Google Summer of Code 2011"><p class="imagedescription">Google Summer of Code 2011</div>
+Google Summer of Code is a program that offers student developers stipends to write code for various open source projects.  It has taken place for the last six years and the last year approximately 150 organizations and 1000 students took part in the program.  In order to participate in the program, you must be a student.  The stipend is worth 5500 USD per accepted student developer - **5000 USD** goes to the student and 500 USD goes to the mentoring organization.
 
 For more information about the program see [http://code.google.com/soc/](http://code.google.com/soc/)
 
@@ -11,7 +8,13 @@ For more information about the program see [http://code.google.com/soc/](http://
 
 For more information see the homepage: [http://www.icsharpcode.net/OpenSource/SD/](http://www.icsharpcode.net/OpenSource/SD/)
 
-![Screenshot of SharpDevelop](http://upload.wikimedia.org/wikipedia/en/thumb/b/b6/SharpDevelop.png/250px-SharpDevelop.png)
+![](http://upload.wikimedia.org/wikipedia/en/thumb/b/b6/SharpDevelop.png/250px-SharpDevelop.png)
+
+# ILSpy
+
+The SharpDevelop team has also recently created [[ILSpy|Home]] which is an open-source .NET assembly browser and decompiler.  The development started after Red Gate announced that the free version of .NET Reflector would cease to exist by end of February 2011.
+
+ILSpy includes a C# decompiler which is already producing very good code and has support for some advanced features such as lambdas and 'yield return'.  See the [full list of features](http://wiki.sharpdevelop.net/ilspy.ashx#ILSpy_Features_0).
 
 ## Previous years
 
@@ -19,29 +22,27 @@ For more information see the homepage: [http://www.icsharpcode.net/OpenSource/SD
 * [[SharpDevelop GSoC 2010|Google Summer of Code 2010]]
 
 # How to apply
-You need to submit your application before the **9th April 2010**.
-The application is submitted via Google [here](http://socghop.appspot.com/gsoc/student/apply/google/gsoc2010).  Do not send the applications directly to us.
-You can can find the template of the application [here](http://socghop.appspot.com/gsoc/org/show/google/gsoc2010/sharpdevelop).  The Google website started accepting applications on the 29th March 2010.
+You need to submit your application before the **8th April 2011**.
+The application can be submitted via Google after 28th March 2011.  Do not send the applications directly to us.
+You can can find the template of the application [here](http://socghop.appspot.com/gsoc/org/show/google/gsoc2010/sharpdevelop).
 
 If you want to discuss your idea with us or if you just want to introduce yourself and say hi, please **feel free to contact us** (preferably sooner rather than later).  You reach us via email ([[gsoc@icsharpcode.net]]), the public forum ([http://community.sharpdevelop.net/forums/](http://community.sharpdevelop.net/forums/)) or IRC ([[irc://irc.freenode.org/#sharpdevelop]]).  If you have any specific questions, please feel free to contact the mentors directly.
 
 Please try to submit your application early even if the application still is not polished - just mention that you are still working on it.  **You can still edit the application after you submit it**.  This way, we might be able to give you some early feedback, but most importantly, you will have the application submitted.  It is very easy for something to go wrong just before the deadline (eg. overloaded server or you can just get the time wrong) and the online system is very strict - if you are even just one minute late, it will not let you submit it.
 
-We suggest that you **start coding even before the application deadline**.  Some preliminary code allows us to see that you can understand and extend the SharpDevelop source code.  It also show us that you are motivated and can write good C# code.  Last year we had only 5 slots for 50 applicants so demonstrating you capabilities can really help you.  Start by downloading ShaprDevelop from the SVN (see [[AccessingTheRepository|Accessing the Repository]]) then study the parts of code related to your project.  You can try to either write a quick prototype of your project or you can add some small feature.
+We suggest that you **start coding even before the application deadline**.  Some preliminary code allows us to see that you can understand and extend the SharpDevelop source code.  It also show us that you are motivated and can write good C# code.  Last year we had only 4 slots for 30 applicants so demonstrating you capabilities can really help you.  Start by downloading ShaprDevelop from GitHub (see [[AccessingTheRepository|Accessing the Repository]]) then study the parts of code related to your project.  You can try to either write a quick prototype of your project or you can add some small feature.
 
 Note that you can **submit multiple applications**.  We strongly suggest that you focus on one application and try to make it as good as possible.  However, you can also submit other application(s) for project(s) that you like as well.  That would come handy if two really good students happen to apply for the same project.  In that case we could still accept both of you and let one of you work on the backup project.
 
-See this page for some advice: [http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents](http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents)
+See this page for some advice: <http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents>
 
-You can find the list of projects that you can work on bellow.  This list is by no means exhaustive or fixed.  Feel free to modify the ideas to your liking or come up with your own idea.  The project are grouped into categories depending on how important we consider them.  Don't feel pressured to work to the high-priority ones - you might have less competition for the other projects.  Ultimately, the most important thing is that you convince us that you are a capable student.
-
+You can find the list of projects that you can work on bellow.  This list is by no means exhaustive or fixed.  Feel free to modify the ideas to your liking or come up with your own idea.  The project are grouped into categories depending on how important we consider them.  Don't feel pressured to work to the high-priority ones - you might have less competition for the other projects.  Ultimately, the most important thing is that you convince us that you are capable and motivated student.
 
 # Requirements
 
-You will have to write the code in C# and you should base it on the current SVN trunk (SharpDevelop 4.0).  See [[AccessingTheRepository|Accessing the Repository]].
+You will have to write the code in C# and you should base it on the current head (SharpDevelop 4.0).  See [[AccessingTheRepository|Accessing the Repository]].
 
 You are expected to be already familiar with the .NET and C#.  You might also need to familiar with technologies related to the project you want to work on.  Familiarity with SharpDevelop and the SharpDevelop source code is advantage but not necessary.  All new GUI should be written in WPF.
-
 
 # Mentors
 <table>
@@ -123,7 +124,7 @@ Search features such as 'find references' and 'find overrides' should work both 
 
 The old SearchAndReplace AddIn has several deficiences:
 * It requires running on the main thread
-* It has several [known issues/bugs](http://bugtracker.sharpdevelop.net/Issues.aspx?Tab=Issues&m=1&c=1&v=56&PROJID=4)
+* It has several [known issues/bugs](http://bugtracker.sharpdevelop.net/Issues.aspx?Tab=Issues&amp;m=1&amp;c=1&amp;v=56&amp;PROJID=4)
 * It is hard to maintain (lots of code duplication)
 
 The goal of this GSoC project is to create a new search engine that is thread-safe and allows searching (potentially in parallel) while SharpDevelop stays interactive.
@@ -151,7 +152,6 @@ Supporting multiple selection will require that a lot of the copy/paste and drag
 The new project browser should use events (e.g. those in ProjectService, maybe introduce additional events in IProject?) to detect and handle changes to the projects. Other parts of SharpDevelop that are modifying the project should not have to deal with updating the project browser.
 
 {BR}
-
 
 
 # Medium-Priority Project Ideas
@@ -241,7 +241,6 @@ ILSpy is still in rapid development so we're not sure what exactly can be done h
 
 {BR}
 
-
 # Lower-Priority Project Ideas
 {BR}
 #### ** Host WF4 Designer in SharpDevelop **
@@ -277,7 +276,7 @@ Low-priority project. Difficulty varies depending on the level of support of the
 Parsing C++ is extremely hard, you will be required to pick and reuse an existing open-source parser implementation. [clang](http://clang.llvm.org/features.html#diverseclients) might be an option.
 
 **Forum Discussions:**
-* C++/CLI Support - [http://wiki.sharpdevelop.net/CPPSupportPage.ashx](http://wiki.sharpdevelop.net/CPPSupportPage.ashx)
+* C++/CLI Support - [[http://wiki.sharpdevelop.net/CPPSupportPage.ashx|CPPSupportPage.ashx]]
 
 {BR}
 #### ** Edit and Continue for C# **
