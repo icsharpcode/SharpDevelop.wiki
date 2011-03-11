@@ -1,5 +1,5 @@
 <div class="imageright"><img class="image" src="http://code.google.com/images/GSoC2011_300x200.png" alt="Google Summer of Code 2011"><p class="imagedescription">Google Summer of Code 2011</div>
-Google Summer of Code is a program that offers student developers stipends to write code for various open source projects.  It has taken place for the last six years and the last year approximately 150 organizations and 1000 students took part in the program.  In order to participate in the program, you must be a student.  The stipend is worth 5500 USD per accepted student developer - **5000 USD** goes to the student and 500 USD goes to the mentoring organization.
+Google Summer of Code is a program that offers student developers stipends to write code for various open source projects.  It has taken place for the last six years and the last year 150 organizations and 1026 students took part in the program.  In order to participate in the program, you must be a student.  The stipend is worth 5500 USD per accepted student developer - **5000 USD** goes to the student and 500 USD goes to the mentoring organization.
 
 For more information about the program see [http://code.google.com/soc/](http://code.google.com/soc/)
 
@@ -24,7 +24,7 @@ ILSpy includes a C# decompiler which is already producing very good code and has
 # How to apply
 You need to submit your application before the **8th April 2011**.
 The application can be submitted via Google after 28th March 2011.  Do not send the applications directly to us.
-You can can find the template of the application [here](http://socghop.appspot.com/gsoc/org/show/google/gsoc2010/sharpdevelop).
+You can can find the **template of the application** [here](http://socghop.appspot.com/gsoc/org/show/google/gsoc2010/sharpdevelop).
 
 If you want to discuss your idea with us or if you just want to introduce yourself and say hi, please **feel free to contact us** (preferably sooner rather than later).  You reach us via email ([[gsoc@icsharpcode.net]]), the public forum ([http://community.sharpdevelop.net/forums/](http://community.sharpdevelop.net/forums/)) or IRC ([[irc://irc.freenode.org/#sharpdevelop]]).  If you have any specific questions, please feel free to contact the mentors directly.
 
@@ -32,11 +32,12 @@ Please try to submit your application early even if the application still is not
 
 We suggest that you **start coding even before the application deadline**.  Some preliminary code allows us to see that you can understand and extend the SharpDevelop source code.  It also show us that you are motivated and can write good C# code.  Last year we had only 4 slots for 30 applicants so demonstrating you capabilities can really help you.  Start by downloading ShaprDevelop from GitHub (see [[AccessingTheRepository|Accessing the Repository]]) then study the parts of code related to your project.  You can try to either write a quick prototype of your project or you can add some small feature.
 
-Note that you can **submit multiple applications**.  We strongly suggest that you focus on one application and try to make it as good as possible.  However, you can also submit other application(s) for project(s) that you like as well.  That would come handy if two really good students happen to apply for the same project.  In that case we could still accept both of you and let one of you work on the backup project.
+Note that you can submit multiple applications.  We strongly suggest that you focus on one application and try to make it as good as possible.  However, you can also submit other application(s) for project(s) that you like as well.  That would come handy if two really good students happen to apply for the same project.  In that case we could still accept both of you and let one of you work on the backup project.
 
 See this page for some advice: <http://code.google.com/p/google-summer-of-code/wiki/AdviceforStudents>
 
-You can find the list of projects that you can work on bellow.  This list is by no means exhaustive or fixed.  Feel free to modify the ideas to your liking or come up with your own idea.  The project are grouped into categories depending on how important we consider them.  Don't feel pressured to work to the high-priority ones - you might have less competition for the other projects.  Ultimately, the most important thing is that you convince us that you are capable and motivated student.
+You can find the list of projects that you can work on bellow.  This list is by no means exhaustive or fixed.  Feel free to modify the ideas to your liking or **come up with your own idea**.  The project are grouped into categories depending on how important we consider them.  Don't feel pressured to work to the high-priority ones - you might have less competition for the other projects.  Ultimately, the most important thing is that you convince us that you are capable and motivated student.
+
 
 # Requirements
 
