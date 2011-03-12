@@ -99,7 +99,7 @@ Difficulty varies based on which features you plan to implement. We expect your 
 <td>Medium</td>
 </tr><tr>
 <td>**Required skills:**</td>
-<td>WPF, Reflection-API wouble be advantage, (Interprocess communication)</td>
+<td>WPF, Reflection-API, (Interprocess communication)</td>
 </tr><tr>
 <td>**Mentor:**</td>
 <td><a href="DavidSrbecky">David Srbecky</a></td>
@@ -146,23 +146,6 @@ The search results pad should apply syntax highlighting to all results (not just
 
 
 {BR}
-#### ** ILSpy integration in SharpDevelop **
-<table>
-<td>**Difficulty:**</td>
-<td>Medium</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>WPF</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
-</tr>
-</table>
-
-ILSpy should be integrated into the SharpDevelop code browsing experience. Go to definition should decompile code; and the user should be able to continue navigating in the decompiled code.
-Search features such as 'find references' and 'find overrides' should work both on user code and referenced assemblies.
-
-{BR}
 #### **WPF Project Browser**
 <table>
 <td>**Difficulty:**</td>
@@ -183,9 +166,58 @@ Supporting multiple selection will require that a lot of the copy/paste and drag
 The new project browser should use events (e.g. those in ProjectService, maybe introduce additional events in IProject?) to detect and handle changes to the projects. Other parts of SharpDevelop that are modifying the project should not have to deal with updating the project browser.
 
 {BR}
+#### ** ILSpy integration in SharpDevelop **
+<table>
+<td>**Difficulty:**</td>
+<td>Medium</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>WPF</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
+</tr>
+</table>
 
+ILSpy should be integrated into the SharpDevelop code browsing experience. Go to definition should decompile code; and the user should be able to continue navigating in the decompiled code.
+Search features such as 'find references' and 'find overrides' should work both on user code and referenced assemblies.
+
+{BR}
 
 # Medium-Priority Project Ideas
+{BR}
+#### ** Edit and Continue for any language **
+<table>
+<td>**Difficulty:**</td>
+<td>Medium to hard</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>IL bytecode, Metadata/tokens, Cecil</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td><a href="DavidSrbecky">David Srbecky</a></td>
+</tr>
+</table>
+
+Edit and Continue is the feature which allows you to change the source code while debugging the program and have the changes applied to the program.  Therefore, you do not have stop the application, recompile and try to get into the same state.
+
+In general, the natural approach to Edit and Continue would be to support it in the compiler.  Visual Studio has its own private implementation which we, however, can not use.  Writing our own C# compiler would be just insane and even modifying the Mono compiler would be non-trivial.  Even if we used the Mono compiler, I guess that some users would not be pleased if SharpDevelop used a different compiler than Visual Studio - especially if it missed some features from the most recent version of C#.
+
+Therefore this project proposes to use more general approach - just recompile the whole program, extract the new or modified code from the assembly and apply it to the running program.
+
+The main issue is that the new program might contain new code, have some code deleted and include/miss references to external functions.  In other words, all metadata tokens might be potentially renumbered.  Therefore we can not just cut the IL code of the modified method and paste it to the running program, we have to remap all tokens so that they match the old ones.  Some further tweaks to the IL code might be necessary to make sure it complies with some EnC restrictions.
+
+Fortunately, the most difficult part of the EnC technology - changing of the code running code - is done by the CLR and we can use it.  We just pass the new IL code for the method body to the runtime and it will take care of the rest.
+
+As far as the compilation goes - we do not actually have to recompile the whole project, we just have to compile the modified method plus anything it needs to compile properly.  We really need just a skeleton of the rest of the code - just the needed type and member definitions without any method bodies.  Siegfried has already implemented this - it just needs some further improvements.
+
+Finally, we will have to deal with the fact the new code will have symbols in different pdb file.  We will have to tell the runtime where the new instruction pointer goes, which will need some editor support.  We will also need some help from the editor to find which methods were modified.
+
+
+**Links and References:** {BR}
+* Mono Project Page - <http://www.mono-project.com/>
+* Mono Cecil - <http://www.mono-project.com/Cecil>
+
 {BR}
 #### ** F# Code Completion **
 <table>
@@ -245,6 +277,7 @@ Fix some issues in ILSpy (e.g. language constructs not supported by the decompil
 ILSpy is still in rapid development so we're not sure what exactly can be done here, and what will be done by ourselves before GSoC starts.
 
 {BR}
+
 
 # Lower-Priority Project Ideas
 {BR}
@@ -311,31 +344,6 @@ The problem is that the current Mono compiler compiles the source code and then 
 **Links and References:** {BR}
 * Mono Project Page - <http://www.mono-project.com/>
 * Mono C# compiler - <http://www.mono-project.com/CSharp_Compiler>
-
-{BR}
-#### ** Edit and Continue for any language **
-<table>
-<td>**Difficulty:**</td>
-<td>Medium to hard</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>IL bytecode</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td><a href="DavidSrbecky">David Srbecky</a></td>
-</tr>
-</table>
-
-Low-priority project.
-
-This is other approach to Edit and Continue.  It is more general, but also slower.  Instead for modifying the compiler, just recompile the whole program and then find differences between the old and new assembly.
-
-Mono Cecil is probably best for reading the assemblies.
-
-
-**Links and References:** {BR}
-* Mono Project Page - <http://www.mono-project.com/>
-* Mono Cecil - <http://www.mono-project.com/Cecil>
 
 {BR}
 #### ** Compare SharpDevelop Profiling Sessions **
