@@ -93,21 +93,33 @@ Lastly, there are still many UI improvements and missing features in the WPF des
 Difficulty varies based on which features you plan to implement. We expect your GSoC application to contain a detailed list of the features you want to implement. You could just try the existing WPF designer to see what's missing. Then, please discuss your feature list with us before submitting your application!
 
 {BR}
-#### ** ILSpy integration in SharpDevelop **
+#### ** Debugger Visualizers **
 <table>
 <td>**Difficulty:**</td>
 <td>Medium</td>
 </tr><tr>
 <td>**Required skills:**</td>
-<td>WPF</td>
+<td>WPF, Reflection-API wouble be advantage, (Interprocess communication)</td>
 </tr><tr>
 <td>**Mentor:**</td>
-<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
+<td><a href="DavidSrbecky">David Srbecky</a></td>
 </tr>
 </table>
 
-ILSpy should be integrated into the SharpDevelop code browsing experience. Go to definition should decompile code; and the user should be able to continue navigating in the decompiled code.
-Search features such as 'find references' and 'find overrides' should work both on user code and referenced assemblies.
+Create some interesting and useful debugger visualizer.
+It is up to you to come up with some ideas.
+You can create one complex visualizer or several simple ones.
+
+The visualizers should be written in WPF.
+
+Porting of some open-source Visual Studio visualizers might also be
+an option.  In particular, we are interested in **porting Mole to SharpDevelop**.  This would qualify as "one complex visualizer".   Note that you do not have to replicate Mole; you should take Mole's source and use it as a starting point.  Mole is written in VB.NET, but we can use SharpDevelop's converter to translate it to C#.  Mole is using the Visual Studio's visualizer API - you should get familiar the API since the first task will be to reimplement it in SharpDevelop.  Do not worry, as far as interprocess communication goes, this API is very simple.  Once this works you can either create other visualizers or you can improve Mole - you can take some inspiration from the commercial Mole 2010.
+
+In any case, it is good idea to take a look at the Mole article to see how visualizers work.  Also, make sure to read the blog post which is explaining the basics of the SharpDevelop debugger.
+
+**Links and References:** {BR}
+* Mole for WPF visualizer - [http://www.codeproject.com/KB/WPF/MoleForWPF.aspx](http://www.codeproject.com/KB/WPF/MoleForWPF.aspx)
+* Basics of the SharpDevelop debugger- [http://community.sharpdevelop.net/blogs/dsrbecky/archive/2010/07/29/debugger.aspx](http://community.sharpdevelop.net/blogs/dsrbecky/archive/2010/07/29/debugger.aspx)
 
 {BR}
 #### **Search+Replace rewrite**
@@ -131,6 +143,24 @@ The old SearchAndReplace AddIn has several deficiences:
 The goal of this GSoC project is to create a new search engine that is thread-safe and allows searching (potentially in parallel) while SharpDevelop stays interactive.
 It should use a more suitable abstraction of the data source so that 'search in selection' does not need code duplication.
 The search results pad should apply syntax highlighting to all results (not just those in open files).
+
+
+{BR}
+#### ** ILSpy integration in SharpDevelop **
+<table>
+<td>**Difficulty:**</td>
+<td>Medium</td>
+</tr><tr>
+<td>**Required skills:**</td>
+<td>WPF</td>
+</tr><tr>
+<td>**Mentor:**</td>
+<td><a href="DanielGrunwald">Daniel Grunwald</a></td>
+</tr>
+</table>
+
+ILSpy should be integrated into the SharpDevelop code browsing experience. Go to definition should decompile code; and the user should be able to continue navigating in the decompiled code.
+Search features such as 'find references' and 'find overrides' should work both on user code and referenced assemblies.
 
 {BR}
 #### **WPF Project Browser**
@@ -156,32 +186,6 @@ The new project browser should use events (e.g. those in ProjectService, maybe i
 
 
 # Medium-Priority Project Ideas
-{BR}
-#### ** Debugger Visualizers **
-<table>
-<td>**Difficulty:**</td>
-<td>Medium</td>
-</tr><tr>
-<td>**Required skills:**</td>
-<td>WPF, (Reflection-API wouble be advantage)</td>
-</tr><tr>
-<td>**Mentor:**</td>
-<td><a href="DavidSrbecky">David Srbecky</a></td>
-</tr>
-</table>
-
-Create some interesting and useful debugger visualizer.
-It is up to you to come up with some ideas.
-You can create one complex visualizer or several simple ones.
-
-The visualizers should be written in WPF.
-
-Porting of some open-source Visual Studio visualizers might also be
-an option - however, discuss that with me first.
-
-**Links and References:** {BR}
-* Mole for WPF visualizer - [http://www.codeproject.com/KB/WPF/MoleForWPF.aspx](http://www.codeproject.com/KB/WPF/MoleForWPF.aspx)
-
 {BR}
 #### ** F# Code Completion **
 <table>
