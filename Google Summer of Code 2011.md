@@ -21,6 +21,11 @@ ILSpy includes a C# decompiler which is already producing very good code and has
 * [[SharpDevelop GSoC 2009|Google Summer of Code 2009]]
 * [[SharpDevelop GSoC 2010|Google Summer of Code 2010]]
 
+## Mentor and student meeting in Bad Ischl 
+
+Every year, we meet in Bad Ischl, Austria for a few days.  This is a great way to get to know the members of the team, meet the other students and of course to write some code.  The participation in completely voluntary, however, if you are within a travelling distance, you are strongly encouraged to come.  We have all enjoyed the event in the past.
+
+
 # How to apply
 You need to submit your application before the **8th April 2011**.
 The application can be submitted via Google after 28th March 2011.  Do not send the applications directly to us.
