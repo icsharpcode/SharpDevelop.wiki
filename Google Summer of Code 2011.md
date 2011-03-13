@@ -23,6 +23,8 @@ ILSpy includes a C# decompiler which is already producing very good code and has
 
 ## Mentor and student meeting in Bad Ischl 
 
+![Students and mentors in Bad Ischl in 2009](http://community.sharpdevelop.net/blogs/dsrbecky/BadIschl2009.jpg)
+
 Every year, we meet in Bad Ischl, Austria for a few days.  This is a great way to get to know the members of the team, meet the other students and of course to write some code.  The participation in completely voluntary, however, if you are within a travelling distance, you are strongly encouraged to come.  We have all enjoyed the event in the past.
 
 
