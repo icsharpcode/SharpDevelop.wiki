@@ -151,6 +151,8 @@ The goal of this GSoC project is to create a new search engine that is thread-sa
 It should use a more suitable abstraction of the data source so that 'search in selection' does not need code duplication.
 The search results pad should apply syntax highlighting to all results (not just those in open files).
 
+As the search engine alone likely won't take the whole summer; as a second step, the search UI could be improved.
+For example, simple searching within the current document could be done using a Firefox-style search bar (this could replace the existing incremental search).
 
 {BR}
 #### **WPF Project Browser**
