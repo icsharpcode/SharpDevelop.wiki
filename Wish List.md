@@ -16,6 +16,9 @@
 * Spellchecker
 * VIM plugin or integration
 * emacs plugin or integration
+* Search for classes, properties, strings (partial or exact)
+* Customizable style options (fonts, colors, window layout, etc.)
+
 
 
 
