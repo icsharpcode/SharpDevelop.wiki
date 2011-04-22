@@ -32,3 +32,13 @@ Worked on:
     * ported some features from SharpDevelop 3.x to the new architecture
     * Introduce Method refactoring
     * VB .NET 10 support (GSoC 2010)
+
+* SharpDevelop 4.1
+    * bug fixes
+    * change marker margin
+
+* ILSpy
+    * BAML Decompiler
+
+* NRefactory
+    * VB lexer/parser
