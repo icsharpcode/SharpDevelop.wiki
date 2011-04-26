@@ -3,7 +3,7 @@
 <td>March 2008</td>
 <tr>
 <td>E-Mail:</td>
-<td>sie_pam at gmx dot at, siegfriedpammer at gmail dot com</td>
+<td>siegfriedpammer at gmail dot com</td>
 </tr><tr>
 <td>Skype:</td>
 <td>siegi4 (please mention SharpDevelop, when making a contact request)</td>
@@ -12,7 +12,7 @@
 <td>Steyr, Upper Austria, Austria</td>
 </tr><tr>
 <td>Languages:</td>
-<td>German (mother tongue), English, Latin</td>
+<td>German (mother tongue), English, learning Portuguese and Korean</td>
 </tr>
 </table>
 
@@ -41,4 +41,4 @@ Worked on:
     * BAML Decompiler
 
 * NRefactory
-    * VB lexer/parser
+    * VB lexer/parser rewrite
