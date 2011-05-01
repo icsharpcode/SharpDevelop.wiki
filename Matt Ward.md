@@ -1,5 +1,5 @@
 Contributor since:	December 2004{BR}
-Contact:	mrward at users.sourceforge.net{BR}
+Contact:	ward.matt at gmail.com{BR}
 Location:	England
 
 Worked on
@@ -10,6 +10,7 @@ Worked on
 * [IronRuby integration](http://community.sharpdevelop.net/blogs/mattward/archive/2009/10/04/IronRubyIntegrationInSharpDevelop31.aspx)
 * [Mono integration](http://community.sharpdevelop.net/blogs/mattward/archive/2005/10/12/SharpDevelopAndMono.aspx)
 * [NAnt integration](http://community.sharpdevelop.net/blogs/mattward/archive/2005/10/15/NAntIntegration.aspx)
+* [NuGet integration](http://community.sharpdevelop.net/blogs/mattward/archive/2011/01/23/NuGetSupportInSharpDevelop.aspx)
 * [NUnit integration](http://community.sharpdevelop.net/blogs/mattward/archive/2006/11/22/UnitTestingChangesInSharpDevelop21.aspx)
 * [PInvoke signatures](http://community.sharpdevelop.net/blogs/mattward/archive/2005/12/21/InsertPInvokeSignatures.aspx)
 * [Web References](http://community.sharpdevelop.net/blogs/mattward/archive/2005/12/31/WebReferences.aspx)
