@@ -49,6 +49,7 @@ David:
 
 Siegfried:
 
+* make VB's Code completion and Refactorings as powerful as C#'s
 * "bread-crumbs" for code navigation instead of two comboboxes at the top of the code editor.
 * <del>change marker bar with VCS integration (was planned for 4 B3 but did not work as expected).</del> See SD 4.1
 * Profiler:
@@ -57,12 +58,13 @@ Siegfried:
     * start porting it to CLR4
 
 Eusebiu:
-* Parallel Tasks window/pad
+* <del>Parallel Tasks window/pad</del>
 * <del>Parallel Stacks window/pad</del> - see SD 4.1 and here<http://community.sharpdevelop.net/blogs/marcueusebiu/archive/2010/12/05/parallel-stacks.aspx>
 * <del>Format code on save(C#, VB, X(A)ML,)</del> - this is equivalent to CTRL + I
 * <del>Edit values in debugger tooltip</del> - see SD 4.1
 * <del>Debugger improvements - pinned data tips</del> -<http://weblogs.asp.net/scottgu/archive/2010/04/21/vs-2010-debugger-improvements-breakpoints-datatips-import-export.aspx> - see SD 4.1 and here<http://community.sharpdevelop.net/blogs/marcueusebiu/archive/2010/12/05/pinned-datatips.aspx>
 * IntelliTrace - <http://blogs.msdn.com/b/habibh/archive/2009/10/20/getting-started-with-visual-studio-2010-intellitrace-hello-intellitrace.aspx>
+* Debug third party assemblies
 
 Daniel:
 * Support SQLite in the database explorer
