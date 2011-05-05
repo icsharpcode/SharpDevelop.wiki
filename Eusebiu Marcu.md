@@ -16,3 +16,6 @@ SharpDevelop work:
 ILSpy work:
 * search control
 * debugger feature
+
+Wish list:
+* Debug third party assemblies (use of ILSpy decompiler & debugger)
