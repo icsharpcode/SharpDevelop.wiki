@@ -4,6 +4,7 @@
 * Get to know the [[development team|Contributors]]
 * Get to know the [[translators|Translators]]
 * Projects we maintain
+    * [[ILSpy|Home]] Decompiler
     * [[SharpZipLib|Home]] Compression Library
     * [SharpDevelop Reports](http://sharpdevelopreports.net/) Reporting Solution for .NET
 
