@@ -15,7 +15,11 @@ SharpDevelop work:
 
 ILSpy work:
 * search control
-* debugger feature
+* debugger
+* icon bar margin
 
 Wish list:
-* Debug third party assemblies (use of ILSpy decompiler & debugger)
+* Debug third party assemblies (use of ILSpy decompiler &amp; debugger)
+* Edit-and-Continue (EnC) feature
+
+For more information on my work on SharpDevelop and ILSpy projects, see my SD blog [http://community.sharpdevelop.net/blogs/marcueusebiu/default.aspx](http://community.sharpdevelop.net/blogs/marcueusebiu/default.aspx).
