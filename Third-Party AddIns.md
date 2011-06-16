@@ -57,6 +57,11 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>Yes    </td>
 <td>Built-in  </td>
 <td>Built-in</td>
+</tr><tr>
+<td><a href="http://elijah.awesome99.org/index.php/sharpdevelop-addins">ILSpy AddIn</a>      </td>
+<td>No     </td>
+<td>No     </td>
+<td>Yes</td>
 </tr>
 </table>
 
