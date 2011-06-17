@@ -67,6 +67,11 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>No     </td>
 <td>No     </td>
 <td>Yes</td>
+</tr><tr>
+<td><a href="http://elijah.awesome99.org/index.php/sharpdevelop-addins">Console AddIn (Edit Batch Scripts)</a> </td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
 </tr>
 </table>
 
