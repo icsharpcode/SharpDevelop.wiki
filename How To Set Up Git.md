@@ -1,4 +1,4 @@
-Install msysgit from [http://code.google.com/p/msysgit/downloads/list](http://code.google.com/p/msysgit/downloads/list) (I used Git-1.7.3.1-preview20101002.exe)  
+Install **msysgit** from [http://code.google.com/p/msysgit/downloads/list](http://code.google.com/p/msysgit/downloads/list) (I used Git-1.7.3.1-preview20101002.exe)  
 
 Installation Options:
 * Select Components: You should disable the Windows Explorer integration, we'll use TortoiseGit instead
@@ -7,14 +7,14 @@ Installation Options:
 
 Then install TortoiseGit from [http://code.google.com/p/tortoisegit/downloads/list](http://code.google.com/p/tortoisegit/downloads/list) (I used TortoiseGit 1.6.2.0)  
 
-When asked about Putty vs OpenSSH, please make sure you choose OpenSSH.
+When asked about Putty vs OpenSSH, please make sure you choose **OpenSSH**.
 github only accepts OpenSSH keys; when using Putty you'd have to convert your public key.
 
 Now you'll have to set some options:
 * Right-click in explorer, TortoiseGit > Settings
 * Pick the Git > Config page.
-* Here, put in your name and email (if you already had commit access, please use the same data as in the attachment of Daniel's mail to sharpdevelop-contributors on August 27th, 2010)
-* Make sure "AutoCrlf" is selected (it should be if you installed according to the steps above)
+* Here, put in your name and email
+* Make sure "**AutoCrlf**" is selected (it should be if you installed according to the steps above)
 * Press OK to save the options.
 
 Now you need to create an SSH key (if you already have one, I assume you know SSH and can figure out yourself how to reuse that)
