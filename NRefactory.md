@@ -1,3 +1,7 @@
+This page is about NRefactory up to version 4.
+
+[NRefactory 5](https://github.com/icsharpcode/NRefactory/) is a completely rewritten version which also includes semantic analysis, but (currently) supports only C# and not VB.
+
 ICSharpCode.NRefactory is a parser library for C# and VB.
 
 It consists of a single Abstract Syntax Tree (AST) that can represent all constructs that are available in C# or VB (unlike System.CodeDom, which only represents constructs common to C# **and** VB).
