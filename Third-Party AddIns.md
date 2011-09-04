@@ -3,80 +3,45 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <table border="1">
 <thead><tr>
 <td>AddIn name                                                                 </td>
-<td>SD 2.1/2.2</td>
-<td>SD 3.x</td>
-<td>SD 4.0 alpha</td>
+<td>SD 4.0</td>
+<td>SD 4.1/4.2</td>
+<td>SD 5.0 alpha</td>
 </tr></thead>
 <tr>
 <td><a href="http://bitbucket.org/smiley80/hgaddin/downloads/">Mercurial AddIn</a>        </td>
-<td>No    </td>
-<td>Yes</td>
-<td>Yes</td>
-</tr><tr>
-<td><a href="http://micger.blogspot.com/2009/03/eazfuscatornet-addin-to-sahrpdevelop.html">Eazfuscator.NET Addin</a>        </td>
-<td>No    </td>
-<td>Yes</td>
+<td>Yes   </td>
 <td>No</td>
-</tr><tr>
-<td><a href="http://sourceforge.net/projects/sdclassdiagram/">Class Diagram AddIn</a>        </td>
-<td>Yes    </td>
-<td>Built-in</td>
-<td>Built-in</td>
-</tr><tr>
-<td><a href="http://sourceforge.net/projects/entitybuilder/">C# EntityClassBuilder</a>     </td>
-<td>Broken </td>
-<td>No     </td>
-<td>No           </td>
+<td>No</td>
 </tr><tr>
 <td><a href="http://alex.codeplex.com/">AStyle AddIn</a>                                 </td>
 <td>Yes    </td>
-<td>Yes    </td>
-<td>Yes           </td>
+<td>No</td>
+<td>No       </td>
 </tr><tr>
 <td><a href="http://danielgrunwald.de/coding/coco/">Coco/R Custom Tool</a>                   </td>
-<td>No     </td>
-<td>Yes     </td>
-<td>Yes         </td>
-</tr><tr>
-<td><a href="http://danielgrunwald.de/coding/git/">Git AddIn</a>                             </td>
-<td>No     </td>
-<td>Yes     </td>
-<td>Yes         </td>
-</tr><tr>
-<td><a href="http://www.codeplex.com/sharpdevcommunity">Code Annotations</a>                 </td>
 <td>Yes    </td>
 <td>No     </td>
-<td>No</td>
-</tr><tr>
-<td><a href="http://hem.bredband.net/dotnet/selectword/">SharpSelectWord</a>                 </td>
-<td>Yes    </td>
-<td>Yes    </td>
-<td>No</td>
-</tr><tr>
-<td><a href="http://community.sharpdevelop.net/blogs/christianhornung/archive/2008/07/27/reflector-addin-released.aspx">Reflector AddIn</a>                   </td>
-<td>Yes    </td>
-<td>Built-in  </td>
-<td>Built-in</td>
+<td>No        </td>
 </tr><tr>
 <td><a href="http://elijah.awesome99.org/index.php/sharpdevelop-addins">ILSpy AddIn</a>      </td>
+<td>Yes    </td>
 <td>No     </td>
-<td>No     </td>
-<td>Yes</td>
+<td>No</td>
 </tr><tr>
 <td><a href="http://elijah.awesome99.org/index.php/sharpdevelop-addins">Interactive CMD</a>  </td>
+<td>Yes    </td>
 <td>No     </td>
-<td>No     </td>
-<td>Yes</td>
+<td>No</td>
 </tr><tr>
 <td><a href="http://elijah.awesome99.org/index.php/sharpdevelop-addins">Console AddIn (Edit Batch Scripts)</a> </td>
+<td>Yes    </td>
+<td>No     </td>
 <td>No</td>
-<td>No</td>
-<td>Yes</td>
 </tr><tr>
 <td><a href="http://elijah.awesome99.org/index.php/sharpdevelop-addins">Lua Addin</a>        </td>
+<td>Yes    </td>
 <td>No     </td>
-<td>No     </td>
-<td>Yes</td>
+<td>No</td>
 </tr>
 </table>
 
@@ -97,7 +62,15 @@ Meaning of "No", "Yes", "Broken":
 </tr>
 </table>
 
-Old AddIns (last compatible SharpDevelop version older than 2.1):
+Old AddIns (last compatible SharpDevelop version older than 4.0):
+
+[Eazfuscator.NET Addin](http://micger.blogspot.com/2009/03/eazfuscatornet-addin-to-sahrpdevelop.html)
+
+[C# EntityClassBuilder](http://sourceforge.net/projects/entitybuilder/)
+
+[Code Annotations](http://www.codeplex.com/sharpdevcommunity)
+
+[SharpSelectWord](http://hem.bredband.net/dotnet/selectword/)
 
 [To Do List Addin](http://vbtricks.vb.funpic.de/index.php?id=587)
 
