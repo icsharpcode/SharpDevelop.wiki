@@ -10,7 +10,7 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <tr>
 <td><a href="http://bitbucket.org/smiley80/hgaddin/downloads/">Mercurial AddIn</a>        </td>
 <td>Yes   </td>
-<td>No</td>
+<td>Yes</td>
 <td>No</td>
 </tr><tr>
 <td><a href="http://alex.codeplex.com/">AStyle AddIn</a>                                 </td>
