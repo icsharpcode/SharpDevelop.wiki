@@ -8,6 +8,11 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>SD 5.0 alpha</td>
 </tr></thead>
 <tr>
+<td><a href="https://github.com/MishaUliutin/RemoveUnusedRef/downloads">RemoveUnusedRef Addin</a>        </td>
+<td>Yes    </td>
+<td>Yes    </td>
+<td>No</td>
+</tr><tr>
 <td><a href="http://bitbucket.org/smiley80/hgaddin/downloads/">Mercurial AddIn</a>        </td>
 <td>Yes   </td>
 <td>Yes</td>
