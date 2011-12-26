@@ -27,21 +27,6 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>Yes    </td>
 <td>No     </td>
 <td>No        </td>
-</tr><tr>
-<td><a href="http://elijah.awesome99.org/index.php/sharpdevelop-addins">ILSpy AddIn</a>      </td>
-<td>Yes    </td>
-<td>No     </td>
-<td>No</td>
-</tr><tr>
-<td><a href="http://elijah.awesome99.org/index.php/sharpdevelop-addins">Console AddIn (Edit Batch Scripts)</a> </td>
-<td>Yes    </td>
-<td>No     </td>
-<td>No</td>
-</tr><tr>
-<td><a href="http://elijah.awesome99.org/index.php/sharpdevelop-addins">Lua Addin</a>        </td>
-<td>Yes    </td>
-<td>No     </td>
-<td>No</td>
 </tr>
 </table>
 
