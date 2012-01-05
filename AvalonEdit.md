@@ -19,6 +19,7 @@ The compiled help file is currently only available as download on the "Using Ava
 * [Forum post on converting from the old .xshd format](http://community.sharpdevelop.net/forums/p/10468/28886.aspx#28886)
 * [Forum post on tooltips](http://community.sharpdevelop.net/forums/p/9113/30922.aspx#30922)
 * [WPF Text Rendering Performance](http://community.sharpdevelop.net/blogs/dsrbecky/archive/2011/09/04/WPF-text-rendering-performance.aspx)
+* [Forum post on custom highlighting (ANSI escape sequences)](http://community.sharpdevelop.net/forums/t/13903.aspx)
 
 ## On the Web
 
