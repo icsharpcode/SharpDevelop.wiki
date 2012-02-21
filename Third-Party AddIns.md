@@ -27,6 +27,11 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>Yes    </td>
 <td>No     </td>
 <td>No        </td>
+</tr><tr>
+<td><a href="https://github.com/AlienJust/ThemeTool/downloads">ThemeTool AddIn</a>                        </td>
+<td>Yes    </td>
+<td>Yes     </td>
+<td>No        </td>
 </tr>
 </table>
 
