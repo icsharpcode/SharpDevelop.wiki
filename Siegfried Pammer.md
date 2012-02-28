@@ -37,6 +37,10 @@ Worked on:
     * bug fixes
     * change marker margin
 
+* SharpDevelop 4.2
+    * tons of bug fixes
+    * debugger improvements
+
 * ILSpy
     * [BAML Decompiler](http://community.sharpdevelop.net/blogs/siegfried_pammer/archive/2011/02/19/ilspy-taking-a-look-at-baml.aspx)
 
