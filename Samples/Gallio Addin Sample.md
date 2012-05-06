@@ -69,9 +69,10 @@ The GallioTestFramework class implements the **ITestFramework** interface as sho
 
      public interface ITestFramework 
      { 
-      bool IsTestMethod(IMember member); 
+      bool IsTestMember(IMember member); 
       bool IsTestClass(IClass c); 
       bool IsTestProject(IProject project); 
+      IEnumerable<TestMember> GetTestMembersFor(IClass c);
        
       ITestRunner CreateTestRunner(); 
       ITestRunner CreateTestDebugger(); 
@@ -80,7 +81,7 @@ The GallioTestFramework class implements the **ITestFramework** interface as sho
      }
 
 
-The **IsTestMethod**, **IsTestClass** and **IsTestProject** methods are called by SharpDevelop to determine whether a method, class or project contains a unit test and should be added to the Unit Tests tree.
+The **IsTestMember**, **GetTestMembersFor**, **IsTestClass** and **IsTestProject** methods are called by SharpDevelop to determine whether a method, class or project contains a unit test and should be added to the Unit Tests tree.
 
 The **CreateTestRunner** and **CreateTestDebugger** methods are called when the unit tests are run.
 
