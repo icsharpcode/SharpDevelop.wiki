@@ -1,5 +1,5 @@
 ## Overview
-A unit test addin that adds support for [MS Test](http://msdn.microsoft.com/en-us/library/ms182489.aspx) to SharpDevelop 4. The addin has been tested with MS Test that ships with Visual Studio 2010.
+A unit test addin that adds support for [MSTest](http://msdn.microsoft.com/en-us/library/ms182489.aspx) to SharpDevelop 4. The addin has been tested with MSTest that ships with Visual Studio 2010.
 
 ## Features
 Create a new project and add a reference to **Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll**. Create a new test class.
@@ -31,7 +31,7 @@ Create a new project and add a reference to **Microsoft.VisualStudio.QualityTool
     }
 
 
-In the **Unit Tests** window the MS Tests will be displayed.
+In the **Unit Tests** window the MSTests will be displayed.
 
 ![](../Upload/Samples/MSTestAddin/MSTestAddin.UnitTestsWindow.png)
 
@@ -41,7 +41,7 @@ The **Unit Tests** window will update to show the tests that passed and failed.
 
 ![](../Upload/Samples/MSTestAddin/MSTestAddin.UnitTestsWindowAfterTestRun.png)
 
-The output from the MS Test runner (mstest.exe) will be displayed in the **Output** window.
+The output from the MSTest runner (mstest.exe) will be displayed in the **Output** window.
 
 ![](../Upload/Samples/MSTestAddin/MSTestAddin.OutputWindow.png)
 
@@ -51,7 +51,7 @@ Any test failures are displayed in the **Errors** window.
 
 Note that running tests with the debugger or with code coverage does not work.
 
-To configure the path to MS Test select Tools | Options | Tools | MS Test and specify the path to mstest.exe in the Path field.
+To configure the path to MSTest select Tools | Options | Tools | MS Test and specify the path to mstest.exe in the Path field.
 
 ![](../Upload/Samples/MSTestAddin/MSTestAddin.MSTestPathToolsOptions.png)
 
