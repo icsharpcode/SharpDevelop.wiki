@@ -22,4 +22,4 @@ A small "thank you" to all the people that spend time working on the translation
 * Spanish (mx): Aníbal Svarcas, Geraldo Daniel Medrano Rocha
 * Swedish (se): Per Frost , Gustav Ahlman
 * Norwegian (no): Per Holje
-* Turkish (tr): Okan Safi, Akin Demirtug, Gökçe Girgin
+* Turkish (tr): Hakan Bozkurt, Okan Safi, Akin Demirtug, Gökçe Girgin
