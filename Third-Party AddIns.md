@@ -13,14 +13,14 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>Yes    </td>
 <td>No</td>
 </tr><tr>
-<td><a href="http://bitbucket.org/smiley80/hgaddin/downloads/">Mercurial AddIn</a>        </td>
+<td><a href="http://bitbucket.org/tbohnen/hgaddin/downloads/">Mercurial AddIn</a>        </td>
 <td>Yes   </td>
 <td>Yes</td>
 <td>No</td>
 </tr><tr>
 <td><a href="http://alex.codeplex.com/">AStyle AddIn</a>                                 </td>
-<td>Yes    </td>
-<td>No</td>
+<td>No    </td>
+<td>Yes (4.2 only)</td>
 <td>No       </td>
 </tr><tr>
 <td><a href="http://danielgrunwald.de/coding/coco/">Coco/R Custom Tool</a>                   </td>
