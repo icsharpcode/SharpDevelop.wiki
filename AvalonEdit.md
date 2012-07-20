@@ -31,6 +31,10 @@ The compiled help file is available as download on the [CodeProject article](htt
 ## On the Web
 
 * [AS3 Syntax Highlighting](http://sindney.com/blog/posts/as3-syntax-in-avalonedit/)
+* [SQL Syntax Highlighting](http://stackoverflow.com/questions/4255398/wpf-avalonedit-sql-xhsd-request)
+* [Load custom syntax highlighting from embedded resource](http://stackoverflow.com/questions/5057210/how-do-i-create-an-avalonedit-syntax-file-xshd-and-embed-it-into-my-assembly)
+* [Rendering text as upper-case without changing the TextDocument](http://stackoverflow.com/questions/11487234/uppercasing-in-avalonedit)
+
 
 # VS10
 
