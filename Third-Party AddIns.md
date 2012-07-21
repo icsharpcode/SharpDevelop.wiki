@@ -8,29 +8,29 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>SD 5.0 alpha</td>
 </tr></thead>
 <tr>
-<td><a href="https://github.com/MishaUliutin/RemoveUnusedRef/downloads">RemoveUnusedRef Addin</a>        </td>
-<td>Yes    </td>
-<td>Yes    </td>
-<td>No</td>
-</tr><tr>
-<td><a href="http://bitbucket.org/tbohnen/hgaddin/downloads/">Mercurial AddIn</a>        </td>
-<td>Yes   </td>
+<td><a href="https://github.com/MishaUliutin/RemoveUnusedRef/downloads">RemoveUnusedRef Addin</a></td>
 <td>Yes</td>
+<td>Yes    </td>
 <td>No</td>
 </tr><tr>
-<td><a href="http://alex.codeplex.com/">AStyle AddIn</a>                                 </td>
+<td><a href="http://bitbucket.org/tbohnen/hgaddin/downloads/">Mercurial AddIn</a>          </td>
+<td>Yes   </td>
+<td>Yes       </td>
+<td>No</td>
+</tr><tr>
+<td><a href="http://alex.codeplex.com/">AStyle AddIn</a>                                   </td>
 <td>No    </td>
 <td>Yes (4.2 only)</td>
 <td>No       </td>
 </tr><tr>
-<td><a href="http://danielgrunwald.de/coding/coco/">Coco/R Custom Tool</a>                   </td>
-<td>Yes    </td>
-<td>No     </td>
+<td><a href="http://danielgrunwald.de/coding/coco/">Coco/R Custom Tool</a>                 </td>
+<td>Yes   </td>
+<td>Yes       </td>
 <td>No        </td>
 </tr><tr>
-<td><a href="https://github.com/AlienJust/ThemeTool/downloads">ThemeTool AddIn</a>                        </td>
-<td>Yes    </td>
-<td>Yes     </td>
+<td><a href="https://github.com/AlienJust/ThemeTool/downloads">ThemeTool AddIn</a>         </td>
+<td>Yes   </td>
+<td>Yes       </td>
 <td>Yes        </td>
 </tr>
 </table>
