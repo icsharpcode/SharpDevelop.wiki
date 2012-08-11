@@ -7,6 +7,7 @@
 * Portable.NET Backend
 
 # Editor enhancements
+* StyleCop compliant behavior
 * Goto definition (method or property reference context menu)
 * Goto definition (variable reference context menu)
 * Goto definition (type name context menu) in editor when local, in reflector when not.
