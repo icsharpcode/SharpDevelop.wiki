@@ -32,6 +32,11 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>Yes   </td>
 <td>Yes       </td>
 <td>Yes        </td>
+</tr><tr>
+<td><a href="https://github.com/techtalk/SpecFlow/wiki/Install-IDE-Installation">SpecFlow AddIn</a></td>
+<td>No    </td>
+<td>Yes (4.2 only)</td>
+<td>No</td>
 </tr>
 </table>
 
