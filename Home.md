@@ -4,8 +4,8 @@
 * Get to know the [[development team|Contributors]]
 * Get to know the [[translators|Translators]]
 * Projects we maintain
-    * [[ILSpy|Home]] Decompiler
-    * [[SharpZipLib|Home]] Compression Library
+    * [[ILSpy|http://www.ilspy.net/]] Decompiler
+    * [[SharpZipLib|https://github.com/icsharpcode/SharpZipLib/wiki]] Compression Library
     * [SharpDevelop Reports](http://sharpdevelopreports.net/) Reporting Solution for .NET
 
 ## Get Help
@@ -44,7 +44,7 @@
 ## FAQ
 * Working with SharpDevelop
     * [[Tips & Tricks|TipsTricks]]
-*** [[How to add a custom key definition|How to add a key definition to the editor]]
+        * [[How to add a custom key definition|How to add a key definition to the editor]]
 * Developers working on SharpDevelop
     * [[Accessing the Repository]]
 
