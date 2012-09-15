@@ -323,7 +323,7 @@ Low-priority project. Difficulty varies depending on the level of support of the
 Parsing C++ is extremely hard, you will be required to pick and reuse an existing open-source parser implementation. [clang](http://clang.llvm.org/features.html#diverseclients) might be an option.
 
 **Forum Discussions:**
-* C++/CLI Support - [[http://wiki.sharpdevelop.net/CPPSupportPage.ashx|CPPSupportPage.ashx]]
+* C++/CLI Support - [[C++ Support]]
 
 {BR}
 #### ** Edit and Continue for C# **

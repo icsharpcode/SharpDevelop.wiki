@@ -194,7 +194,7 @@ There is already a sample C++ AddIn in the SharpDevelop 'samples' directory, it 
 On top of that, it would be nice to have C++ code-completion - here you would have to look for available open source C++ parsers/code-completion engines and try to integrate one into SharpDevelop.
 
 **Forum Discussions:**
-* C++/CLI Support - [http://wiki.sharpdevelop.net/CPPSupportPage.ashx](http://wiki.sharpdevelop.net/CPPSupportPage.ashx)
+* C++/CLI Support - [[C++ Support]]
 
 {BR}{BR}
 #### ** Support for your favourite .NET language **
