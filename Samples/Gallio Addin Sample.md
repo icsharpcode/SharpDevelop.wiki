@@ -33,21 +33,21 @@ Create a new project and add a reference to **MbUnit.dll** and **Gallio.dll**. C
 
 In the **Unit Tests** window the MbUnit tests will be displayed.
 
-![](../Upload/Samples/GallioAddin/GallioAddin.UnitTestsWindow.png)
+![](Samples/GallioAddin.UnitTestsWindow.png)
 
 The unit tests can be run by right clicking and selecting **Run tests**.
 
 The **Unit Tests** window will update to show the tests that passed and failed.
 
-![](../Upload/Samples/GallioAddin/GallioAddin.UnitTestsWindowAfterTestRun.png)
+![](Samples/GallioAddin.UnitTestsWindowAfterTestRun.png)
 
 The output from the Gallio test runner (Gallio.Echo.exe) will be displayed in the **Output** window.
 
-![](../Upload/Samples/GallioAddin/GallioAddin.OutputWindow.png)
+![](Samples/GallioAddin.OutputWindow.png)
 
 Any test failures are displayed in the **Errors** window.
 
-![](../Upload/Samples/GallioAddin/GallioAddin.ErrorsWindow.png)
+![](Samples/GallioAddin.ErrorsWindow.png)
 
 Note that running tests with the debugger or with code coverage does not work.
 

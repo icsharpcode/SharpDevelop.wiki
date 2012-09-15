@@ -33,27 +33,27 @@ Create a new project and add a reference to **Microsoft.VisualStudio.QualityTool
 
 In the **Unit Tests** window the MSTests will be displayed.
 
-![](../Upload/Samples/MSTestAddin/MSTestAddin.UnitTestsWindow.png)
+![Screenshot of Unit Tests window](Samples/MSTestAddin.UnitTestsWindow.png)
 
 The unit tests can be run by right clicking and selecting **Run tests**.
 
 The **Unit Tests** window will update to show the tests that passed and failed.
 
-![](../Upload/Samples/MSTestAddin/MSTestAddin.UnitTestsWindowAfterTestRun.png)
+![Screenshot of Unit Tests window after the tests were run](Samples/MSTestAddin.UnitTestsWindowAfterTestRun.png)
 
 The output from the MSTest runner (mstest.exe) will be displayed in the **Output** window.
 
-![](../Upload/Samples/MSTestAddin/MSTestAddin.OutputWindow.png)
+![Screenshot of output window](Samples/MSTestAddin.OutputWindow.png)
 
 Any test failures are displayed in the **Errors** window.
 
-![](../Upload/Samples/MSTestAddin/MSTestAddin.ErrorsWindow.png)
+![Screenshot of errors window](Samples/MSTestAddin.ErrorsWindow.png)
 
 Note that running tests with the debugger or with code coverage does not work.
 
 To configure the path to MSTest select Tools | Options | Tools | MS Test and specify the path to mstest.exe in the Path field.
 
-![](../Upload/Samples/MSTestAddin/MSTestAddin.MSTestPathToolsOptions.png)
+![Screenshot of options dialog](Samples/MSTestAddin.MSTestPathToolsOptions.png)
 
 ## How it Works
 The addin uses the **/SharpDevelop/UnitTesting/TestFrameworks** extension point in the addin xml to add its own test runners.
