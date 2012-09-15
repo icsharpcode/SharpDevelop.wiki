@@ -10,16 +10,16 @@
 * [[Matt Ward]]
 * [[David Srbecky]] (Debugger)
 * [[Siegfried Pammer]]
-* [[Martin KonÌcek|Martin Konicek]]
+* [[Martin Kon√≠ƒçek|Martin Konicek]]
 * [[Peter Forstmeier|PeterForstmeier]] (SharpDevelop Reports)
-* [[Tom·ö Linhart|Tomas Linhart]]
+* [[Tom√°≈° Linhart|Tomas Linhart]]
 * [[Kumar Devvrat|KumarDevvrat]]
 * [[Eusebiu Marcu]]
 
 ## Past developers
 This list is by no means exhaustive:
 
-* [Mike Kr¸ger](http://www.icsharpcode.net/pub/relations/krueger.aspx) (Project Founder)
+* [Mike Kr√ºger](http://www.icsharpcode.net/pub/relations/krueger.aspx) (Project Founder)
 * Alexandre Semenov
 * Andrea Paatz
 * [[Christian Hornung]]
@@ -49,4 +49,3 @@ This list is by no means exhaustive:
 * Shinsaku Nakagawa
 * Tomasz Tretkowski
 * Troy Simpson
-
