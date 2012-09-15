@@ -22,21 +22,22 @@ _(based on mail from David Alpert, sharp develop community forums & my personal 
 
 
 ### forum threads:
-[http://community.sharpdevelop.net/forums/thread/3361.aspx](http://community.sharpdevelop.net/forums/thread/3361.aspx){BR}
-[http://community.sharpdevelop.net/forums/thread/2428.aspx](http://community.sharpdevelop.net/forums/thread/2428.aspx){BR}
-[http://community.sharpdevelop.net/forums/p/9283/25882.aspx#25882](http://community.sharpdevelop.net/forums/p/9283/25882.aspx#25882){BR}
+* [http://community.sharpdevelop.net/forums/thread/3361.aspx](http://community.sharpdevelop.net/forums/thread/3361.aspx)
+* [http://community.sharpdevelop.net/forums/thread/2428.aspx](http://community.sharpdevelop.net/forums/thread/2428.aspx)
+* [http://community.sharpdevelop.net/forums/p/9283/25882.aspx#25882](http://community.sharpdevelop.net/forums/p/9283/25882.aspx#25882)
+
 (Needs some posts to become complete...)
 
 
 ### people interested in contributing:
-[Mieszko Lassota aka Miechu](http://community.sharpdevelop.net/members/miechu.aspx){BR}
-[David Alpert](http://community.sharpdevelop.net/members/davidalpert.aspx){BR}
-[VijayWroX](http://community.sharpdevelop.net/members/VijayWroX.aspx){BR}
-[Mansoor](http://community.sharpdevelop.net/members/mansoorkhan.aspx){BR}
+* [Mieszko Lassota aka Miechu](http://community.sharpdevelop.net/members/miechu.aspx)
+* [David Alpert](http://community.sharpdevelop.net/members/davidalpert.aspx)
+* [VijayWroX](http://community.sharpdevelop.net/members/VijayWroX.aspx)
+* [Mansoor](http://community.sharpdevelop.net/members/mansoorkhan.aspx)
 
 
 
 ### additional references:
-[http://msdn.microsoft.com/asp.net/reference/infrastructure/wdp/default.aspx](http://msdn.microsoft.com/asp.net/reference/infrastructure/wdp/default.aspx){BR}
-[http://www.eworldui.net/unleashit/](http://www.eworldui.net/unleashit/){BR}
-[http://www.asp.net/downloads/archived/web-matrix/](http://www.asp.net/downloads/archived/web-matrix/)
+* [http://msdn.microsoft.com/asp.net/reference/infrastructure/wdp/default.aspx](http://msdn.microsoft.com/asp.net/reference/infrastructure/wdp/default.aspx)
+* [http://www.eworldui.net/unleashit/](http://www.eworldui.net/unleashit/)
+* [http://www.asp.net/downloads/archived/web-matrix/](http://www.asp.net/downloads/archived/web-matrix/)
