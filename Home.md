@@ -38,7 +38,7 @@
     * [[AddIn Writing Help]]
     * [[Using the texteditor]]
     * [[Code Completion]]
-
+* [[Code Samples|Code-Samples]]
 
 
 ## FAQ
