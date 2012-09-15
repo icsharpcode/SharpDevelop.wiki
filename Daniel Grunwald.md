@@ -18,7 +18,7 @@
 <td>'dgrunwald' on freenode. Usually you'll find me in <a href="irc://irc.freenode.org/#sharpdevelop">#sharpdevelop</a>.</td>
 </tr><tr>
 <td>Location:</td>
-<td><a href="http://www.viamichelin.com/viamichelin/gbr/dyn/controller/mapPerformPage?expressMap=false&act=&strAddress=Bierberger+Str.+9&strLocation=Oedelum&strCP=31174&strCountry=240&productId=&x=33&y=12 ">Oedelum</a> (near Hildesheim, Germany)</td>
+<td>Karlsruhe, Germany</td>
 </tr><tr>
 <td>Languages:</td>
 <td>German (mother language), English</td>
@@ -56,4 +56,8 @@ Worked on
     * [[AvalonEdit]]
     * Ported project system to MSBuild 4.0
     * WPF designer
-    * lots of minor features, take a look at [my blog](http://community.sharpdevelop.net/blogs/danielgrunwald/default.aspx) for some examples
+    * lots of major and minor features, take a look at [my blog](http://community.sharpdevelop.net/blogs/danielgrunwald/default.aspx) for some examples
+* SharpDevelop 5.0
+    * Implemented [[NRefactory]] 5
+    * Ported large parts of SharpDevelop 5 to NRefactory 5
+    * C# semantic highlighting
