@@ -1,3 +1,5 @@
+**This page is about SharpDevelop 4.x. The architecture has changed substantially in SharpDevelop 5!**
+
 This page tries to give an overview of the code completion infrastructure in SharpDevelop.
 This is mostly information copied together from chats/questions asked by other developers.
 
