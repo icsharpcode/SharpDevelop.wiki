@@ -39,22 +39,23 @@ IReturnType however is a different story: it is also thread-safe, but it might r
 
 ## IReturnType
 
-Return types don't have a 1-to-1 correspondence with classes: there is only one class System.String, but possible return types are "string", "System.String<]", "System.String" or even "X" when there is a "using X = System.String;". For generic classes, there is only one IClass instance ("List<T>"), but separate IReturnTypes ("List<int>", "List<string>", ...).
+Return types don't have a 1-to-1 correspondence with classes: there is only one class System.String, but possible return types are "string", "System.String<]", "System.String" or even "X" when there is a "using X = System.String;". For generic classes, there is only one IClass instance (`List<T>`), but separate IReturnTypes (`List<int>`, `List<string>`, ...).
 For partial classes, a return type will never point to a part, only to the IClass instance representing the whole class. It is possible to have return types that don't point to any class - either when the reference cannot be resolved (missing class), or when referring to a type parameter. Calling GetMethods() on a return type will also include inherited members.
 
 ### Proxy Return Types
 Return types can be a 'proxy' for other types. For example, the "GetClassReturnType" will fetch the latest version of a class and then defer the real work to its "DefaultReturnType". An "InferredReturnType" may do complex resolving and overload resolution work, and then forward the method call to the resolved return type (its BaseType).
 
-In a sense, return types can be nested in another. Assuming "var x = new List&lt;int[>&gt;()", then the type of x is actually a complex nesting:
-* InferredReturnType "new List&lt;int&#0091;&#0093;&gt;()"
-    * ConstructedReturnType "List&lt;int&#0091;&#0093;&gt;"
-*** BaseType = SearchClassReturnType "List&lt;&gt;"
-**** DefaultReturnType "System.Collections.Generic.List&lt;T&gt;"
-*** TypeArgument = ArrayReturnType "int&#0091;&#0093;"
-**** BaseType = GetClassReturnType "System.Array"
-***** DefaultReturnType "System.Array"
-**** ElementType = GetClassReturnType "System.Int32"
-***** DefaultReturnType "System.Int32"
+In a sense, return types can be nested in another. Assuming `var x = new List<int>()`, then the type of x is actually a complex nesting:
+
+* InferredReturnType: `new List<int[]>()`
+ * ConstructedReturnType: `List<int[]>`
+  * BaseType = SearchClassReturnType `List<>`
+   * DefaultReturnType: `System.Collections.Generic.List<T>`
+  * TypeArgument = ArrayReturnType `int[]`
+   * BaseType = GetClassReturnType `System.Array`
+    * DefaultReturnType: `System.Array`
+   * ElementType = GetClassReturnType `System.Int32`
+    * DefaultReturnType: `System.Int32`
 
 Some proxy types are merely forwarding (InferredReturnType, SearchClassReturnType, GetClassReturnType); but others have a modifying effect on the type (ConstructedReturnType, ArrayReturnType, common base class: DecoratingReturnType).
 
@@ -62,7 +63,8 @@ Code examining a return type may want to know about these modifying effects. But
 
 If the overhead of going through all the forwarding types gets too high (for example, when comparing a return type with lots of other types), it is a good idea to call "GetDirectReturnType()". This will simplify the tree to skip all forwarding types. However, this also means the new IReturnType is tightly bound to the IClass instance. If a new version of the class comes in (e.g. the user edited the file), the direct return type will continue to point to the old version. Using direct return types can cause memory leaks and will confuse the user (his changes don't show up in completion) - so use them only during calculations, don't keep them around!
 ## Using Scopes
-`{{using System;
+```csharp
+using System;
 
 namespace ICSharpCode.SharpDevelop {
    using Something;
@@ -71,13 +73,13 @@ namespace ICSharpCode.SharpDevelop {
        class X { }
    }
 }
-`}}
+```
 This will result in this nesting of scopes:
 * IUsingScope: (ICompilationUnit.UsingScope = root scope representing the global namespace)
-    * IUsing: System
-    * IUsingScope: "ICSharpCode"
-*** IUsingScope: "ICSharpCode.SharpDevelop"
-**** IUsing: Something
-**** IUsingScope: "ICSharpCode.SharpDevelop.Subnamespace"
+ * IUsing: System
+ * IUsingScope: "ICSharpCode"
+  * IUsingScope: "ICSharpCode.SharpDevelop"
+   * IUsing: Something
+   * IUsingScope: "ICSharpCode.SharpDevelop.Subnamespace"
 
 The UsingScope property of class X will point to "ICSharpCode.SharpDevelop.Subnamespace". This allows the type resolving feature to traverse the tree of using scopes upwards and find all relevant namespaces to search in.
