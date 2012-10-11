@@ -1,6 +1,6 @@
-Contributor since:	December 2004{BR}
-Contact:	ward.matt at gmail.com{BR}
-Location:	England
+* Contributor since:	December 2004
+* Contact:	ward.matt at gmail.com
+* Location:	England
 
 Worked on
 
