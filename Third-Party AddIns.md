@@ -37,6 +37,11 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>No    </td>
 <td>Yes (4.2 only)</td>
 <td>No</td>
+</tr><tr>
+<td><a href="http://sourceforge.net/projects/sharpdevaddins/">XSD2Classes</a></td>
+<td>No    </td>
+<td>Yes (4.2 only)</td>
+<td>No</td>
 </tr>
 </table>
 
