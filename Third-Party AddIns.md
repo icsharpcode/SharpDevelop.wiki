@@ -4,7 +4,7 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <thead><tr>
 <td>AddIn name                                                                 </td>
 <td>SD 4.0</td>
-<td>SD 4.1/4.2</td>
+<td>SD 4.1/4.2/4.3</td>
 <td>SD 5.0 alpha</td>
 </tr></thead>
 <tr>
@@ -38,6 +38,12 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>Yes (4.2 only)</td>
 <td>No</td>
 </tr><tr>
+<td><a href="https://github.com/situssoft/SDWF4">Windows Workflow 4 AddIn</a></td>
+<td>No    </td>
+<td>Yes (4.3 only)</td>
+<td>No</td>
+</tr>
+<tr>
 <td><a href="http://sourceforge.net/projects/sharpdevaddins/">XSD2Classes</a></td>
 <td>No    </td>
 <td>Yes (4.2 only)</td>
