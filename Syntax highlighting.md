@@ -5,95 +5,98 @@ The Texteditor uses so called "XML Syntaxhightlighting Definition" (*.xshd) file
 ## Attach a syntaxhighlighting to the Text editor
 To attach a syntaxhighlighting to the editor use following code:
 
-    string dir = @"resources\highlighting\"; // Insert the path to your xshd-files.
-    FileSyntaxModeProvider fsmProvider; // Provider
-    if (Directory.Exists(dir))
-    {
-        fsmProvider = new FileSyntaxModeProvider(dir); // Create new provider with the highlighting directory.
-        HighlightingManager.Manager.AddSyntaxModeFileProvider(fsmProvider); // Attach to the text editor.
-        txtSQL.SetHighlighting("YourHighlighting"); // Activate the highlighting, use the name from the SyntaxDefinition node.
-    }
+```csharp
+string dir = @"resources\highlighting\"; // Insert the path to your xshd-files.
+FileSyntaxModeProvider fsmProvider; // Provider
+if (Directory.Exists(dir))
+{
+    fsmProvider = new FileSyntaxModeProvider(dir); // Create new provider with the highlighting directory.
+    HighlightingManager.Manager.AddSyntaxModeFileProvider(fsmProvider); // Attach to the text editor.
+    txtSQL.SetHighlighting("YourHighlighting"); // Activate the highlighting, use the name from the SyntaxDefinition node.
+}
+```
 
 ## Creating custom XSHD-Files
 To create custom XSHD-files you might want to know how the structure of such a file is:
 
 Here is an example: The definition file for C#. Explanations will follow.
+```xml
+<?xml version="1.0"?>
+<!-- syntaxdefinition for C# 2000 by Mike Krueger -->
 
-    <?xml version="1.0"?>
-    <!-- syntaxdefinition for C# 2000 by Mike Krueger -->
-    
-    <SyntaxDefinition name = "C#" extensions = ".cs">
-    	
-    	<Properties>
-    		<Property name="LineComment" value="//"/>
-    	</Properties>
+<SyntaxDefinition name = "C#" extensions = ".cs">
 	
-    	<Digits name = "Digits" bold = "false" italic = "false" color = "DarkBlue"/>
-    
-    	<RuleSets>
-    		<RuleSet ignorecase="false">
-    			<Delimiters>&amp;&lt;&gt;~!%^*()-+=|\#/{}[]:;"' ,	.?</Delimiters>
-    			
-    			<Span name = "PreprocessorDirectives" rule = "PreprocessorSet" bold="false" italic="false" color="Green" stopateol = "true">
-    				<Begin>#</Begin>
-    			</Span>
-    
-    			<!-- ... -->
+	<Properties>
+		<Property name="LineComment" value="//"/>
+	</Properties>
+	
+	<Digits name = "Digits" bold = "false" italic = "false" color = "DarkBlue"/>
+
+	<RuleSets>
+		<RuleSet ignorecase="false">
+			<Delimiters>&amp;&lt;&gt;~!%^*()-+=|\#/{}[]:;"' ,	.?</Delimiters>
+			
+			<Span name = "PreprocessorDirectives" rule = "PreprocessorSet" bold="false" italic="false" color="Green" stopateol = "true">
+				<Begin>#</Begin>
+			</Span>
+
+			<!-- ... -->
 		  
-    			<Span name = "BlockComment" rule = "CommentMarkerSet" bold = "false" italic = "false" color = "Green" stopateol = "false">
-    				<Begin>/*</Begin>
-    				<End>*/</End>
-    			</Span>
-    			
-    			<MarkPrevious bold = "true" italic = "false" color = "MidnightBlue">(</MarkPrevious>
-    			
-    			<KeyWords name = "Punctuation" bold = "false" italic = "false" color = "DarkGreen">
-    				<Key word = "?" />
-    				<Key word = "," />
-    				<Key word = "." />
-    				<Key word = ";" />
-    				<Key word = "(" />
-    				<Key word = ")" />
-    				<Key word = "[" />
-    				<Key word = "]" />
-    				<Key word = "{" />
-    				<Key word = "}" />
-    				<Key word = "+" />
-    				<Key word = "-" />
-    				<Key word = "/" />
-    				<Key word = "%" />
-    				<Key word = "*" />
-    				<Key word = "&lt;" />
-    				<Key word = "&gt;" />
-    				<Key word = "^" />
-    				<Key word = "=" />
-    				<Key word = "~" />
-    				<Key word = "!" />
-    				<Key word = "|" />
-    			    <Key word = "&amp;" />
-    		  	</KeyWords>
-    		  
-    			<KeyWords name = "AccessKeywords" bold="true" italic="false" color="Black">
-    				<Key word = "this" />
-    				<Key word = "base" />
-    			</KeyWords>
-    
-                <!-- ... -->
-    		</RuleSet>
-    		
-    		<RuleSet name = "CommentMarkerSet" ignorecase = "false">
-    		  	<Delimiters>&lt;&gt;~!@%^*()-+=|\#/{}[]:;"' ,	.?</Delimiters>
-    			<KeyWords name = "ErrorWords" bold="true" italic="false" color="Red">
-    				<Key word = "TODO" />
-    				<Key word = "FIXME" />
-    	 	 	</KeyWords>
-    			<KeyWords name = "WarningWords" bold="true" italic="false" color="#EEE0E000">
-    				<Key word = "HACK" />
-    				<Key word = "UNDONE" />
-    	 	 	</KeyWords>
-    		</RuleSet>
-    	</RuleSets>
-    </SyntaxDefinition>
+			<Span name = "BlockComment" rule = "CommentMarkerSet" bold = "false" italic = "false" color = "Green" stopateol = "false">
+				<Begin>/*</Begin>
+				<End>*/</End>
+			</Span>
+			
+			<MarkPrevious bold = "true" italic = "false" color = "MidnightBlue">(</MarkPrevious>
+			
+			<KeyWords name = "Punctuation" bold = "false" italic = "false" color = "DarkGreen">
+				<Key word = "?" />
+				<Key word = "," />
+				<Key word = "." />
+				<Key word = ";" />
+				<Key word = "(" />
+				<Key word = ")" />
+				<Key word = "[" />
+				<Key word = "]" />
+				<Key word = "{" />
+				<Key word = "}" />
+				<Key word = "+" />
+				<Key word = "-" />
+				<Key word = "/" />
+				<Key word = "%" />
+				<Key word = "*" />
+				<Key word = "&lt;" />
+				<Key word = "&gt;" />
+				<Key word = "^" />
+				<Key word = "=" />
+				<Key word = "~" />
+				<Key word = "!" />
+				<Key word = "|" />
+			<Key word = "&amp;" />
+		  	</KeyWords>
+		  
+			<KeyWords name = "AccessKeywords" bold="true" italic="false" color="Black">
+				<Key word = "this" />
+				<Key word = "base" />
+			</KeyWords>
+
+<!-- ... -->
+		</RuleSet>
+		
+		<RuleSet name = "CommentMarkerSet" ignorecase = "false">
+		  	<Delimiters>&lt;&gt;~!@%^*()-+=|\#/{}[]:;"' ,	.?</Delimiters>
+			<KeyWords name = "ErrorWords" bold="true" italic="false" color="Red">
+				<Key word = "TODO" />
+				<Key word = "FIXME" />
+	 	 	</KeyWords>
+			<KeyWords name = "WarningWords" bold="true" italic="false" color="#EEE0E000">
+				<Key word = "HACK" />
+				<Key word = "UNDONE" />
+	 	 	</KeyWords>
+		</RuleSet>
+	</RuleSets>
+</SyntaxDefinition>
+```
 
 IMPORTANT NOTE: In the following I will only explain the basics. For a full list of all tags and their meanings see [[XSHD Tags]].
 
