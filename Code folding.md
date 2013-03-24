@@ -3,13 +3,15 @@ In this section I will describe how to create a simple code folding.
 
 For this purpose I have created a small sample application. It creates code folding for a small programming language I made up myself, called VariX. But it is just sample code and will not work and you even don't need to know anything about that language. For this "code" we will make a code folding:
 
-`{{<esc>def function FuncName(val Name : Type) : Type
+```
+def function FuncName(val Name : Type) : Type
 	return value;
 enddef;
 
 def procedure ProcName(val Name : Type)
 	; This is a comment
-enddef;</esc>`}}
+enddef;
+```
 
 That is enough for introduction. Now I will describe how this works.
 
@@ -18,7 +20,7 @@ To create your own folding, you have to implement the IFoldingStrategy interface
 
 The IDocument interface has a property called _FoldingStrategy_. There you can attach your created folding strategy.
 
-`{{
+```csharp
 // Folding strategy
 public class MyFolding : IFoldingStrategy
 {
@@ -27,17 +29,17 @@ public class MyFolding : IFoldingStrategy
 		// TODO : Create your FoldMarkers here
 	}
 }
-`}}
+```
 
 To initialize folding use this code:
 
-`{{
+```csharp
 // Initialize folding, attach your strategy.
 this.textEditorControl1.Document.FoldingManager.FoldingStrategy = new MyFolding();
 // Update folding markers, call whenever you need to update the folding markers.
 // Especially when the text in the texteditor has been changed.
 this.textEditorControl1.Document.FoldingManager.UpdateFoldings(null, null);
-`}}
+```
 
 The _UpdateFoldings_ method used above calls our _GenerateFoldMarkers_ method.
 
@@ -51,7 +53,7 @@ I hope this little information helped you to create your own folding. See the fu
 # Code
 Here is my full sample code.
 
-`{{<esc>
+```csharp
 using System;
 using System.Collections.Generic;
 using System.Drawing;
@@ -70,7 +72,7 @@ namespace TextEditorTest
 		/// <summary>
 		/// Program entry point.
 		/// </summary>
-		&#0091;STAThread]
+		[STAThread]
 		private static void Main(string[] args)
 		{
 			Application.EnableVisualStyles();
@@ -191,4 +193,4 @@ namespace TextEditorTest
 		}
 	}
 }
-</esc>`}}
+```
