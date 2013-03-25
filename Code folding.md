@@ -24,7 +24,7 @@ The IDocument interface has a property called _FoldingStrategy_. There you can a
 // Folding strategy
 public class MyFolding : IFoldingStrategy
 {
-	public List&lt;FoldMarker&gt; GenerateFoldMarkers(IDocument document, string fileName, object parseInformation)
+	public List<FoldMarker> GenerateFoldMarkers(IDocument document, string fileName, object parseInformation)
 	{
 		// TODO : Create your FoldMarkers here
 	}
