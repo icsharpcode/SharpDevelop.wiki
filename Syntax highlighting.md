@@ -6,7 +6,7 @@ The Texteditor uses so called "XML Syntaxhightlighting Definition" (*.xshd) file
 To attach a syntaxhighlighting to the editor use following code:
 
 ```csharp
-string dir = @"resources\highlighting\"; // Insert the path to your xshd-files.
+string dir = @"resources\highlighting\\"; // Insert the path to your xshd-files.
 FileSyntaxModeProvider fsmProvider; // Provider
 if (Directory.Exists(dir))
 {
