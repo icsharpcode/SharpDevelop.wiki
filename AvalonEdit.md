@@ -27,6 +27,7 @@ The compiled help file is available as download on the [CodeProject article](htt
 * [Forum post on tooltips](http://community.sharpdevelop.net/forums/p/9113/30922.aspx#30922)
 * [WPF Text Rendering Performance](http://community.sharpdevelop.net/blogs/dsrbecky/archive/2011/09/04/WPF-text-rendering-performance.aspx)
 * [Forum post on custom highlighting (ANSI escape sequences)](http://community.sharpdevelop.net/forums/t/13903.aspx)
+* [Forum post on using AvalonEdit as a rich text editor](http://community.sharpdevelop.net/forums/t/16172.aspx)
 
 ## On the Web
 
