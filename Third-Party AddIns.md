@@ -49,6 +49,12 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>Yes (4.2 only)</td>
 <td>No</td>
 </tr>
+<tr>
+<td><a href="https://github.com/noamwies/SharpDevelopKeyShortcutEditorAddin">KeyShortcutEditorAddin</a></td>
+<td>No    </td>
+<td>Yes</td>
+<td>No</td>
+</tr>
 </table>
 
 Meaning of "No", "Yes", "Broken":
