@@ -50,7 +50,7 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 <td>No</td>
 </tr>
 <tr>
-<td><a href="https://github.com/noamwies/SharpDevelopKeyShortcutEditorAddin">KeyShortcutEditorAddin</a></td>
+<td><a href="http://noamwies.github.io/SharpDevelopKeyShortcutEditorAddin/">KeyShortcutEditorAddin</a></td>
 <td>No    </td>
 <td>Yes</td>
 <td>No</td>
