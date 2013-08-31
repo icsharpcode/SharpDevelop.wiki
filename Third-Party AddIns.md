@@ -20,7 +20,7 @@ The table lists the available third-party AddIns and the SharpDevelop versions t
 </tr><tr>
 <td><a href="http://alex.codeplex.com/">AStyle AddIn</a>                                   </td>
 <td>No    </td>
-<td>Yes (4.2 only)</td>
+<td>Yes (4.3 only)</td>
 <td>No       </td>
 </tr><tr>
 <td><a href="http://danielgrunwald.de/coding/coco/">Coco/R Custom Tool</a>                 </td>
