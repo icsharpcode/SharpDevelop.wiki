@@ -15,6 +15,7 @@
 * [[Tomáš Linhart|Tomas Linhart]]
 * [[Kumar Devvrat|KumarDevvrat]]
 * [[Eusebiu Marcu]]
+* [[Andreas Weizel]]
 
 ## Past developers
 This list is by no means exhaustive:
