@@ -21,7 +21,7 @@
 </tr>
 </table>
 
-## SharpDevelop 5
+### SharpDevelop 5
 
 * [New AddInManager](http://community.sharpdevelop.net/blogs/andreasweizel/archive/2013/06/10/introducing-the-new-addin-manager-in-sharpdevelop-5.aspx)
 * New ClassBrowser
