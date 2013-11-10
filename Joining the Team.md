@@ -8,4 +8,4 @@ If the fix/patch exceeds a size of about eight lines of code, you will need to s
 
 The main reason for this is to allow future license changes without having to get the permission of everyone who was ever involved in SharpDevelop. We already did such a license change once, when we [switched from GPL to LGPL in 2005](http://laputa.sharpdevelop.net/SharpDevelop2LicenseChangedToLGPL.aspx).
 
-After having signed the JCA, you will get access to the sharpdevelop-contributors mailing list where you can post patches (as git patch files; or we can pull from your github fork). Someone from the team will review your patches and commit them to the repository if they are OK.
+After having signed the JCA, you will get access to the sharpdevelop-contributors mailing list. For submitting patches, please use GitHub pull requests. Someone from the team will review your patches and commit them to the repository if they are OK.
