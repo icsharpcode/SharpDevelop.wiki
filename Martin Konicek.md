@@ -3,16 +3,16 @@
 <td>May 2009</td>
 <tr>
 <td>Contact:</td>
-<td>martin.konicek gmail</td>
+<td>martin.konicek at gmail</td>
 </tr><tr>
 <td>Skype:</td>
 <td>martin-konicek</td>
 </tr><tr>
 <td>Location:</td>
-<td>Prague, Czech Republic</td>
+<td>London, UK</td>
 </tr><tr>
 <td>Languages:</td>
-<td>Czech, English, Spanish</td>
+<td>English, Spanish, Czech</td>
 </tr>
 </table>
 
