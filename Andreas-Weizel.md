@@ -24,5 +24,5 @@
 ### SharpDevelop 5
 
 * [New AddInManager](http://community.sharpdevelop.net/blogs/andreasweizel/archive/2013/06/10/introducing-the-new-addin-manager-in-sharpdevelop-5.aspx)
-* New ClassBrowser
+* [New ClassBrowser](http://community.sharpdevelop.net/blogs/andreasweizel/archive/2014/01/11/what-s-new-in-class-browser.aspx)
 * Porting of refactoring features from SharpDevelop 4
