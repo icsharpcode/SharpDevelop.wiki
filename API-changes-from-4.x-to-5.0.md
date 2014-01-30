@@ -1,4 +1,4 @@
-For a description of the major architecture changes, see **blog post**.
+For a description of the major architecture changes, see [blog post](http://community.sharpdevelop.net/blogs/danielgrunwald/archive/2014/01/26/architecture-changes-in-sharpdevelop-5-0-beta-1.aspx).
 
 This wiki page contains a list with some commonly-used types, and where they were moved in SharpDevelop 5.
 This table is highly incomplete. If you are having trouble with the new API in SD 5.0, feel free to ask questions in the [forum](http://community.sharpdevelop.net/forums/11.aspx).
