@@ -11,12 +11,16 @@ This table is highly incomplete. If you are having trouble with the new API in S
 | IDocument | moved to ICSharpCode.NRefactory.Editor  |
 | IReturnType | ITypeReference (unresolved) or IType (resolved) |
 | ITextBuffer | ITextSource (in ICSharpCode.NRefactory.Editor) |
+| ITextEditorProvider | Use `viewContent.GetService<ITextEditor>()` instead |
 | Location | ICSharpCode.NRefactory.TextLocation |
 | TextLocation | moved to ICSharpCode.NRefactory |
 
-Incomplete list of changed paths in AddInTree:
+List of changed paths in AddInTree (possibly incomplete):
 
 | 4.x        | 5.0  |
 |-------------|-------------|
+| `/Workspace/Autostart` | `/SharpDevelop/Autostart` |
 | `/Workspace/Tools` | `/SharpDevelop/Workbench/Tools` |
 | `/Workspace/Parser` | `/SharpDevelop/Parser` |
+| `/SharpDevelop/BackendBindings/Templates` | path now contains `TemplateBase` instances (use `<TemplateFile>` instead of `<Directory>`) |
+| `/SharpDevelop/ViewContent/TextEditor/EntityContextMenu` | `/SharpDevelop/EntityContextMenu` |
