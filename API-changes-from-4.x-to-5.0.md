@@ -13,6 +13,7 @@ This table is highly incomplete. If you are having trouble with the new API in S
 | ITextBuffer | ITextSource (in ICSharpCode.NRefactory.Editor) |
 | ITextEditorProvider | Use `viewContent.GetService<ITextEditor>()` instead |
 | Location | ICSharpCode.NRefactory.TextLocation |
+| Solution | ISolution (in ICSharpCode.SharpDevelop.Project) |
 | TextLocation | moved to ICSharpCode.NRefactory |
 
 List of changed paths in AddInTree (possibly incomplete):
