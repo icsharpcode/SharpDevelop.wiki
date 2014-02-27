@@ -13,10 +13,17 @@ textEditor1.ActiveTextAreaControl.SelectionManager.SelectedText;
 Improved:
 
 ```csharp
-TextArea textArea = textEditor1.ActiveTextAreaControl; // access the current text area.
-if (textArea.SelectionManager.HasSomethingSelected) { // if something is selected
-    ISelection currentSelection = textArea.SelectionManager.SelectionCollection[0]; // Get the (first) selection
-    string selectedText = currentSelection.SelectedText; // get the selected text.
+// access the current text area.
+TextAreaControl textAreaControl = textEditor1.ActiveTextAreaControl;
+
+// Make sure something's selected
+if (textAreaControl.SelectionManager.HasSomethingSelected)
+{
+    // Get the (first) selection
+    ISelection currentSelection = textAreaControl.SelectionManager.SelectionCollection[0];
+
+    // get the selected text.
+    string selectedText = currentSelection.SelectedText;
 }
 ```
 
