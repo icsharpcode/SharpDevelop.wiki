@@ -20,10 +20,10 @@ It is the root element for the syntax definition. It is compulsory for the synta
 
 
 ### Environment
-Contains a list of "EnvironmentEntry"-Tags or "CustomEnvironmentEntry"-Tags.
+Contains a list of `<EnvironmentEntry>` tags or `<CustomEnvironmentEntry>` tags.
 
 ### Properties
-Contains a list of "Property"-Tags.
+Contains a list of `<Property>` tags.
 
 ### Digits
 Defines the rendering of all digits in the definition.
@@ -40,17 +40,17 @@ Defines the rendering of all digits in the definition.
 <Digits name="Digits" bold="false" italic="false" color="DarkBlue" />
 ```
 
-## Rule sets
-The RuleSets tag defines the rule sets that are used in the mode, it's just a grouping of the set of rule sets for a mode. You can connect rule sets with each other. Note that all modes are defined in a flat structure even if they are used recursively.
+## RuleSets
+The `<RuleSets>` tag defines the rule sets that are used in the mode, it's just a grouping of the set of rule sets for a mode. You can connect rule sets with each other. Note that all modes are defined in a flat structure even if they are used recursively.
 
 For an example of a mode that uses multiple rule sets see the XML-mode. There is a top level rule-set and and another rule-set that handles highlighting within a tag, i.e., between `<` and `>`.
 
-### Rule set
-Each rule set is a set of keyword lists, spans and additional rules like `MarkPrevious` and `MarkFollowing`.
+### RuleSet
+Each `<RuleSet>` element is a set of `<KeyWord>` lists, `<Span>`s, and additional rules like `<MarkPrevious>` and `<MarkFollowing>`.
 
 #### Attributes
 * **name:** Each rule set should have a name, except the default rule set. The highlighting parser will look for the default rule set.
-* **reference:** _Optional._ With this you can reference a rule set from another highlighting definition. (Like the extends attribute in `<SyntaxDefinition>`.)
+* **reference:** _Optional._ With this you can reference a rule set from another highlighting definition. (Like the `extends` attribute in `<SyntaxDefinition>`.)
 * **ignorecase:** _Optional._ Accepts "true" and "false". Defines if the character casing is important for the highlighting of the keywords.
 * **noescapesequences:** _Optional._ _Obsolete._ Accepts "true" and "false". Defines if the rule set has escape sequences or not.
 * **escapecharacter:** _Optional._ Accepts a char. Defines the escape character for the rule set.
