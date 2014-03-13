@@ -78,7 +78,7 @@ Defines the delimiting characters of the syntax, e.g., the characters that, "bre
 
     <RuleSets>
         <RuleSet ignorecase="true">
-            <Delimiters>&<>~!@$%^*()-+=|\#/{}[]:;"' , .?</Delimiters>
+            <Delimiters>&amp;&lt;&gt;~!@$%^*()-+=|\#/{}[]:;"' , .?</Delimiters>
             
             <!-- ... -->
         </RuleSet>
