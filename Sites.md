@@ -9,6 +9,7 @@ Christoph Wille is maintaining the website.
 We use GitHub for:
 * Git repository: https://github.com/icsharpcode/SharpDevelop/
 * Wiki: https://github.com/icsharpcode/SharpDevelop/wiki
+* Bugtracker: https://github.com/icsharpcode/SharpDevelop/issues
 * ILSpy project page: http://ilspy.net/
 
 Christoph Wille and [[Daniel Grunwald]] are administrators of the 'icsharpcode' organization on GitHub.
@@ -35,11 +36,6 @@ Christoph Wille is maintaining the build server.
 You will get an invitation when [[Joining the team|Joining the Team]].
 
 The archive is available to team members only.
-
-# Bug tracker
-URL: http://bugtracker.sharpdevelop.net/
-
-Christoph Wille will create accounts for SharpDevelop contributors on request.
 
 # Online Translation Application
 URL: http://developer.sharpdevelop.net/corsavy/translation/
