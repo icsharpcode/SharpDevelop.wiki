@@ -44,6 +44,11 @@ Christoph Wille will create accounts for translators on request.
 
 He will also give "Owner" accounts to contributors if they need to add new string resources to the database.
 
+# Usage Data Collector
+URL: http://usagedatacollector.sharpdevelop.net/analysis/
+
+Christoph Wille maintains the UDC backend. Access to analysis data is available for contributors only.
+
 # Online Code Converter
 URL: http://codeconverter.sharpdevelop.net/
 
