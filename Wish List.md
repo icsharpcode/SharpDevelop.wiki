@@ -5,6 +5,7 @@
  VB 9.0 (LINQ)
 * Integration of ANSI C
 * Portable.NET Backend
+* VB6?
 
 # Editor enhancements
 * StyleCop compliant behavior
