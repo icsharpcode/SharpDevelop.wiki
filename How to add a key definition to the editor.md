@@ -7,7 +7,7 @@ The addin project name I use is MyKeySettings. These instructions are based off 
 1. First you will need to create a SharpDevelop AddIn project.
 2. Edit the addin file (in this case MyKeySettings.addin).
 3. Remove:
-```
+```xml
 <Path name = "/SharpDevelop/Workbench/Pads">
   <Pad id       = "MyKeySettingsPad"
        category = "Main"
@@ -18,7 +18,7 @@ The addin project name I use is MyKeySettings. These instructions are based off 
 </Path>
 ```
 4. Add the following to the addin file:
-```
+```xml
 <Path name = "/AddIns/DefaultTextEditor/EditActions">
   <EditAction id = "MyNavigateForward"  class = "MyKeySettings.MyNavigateForward"  keys = "Control|Shift|K"/>
   <EditAction id = "MyNavigateBackwards"  class = "MyKeySettings.MyNavigateBackwards"  keys = "Control|K"/>
