@@ -7,13 +7,14 @@ There are several possible ways to embed resources in your .dll/.exe file:
 
 Assume we added two files, "Test.dat" and "Image.png".
 To access the files, use this code:
-`{{using System.Reflection;
+```csharp
+using System.Reflection;
 using System.Resources;
 
 ResourceManager resources = new ResourceManager("Namespace.ResourceFile", Assembly.GetExecutingAssembly());
 byte[] fileData = (byte[])ResourceManager.GetObject("Test.dat");
 Bitmap bitmap = (Bitmap)ResourceManager.GetObject("Image");
-`}}
+```
 Namespace is the root namespace of your application, ResourceFile the name of the .resx file (without the .resx extension). If the .resx file is inside a subfolder in the project, use "Namespace.SubfolderName.ResourceFile".
 
 ## Automatically generate a class for accessing resources
@@ -26,16 +27,17 @@ You can access the resources using "ResourceFile.Test_dat" / "ResourceFile.Image
 * Select the file in the project browser, open the properties window and set "Build action" to "EmbeddedResource".
 
 To access the resource:
-`{{using System.IO;
+```csharp
+using System.IO;
 using System.Reflection;
 
 using (Stream stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("Namespace.SubfolderName.ResourceFile")) {
   // read from stream to read the resource file
 }
-`}}
+```
 
 # Embedding resources for the Windows Presentation Foundation
 * Use Project > Add > Existing Item to add a file to the project.
 * Select the file in the project browser, open the properties window and set "Build action" to "Resource".
 
-You can access the resource in Xaml by using the file name, e.g. `<Image Source="Image.png"`
+You can access the resource in Xaml by using the file name, e.g. `<Image Source="Image.png"/>`.
