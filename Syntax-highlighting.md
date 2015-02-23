@@ -107,4 +107,4 @@ The next element is the "Properties" element, with properties you can customize 
 
 Next is the "Digits"-Element: You can use it for defining the appearance of all digits. For the list of Attributes see [[XSHD Tags]].
 
-The whole definition is splitted into different rulesets (use "RuleSets" to introduce the block). The main ruleset does not have a name. Each ruleset can contain spans (like comments or string literals) and KeyWord lists. Each span can reference a ruleset with the "rule"-Attribute. (See [[XSHD Tags]] for more information.)
+The whole definition is split into different rulesets (use "RuleSets" to introduce the block). The main ruleset does not have a name. Each ruleset can contain spans (like comments or string literals) and KeyWord lists. Each span can reference a ruleset with the "rule"-Attribute. (See [[XSHD Tags]] for more information.)
