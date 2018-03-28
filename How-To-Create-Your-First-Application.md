@@ -33,7 +33,7 @@ We are now going to take this Hello World program and start building upon it. Le
     		
     	public void display()
     	{
-    		Console.WriteLine();
+    		Console.WriteLine(messageToDisplay);
     	}
     	
     	public void waitKeyContinue()
