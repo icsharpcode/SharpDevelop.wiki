@@ -21,7 +21,7 @@ We are now going to take this Hello World program and start building upon it. Le
 1) Add a new class to the project by selecting the project tool bar button and Add a New Item. Select the Class template and give it a name along the lines of messageDisplay.
 
 2) Change the class code to this:
-
+```cs
     public class messageDisplay
     {
     	public String messageToDisplay = "";
@@ -42,16 +42,16 @@ We are now going to take this Hello World program and start building upon it. Le
     		Console.ReadKey(true);
     	}
     }
-
+```
 And the main function to:
-
+```cs
     public static void Main(string[] args)
     {
     	messageDisplay mDis = new messageDisplay("Hello World!");
     	mDis.display();
     	mDis.waitKeyContinue();
     }
-
+```
 Running the program will do the same output as before. 
 
 Many other files can be added in the same way.
