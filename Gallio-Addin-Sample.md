@@ -3,7 +3,7 @@ A unit test addin that adds support for MbUnit to SharpDevelop 4.0. The addin ha
 
 ## Features
 Create a new project and add a reference to **MbUnit.dll** and **Gallio.dll**. Create a new test class.
-
+```cs
     using System; 
     using MbUnit.Framework; 
      
@@ -29,7 +29,7 @@ Create a new project and add a reference to **MbUnit.dll** and **Gallio.dll**. C
       } 
      } 
     }
-
+```
 
 In the **Unit Tests** window the MbUnit tests will be displayed.
 
@@ -53,7 +53,7 @@ Note that running tests with the debugger or with code coverage does not work.
 
 ## How it Works
 The addin uses the **/SharpDevelop/UnitTesting/TestFrameworks** extension point in the addin xml to add its own test runners.
-
+```xml
     <Path name="/SharpDevelop/UnitTesting/TestFrameworks"> 
       <TestFramework 
         id="gallio" 
@@ -61,12 +61,12 @@ The addin uses the **/SharpDevelop/UnitTesting/TestFrameworks** extension point 
         supportedProjects=".csproj;.vbproj" 
         insertbefore="nunit" /> 
      </Path>
-
+```
 
 The extension point specifies that C# and VB.NET projects are supported. The **insertbefore** attribute is used to override the built-in NUnit test runner. 
 
 The GallioTestFramework class implements the **ITestFramework** interface as shown below.
-
+```cs
      public interface ITestFramework 
      { 
       bool IsTestMember(IMember member); 
@@ -79,7 +79,7 @@ The GallioTestFramework class implements the **ITestFramework** interface as sho
        
       bool IsBuildNeededBeforeTestRun { get; } 
      }
-
+```
 
 The **IsTestMember**, **GetTestMembersFor**, **IsTestClass** and **IsTestProject** methods are called by SharpDevelop to determine whether a method, class or project contains a unit test and should be added to the Unit Tests tree.
 
@@ -88,7 +88,7 @@ The **CreateTestRunner** and **CreateTestDebugger** methods are called when the 
 The **IsBuildNeededBeforeTestRun** should return true unless you are supporting a project that does not require any compilation before the tests are run.
 
 A test runner needs to implement the **ITestRunner** interface as shown below.
-
+```cs
      public interface ITestRunner : IDisposable 
      { 
       event TestFinishedEventHandler TestFinished; 
@@ -97,7 +97,7 @@ A test runner needs to implement the **ITestRunner** interface as shown below.
       void Start(SelectedTests selectedTests); 
       void Stop(); 
      }
-
+```
 
 The **TestFinished** event should be raised when a single test has finished.
 
@@ -106,13 +106,13 @@ The **AllTestsFinished** event should be raised when the test run is complete.
 The **MessageReceived** event can be used to show messages in SharpDevelop's Output window.
 
 The GallioTestRunner uses the Gallio.Echo.exe test runner to execute the unit tests. The full path to this is defined in the Gallio.SharpDevelop.addin file which will need to be changed to point to Gallio.Echo.exe on your machine.
-
+```xml
     <Path name="/SharpDevelop/UnitTesting/GallioEchoApplication"> 
       <String 
         id="GallioEchoApplication"
         text="D:\SharpDevelop\samples\Gallio\Gallio\bin\Gallio.Echo.exe"/>
     </Path>
-
+```
 
 There is a Gallio test runner extension in the Gallio.Extension project which extends Gallio and allows Gallio to communicate the test results back to SharpDevelop.
 
