@@ -3,7 +3,7 @@ A unit test addin that adds support for [MSTest](http://msdn.microsoft.com/en-us
 
 ## Features
 Create a new project and add a reference to **Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll**. Create a new test class.
-
+```cs
     using System; 
     using Microsoft.VisualStudio.TestTools.UnitTesting;
      
@@ -29,7 +29,7 @@ Create a new project and add a reference to **Microsoft.VisualStudio.QualityTool
       } 
      } 
     }
-
+```
 
 In the **Unit Tests** window the MSTests will be displayed.
 
@@ -57,19 +57,19 @@ To configure the path to MSTest select Tools | Options | Tools | MS Test and spe
 
 ## How it Works
 The addin uses the **/SharpDevelop/UnitTesting/TestFrameworks** extension point in the addin xml to add its own test runners.
-
+```xml
     <Path name="/SharpDevelop/UnitTesting/TestFrameworks"> 
       <TestFramework 
         id="MSTest" 
         class="MSTest.SharpDevelop.MSTestFramework" 
         supportedProjects=".csproj" /> 
      </Path>
-
+```
 
 The extension point specifies that C# are supported. 
 
 The MSTestFramework class implements the **ITestFramework** interface as shown below.
-
+```cs
      public interface ITestFramework 
      { 
       bool IsTestMember(IMember member); 
@@ -82,7 +82,7 @@ The MSTestFramework class implements the **ITestFramework** interface as shown b
        
       bool IsBuildNeededBeforeTestRun { get; } 
      }
-
+```
 
 The **IsTestMember**, **GetTestMembersFor**, **IsTestClass** and **IsTestProject** methods are called by SharpDevelop to determine whether a method, class or project contains a unit test and should be added to the Unit Tests tree.
 
@@ -91,7 +91,7 @@ The **CreateTestRunner** and **CreateTestDebugger** methods are called when the 
 The **IsBuildNeededBeforeTestRun** should return true unless you are supporting a project that does not require any compilation before the tests are run.
 
 A test runner needs to implement the **ITestRunner** interface as shown below.
-
+```cs
      public interface ITestRunner : IDisposable 
      { 
       event TestFinishedEventHandler TestFinished; 
@@ -100,7 +100,7 @@ A test runner needs to implement the **ITestRunner** interface as shown below.
       void Start(SelectedTests selectedTests); 
       void Stop(); 
      }
-
+```
 
 The **TestFinished** event should be raised when a single test has finished.
 
