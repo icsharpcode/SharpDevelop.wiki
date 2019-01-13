@@ -41,9 +41,6 @@ Worked on:
     * tons of bug fixes
     * debugger improvements
 
-* ILSpy
-    * [BAML Decompiler](http://community.sharpdevelop.net/blogs/siegfried_pammer/archive/2011/02/19/ilspy-taking-a-look-at-baml.aspx)
-
 * NRefactory
     * VB lexer/parser rewrite
     * VB AST redesign/rewrite
