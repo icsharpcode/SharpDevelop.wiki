@@ -9,7 +9,7 @@
 <td>siegi4 (please mention SharpDevelop, when making a contact request)</td>
 </tr><tr>
 <td>Location:</td>
-<td>Steyr, Upper Austria, Austria</td>
+<td>Vienna, Austria</td>
 </tr><tr>
 <td>Languages:</td>
 <td>German (mother tongue), English, learning Portuguese and Korean</td>
