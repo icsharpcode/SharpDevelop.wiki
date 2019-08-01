@@ -20,6 +20,8 @@
 * [[Joining the Team]]
 * [[Google Summer Of Code 2010|Google Summer of Code 2011]]
 * [[Features you could help us with]]
+* [Full Stack Developer 2019 Roadmap](https://redblink.com/become-full-stack-developer-2019-roadmap/)
+* [Full Stack Designer 2019 Roadmap](https://redblink.com/become-full-stack-designer/)
 * Roadmap
     *  [[5.x|RoadmapVersion5x]] (Zimnitz)
     *  [[4.x|RoadmapVersion4x]] (Mirador)
@@ -38,6 +40,7 @@
     * [[AddIn Writing Help]]
     * [[Using the texteditor]]
     * [[Code Completion]]
+
 * [[Code Samples|Code-Samples]]
 
 
