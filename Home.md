@@ -1,6 +1,6 @@
 ## General
 * Downloads for [archived previous releases](https://github.com/icsharpcode/SharpDevelop/releases/tag/v5.1-archival)
-* [Release History]
+* [[Release History]]
 * [[Third-Party Addins|Third-Party AddIns]]
 * User [[Wish List]]
 * Get to know the [[development team|Contributors]]
